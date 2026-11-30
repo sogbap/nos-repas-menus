@@ -288,15 +288,6 @@
 "rayon": "Légumes et fruits › Légumes › Oignons, ails, échalotes",
 "url": "https://www.picard.fr/produits/ail-coupe-000000000000008753.html"
 },
-"000000000000010002": {
-"format": "la boîte de 350 g",
-"kilo": 14.25,
-"nom": "Salad bowl au falafel",
-"par": "kg",
-"prix": 4.99,
-"rayon": "Plats cuisinés › Snacks, Salades › Salades composées",
-"url": "https://www.picard.fr/produits/salade-bowl-falafel-350g-000000000000010002.html"
-},
 "000000000000010011": {
 "format": "la boîte de 350 g",
 "kilo": 17.11,
@@ -477,15 +468,6 @@
 "rayon": "Pains et viennoiseries › Viennoiseries › Crêpes, pancakes, gaufres",
 "url": "https://www.picard.fr/produits/2-pancakes-hyperproteines-000000000000010074.html"
 },
-"000000000000010077": {
-"format": "la boîte de 300 g",
-"kilo": 13.3,
-"nom": "Churros de pommes de terre, sauce au chorizo",
-"par": "kg",
-"prix": 3.99,
-"rayon": "Apéritifs et entrées › Apéritifs › Apéritifs exotiques, tapas",
-"url": "https://www.picard.fr/produits/churros-de-pommes-de-terre-000000000000010077.html"
-},
 "000000000000010078": {
 "format": "la boîte de 100 g",
 "kilo": 28.9,
@@ -630,15 +612,6 @@
 "rayon": "Légumes et fruits › Fruits › Fruits exotiques",
 "url": "https://www.picard.fr/produits/300g-banane-rondelles-000000000000010096.html"
 },
-"000000000000010097": {
-"format": "la boîte de 350 g",
-"kilo": 15.71,
-"nom": "Fideua aux calmars et crevettes",
-"par": "kg",
-"prix": 5.5,
-"rayon": "Plats cuisinés › Types de plats cuisinés › Plats du monde",
-"url": "https://www.picard.fr/produits/fideua-poelee-espagnole-aux-pates-et-aux-fruits-de-mer-000000000000010097.html"
-},
 "000000000000010098": {
 "format": "la boîte de 350 g",
 "kilo": 14.25,
@@ -746,15 +719,6 @@
 "prix": 1.5,
 "rayon": "Épicerie › Épicerie sucrée › Biscuits",
 "url": "https://www.picard.fr/produits/new-rose-choc-lait-55g-000000000000010114.html"
-},
-"000000000000010115": {
-"format": "le sachet de 300 g",
-"kilo": 19.96,
-"nom": "Fonds d'artichauts, Bretagne",
-"par": "kg",
-"prix": 5.99,
-"rayon": "Qu'est-ce qu'on mange › Je veux cuisiner › Cuisiner des légumes",
-"url": "https://www.picard.fr/produits/fonds-artichauts-bretagne-000000000000010115.html"
 },
 "000000000000010116": {
 "format": "le sachet de 125 g",
@@ -1044,15 +1008,6 @@
 "rayon": "Épicerie › Épicerie sucrée › Confiseries",
 "url": "https://www.picard.fr/produits/ourson-guimauve-30g-000000000000010160.html"
 },
-"000000000000010161": {
-"format": "la boîte de 250 g",
-"kilo": 18.0,
-"nom": "Empanadillas tomate, thon, chorizo, fromage",
-"par": "kg",
-"prix": 4.5,
-"rayon": "Apéritifs et entrées › Apéritifs › Apéritifs exotiques, tapas",
-"url": "https://www.picard.fr/produits/empanadillas-chaussons-a-la-tomate-thon-et-chorizo-fromage-000000000000010161.html"
-},
 "000000000000010163": {
 "format": "assiette de 500 g",
 "kilo": 9.0,
@@ -1226,15 +1181,6 @@
 "prix": 14.9,
 "rayon": "Desserts › Desserts glacés › Desserts glacés à partager",
 "url": "https://www.picard.fr/produits/gateau-cookie-cream-500g-000000000000010202.html"
-},
-"000000000000010204": {
-"format": "la pièce de 440 g",
-"kilo": 10.22,
-"nom": "Pizza Regina Italia",
-"par": "kg",
-"prix": 4.5,
-"rayon": "Pizzas et tartes › Pizzas",
-"url": "https://www.picard.fr/produits/new-pizza-regina-440g-000000000000010204.html"
 },
 "000000000000010205": {
 "format": "la boîte de 35 g",
@@ -1611,7 +1557,7 @@
 "000000000000010277": {
 "format": "la boîte de 605 g",
 "kilo": 41.3,
-"nom": "Bûche glacée Poudlard™ Express, 8 parts",
+"nom": "Bûche glacée Poudlard Express™, 8 parts",
 "par": "kg",
 "prix": 24.99,
 "rayon": "Glaces et sorbets › Types, Formats › Bûches glacées",
@@ -1778,6 +1724,15 @@
 "prix": 9.99,
 "rayon": "Desserts › Pâtisseries › Macarons, mignardises",
 "url": "https://www.picard.fr/produits/8-choipeau-chocolat-noisette-000000000000010299.html"
+},
+"000000000000010300": {
+"format": "la boîte de 420 g",
+"kilo": 33.3,
+"nom": "Galette des rois Harry Potter™, 6 parts, à cuire",
+"par": "kg",
+"prix": 13.99,
+"rayon": "Desserts › Pâtisseries › Galettes",
+"url": "https://www.picard.fr/produits/galette-rois-harry-potter-000000000000010300.html"
 },
 "000000000000010304": {
 "format": "la boîte de 460 g",
@@ -1956,7 +1911,7 @@
 "nom": "Le Grand Chavin - Rosé, Vin France désalcoolisé",
 "par": "l",
 "prix": 12.9,
-"rayon": "Épicerie › Épicerie sucrée › Boissons sans alcool",
+"rayon": "Épicerie › Vins, Champagnes › Vins",
 "url": "https://www.picard.fr/produits/le-grand-chavin-rose-vin-desalcoolise-000000000000010373.html"
 },
 "000000000000010374": {
@@ -2850,15 +2805,6 @@
 "rayon": "Viandes et poissons › Fruits de mer › Crevettes, langoustes, autres crustacés",
 "url": "https://www.picard.fr/produits/crevettes-decortiquees-asc-honduras-000000000000018315.html"
 },
-"000000000000018490": {
-"format": "la boîte de 350 g",
-"kilo": 14.25,
-"nom": "Tajine poulet, semoule, olive, citron confit",
-"par": "kg",
-"prix": 4.99,
-"rayon": "Plats cuisinés › Types de plats cuisinés › Couscous, pâtes, risottos",
-"url": "https://www.picard.fr/produits/tajine-poulet-semoule-olive-citron-confit-000000000000018490.html"
-},
 "000000000000018513": {
 "format": "le sachet de 400 g",
 "kilo": 59.97,
@@ -3185,10 +3131,10 @@
 },
 "000000000000020866": {
 "format": "la pièce de 2,8 kg",
-"kilo": 19.99,
+"kilo": 21.42,
 "nom": "Chapon farci, farce au bloc de foie gras de canard et Sauternes",
 "par": "kg",
-"prix": 55.99,
+"prix": 59.99,
 "rayon": "Viandes et poissons › Volailles › Volailles cuisinées",
 "url": "https://www.picard.fr/produits/chapon-farci-farce-bloc-foie-gras-canard-000000000000020866.html"
 },
@@ -3526,24 +3472,6 @@
 "rayon": "Viandes et poissons › Volailles › Volailles panées",
 "url": "https://www.picard.fr/produits/nuggets-poulet-000000000000033994.html"
 },
-"000000000000034224": {
-"format": "le bac de 550 g",
-"kilo": 7.81,
-"nom": "Crème glacée pistache avec éclats de pistache",
-"par": "kg",
-"prix": 4.3,
-"rayon": "Glaces et sorbets › Marques › Fou de",
-"url": "https://www.picard.fr/produits/creme-glacee-pistache-avec-eclats-pistache-000000000000034224.html"
-},
-"000000000000035330": {
-"format": "la boîte de 300 g",
-"kilo": 23.3,
-"nom": "6 timbales glacées à l'italienne",
-"par": "kg",
-"prix": 6.99,
-"rayon": "Glaces et sorbets › Types, Formats › Glaces à l'italienne",
-"url": "https://www.picard.fr/produits/6-timbales-italienne-000000000000035330.html"
-},
 "000000000000035405": {
 "format": "la boîte de 175 g",
 "kilo": 18.85,
@@ -3678,15 +3606,6 @@
 "prix": 3.99,
 "rayon": "Cuisine du monde › Pays › Plats indiens",
 "url": "https://www.picard.fr/produits/6-samossas-legumes-avec-sauce-aigre-douce-000000000000039104.html"
-},
-"000000000000039310": {
-"format": "la boîte de 110 g",
-"kilo": 41.72,
-"nom": "6 beignets de crevette avec sauce",
-"par": "kg",
-"prix": 4.59,
-"rayon": "Apéritifs et entrées › Apéritifs › Apéritifs exotiques, tapas",
-"url": "https://www.picard.fr/produits/6-beignets-crevette-avec-sauce-000000000000039310.html"
 },
 "000000000000039625": {
 "format": "la boîte de 350 g",
@@ -3825,10 +3744,10 @@
 },
 "000000000000042223": {
 "format": "la boîte de 200 g",
-"kilo": 19.95,
+"kilo": 21.5,
 "nom": "2 moelleux au chocolat",
 "par": "kg",
-"prix": 3.99,
+"prix": 4.3,
 "rayon": "Desserts › Pâtisseries › Cakes, moelleux",
 "url": "https://www.picard.fr/produits/2-moelleux-chocolat-000000000000042223.html"
 },
@@ -3894,15 +3813,6 @@
 "prix": 3.5,
 "rayon": "Pains et viennoiseries › Viennoiseries › Crêpes, pancakes, gaufres",
 "url": "https://www.picard.fr/produits/6-gaufres-000000000000043455.html"
-},
-"000000000000043504": {
-"format": "le sachet de 450 g",
-"kilo": 5.97,
-"nom": "Pain complet tranché",
-"par": "kg",
-"prix": 2.69,
-"rayon": "DERNIÈRE CHANCE",
-"url": "https://www.picard.fr/produits/pain-complet-tranche-000000000000043504.html"
 },
 "000000000000043603": {
 "format": "le sachet de 250 g",
@@ -4930,15 +4840,6 @@
 "rayon": "Légumes et fruits › Légumes cuisinés › Mélanges cuisinés",
 "url": "https://www.picard.fr/produits/ratatouille-cuisinee-bio-000000000000059837.html"
 },
-"000000000000059887": {
-"format": "le sachet de 450 g",
-"kilo": 8.86,
-"nom": "Penne aux champignons à la crème (3 sachets 150 g)",
-"par": "kg",
-"prix": 3.99,
-"rayon": "Légumes et fruits › Féculents › Riz, pâtes",
-"url": "https://www.picard.fr/produits/penne-champignons-creme-3-sachets-150g-000000000000059887.html"
-},
 "000000000000059928": {
 "format": "le sachet de 600 g",
 "kilo": 4.41,
@@ -5119,15 +5020,6 @@
 "rayon": "Plats cuisinés › Types de plats cuisinés › Viandes, volailles cuisinées",
 "url": "https://www.picard.fr/produits/souris-agneau-fondante-cuite-dans-son-jus-thym-000000000000060769.html"
 },
-"000000000000060800": {
-"format": "la boîte de 250 g",
-"kilo": 35.96,
-"nom": "2 brochettes boeuf aux 3 poivres",
-"par": "kg",
-"prix": 8.99,
-"rayon": "Viandes et poissons › Viandes › Boeuf",
-"url": "https://www.picard.fr/produits/2-brochettes-boeuf-3-poivres-000000000000060800.html"
-},
 "000000000000060826": {
 "format": "la boîte de 220 g",
 "kilo": 40.22,
@@ -5208,15 +5100,6 @@
 "prix": 28.6,
 "rayon": "Viandes et poissons › Viandes › Agneau",
 "url": "https://www.picard.fr/produits/2-souris-d-agneau-le-kg-000000000000060948.html"
-},
-"000000000000060959": {
-"format": "la boîte de 560 g",
-"kilo": 23.19,
-"nom": "4 brochettes de poulet marinées Tex-Mex",
-"par": "kg",
-"prix": 12.99,
-"rayon": "Viandes et poissons › Volailles › Volailles cuisinées",
-"url": "https://www.picard.fr/produits/4-brochettes-poulet-marinees-tex-mex-000000000000060959.html"
 },
 "000000000000061502": {
 "format": "le pot de 90 g",
@@ -5310,10 +5193,10 @@
 },
 "000000000000064509": {
 "format": "le sachet de 440 g",
-"kilo": 18.15,
+"kilo": 20.43,
 "nom": "4 coquilles aux noix de St-Jacques, à la bretonne",
 "par": "kg",
-"prix": 7.99,
+"prix": 8.99,
 "rayon": "Apéritifs et entrées › Entrées › Cassolettes, coquilles et escargots",
 "url": "https://www.picard.fr/produits/4-coquilles-noix-st-jacques-bretonne-000000000000064509.html"
 },
@@ -5634,21 +5517,12 @@
 },
 "000000000000068070": {
 "format": "le sachet de 600 g",
-"kilo": 8.81,
+"kilo": 9.41,
 "nom": "Velouté de courge butternut patate douce girolle",
 "par": "kg",
-"prix": 5.29,
+"prix": 5.65,
 "rayon": "Légumes et fruits › Légumes cuisinés › Soupes, potages et veloutés",
 "url": "https://www.picard.fr/produits/veloute-courge-butternut-patate-douce-girolle-000000000000068070.html"
-},
-"000000000000068089": {
-"format": "le bol de 150 g",
-"kilo": 15.33,
-"nom": "Açaï bowl à la purée de banane et d'açaï",
-"par": "kg",
-"prix": 2.3,
-"rayon": "Desserts › Pâtisseries › Pâtisseries individuelles",
-"url": "https://www.picard.fr/produits/acai-bowl-a-la-puree-de-banane-et-d-acai-000000000000068089.html"
 },
 "000000000000068090": {
 "format": "le sachet de 750 g",
@@ -6111,10 +5985,10 @@
 },
 "000000000000069976": {
 "format": "le sachet de 200 g",
-"kilo": 21.75,
+"kilo": 23.25,
 "nom": "Sauce aux Saint-Jacques et au Champagne",
 "par": "kg",
-"prix": 4.35,
+"prix": 4.65,
 "rayon": "Viandes et poissons › Fruits de mer › Sauces et condiments",
 "url": "https://www.picard.fr/produits/sauce-saint-jacques-champagne-000000000000069976.html"
 },
@@ -6343,15 +6217,6 @@
 "rayon": "Cuisine du monde › Types de plat › Bouchées, Brochettes",
 "url": "https://www.picard.fr/produits/8-gyoza-legumes-bouchees-vapeur-sauce-soja-000000000000072757.html"
 },
-"000000000000072919": {
-"format": "la boîte de 300 g",
-"kilo": 18.33,
-"nom": "Aubergine farcie à la grecque",
-"par": "kg",
-"prix": 5.5,
-"rayon": "Cuisine du monde › Pays › Plats Méditerranéens",
-"url": "https://www.picard.fr/produits/aubergine-farcie-grecque-000000000000072919.html"
-},
 "000000000000072971": {
 "format": "la boîte de 225 g",
 "kilo": 35.51,
@@ -6397,24 +6262,6 @@
 "rayon": "Glaces et sorbets › Types, Formats › Glaces pour enfants",
 "url": "https://www.picard.fr/produits/6-tutti-frutti-000000000000073048.html"
 },
-"000000000000073049": {
-"format": "le sachet de 655 g",
-"kilo": 4.12,
-"nom": "16 tubes, sorbets plein fruit et glace à l'eau",
-"par": "kg",
-"prix": 2.7,
-"rayon": "Glaces et sorbets › Types, Formats › Glaces pour enfants",
-"url": "https://www.picard.fr/produits/16-tubes-sorbets-plein-fruit-glace-eau-000000000000073049.html"
-},
-"000000000000073063": {
-"format": "la boîte de 270 g",
-"kilo": 10.37,
-"nom": "6 bâtonnets fruits",
-"par": "kg",
-"prix": 2.8,
-"rayon": "Glaces et sorbets › Types, Formats › Glaces pour enfants",
-"url": "https://www.picard.fr/produits/6-batonnets-fruits-000000000000073063.html"
-},
 "000000000000073090": {
 "format": "le bac de 380 g",
 "kilo": 14.73,
@@ -6451,15 +6298,6 @@
 "rayon": "Glaces et sorbets › Types, Formats › Cônes glacés",
 "url": "https://www.picard.fr/produits/6-cones-glaces-citron-framboise-000000000000073150.html"
 },
-"000000000000073151": {
-"format": "la boîte de 489 g",
-"kilo": 8.58,
-"nom": "6 cônes mangue-passion et noix de coco",
-"par": "kg",
-"prix": 4.2,
-"rayon": "Glaces et sorbets › Types, Formats › Cônes glacés",
-"url": "https://www.picard.fr/produits/6-cone-glaces-mangue-passion-000000000000073151.html"
-},
 "000000000000073153": {
 "format": "la boîte de 282 g",
 "kilo": 17.69,
@@ -6486,15 +6324,6 @@
 "prix": 4.2,
 "rayon": "Glaces et sorbets › Types, Formats › Cônes glacés",
 "url": "https://www.picard.fr/produits/6-cones-caramel-beurre-sale-000000000000073706.html"
-},
-"000000000000073722": {
-"format": "la boîte de 432 g",
-"kilo": 9.72,
-"nom": "6 cônes menthe",
-"par": "kg",
-"prix": 4.2,
-"rayon": "Glaces et sorbets › Types, Formats › Cônes glacés",
-"url": "https://www.picard.fr/produits/6-cones-menthe-000000000000073722.html"
 },
 "000000000000073871": {
 "format": "la boîte de 180 g",
@@ -7063,15 +6892,6 @@
 "rayon": "Légumes et fruits › Légumes › Champignons",
 "url": "https://www.picard.fr/produits/champignons-paris-eminces-bio-000000000000075473.html"
 },
-"000000000000075522": {
-"format": "le sachet de 450 g",
-"kilo": 13.31,
-"nom": "Mini-coeurs d'artichauts entiers, Pérou",
-"par": "kg",
-"prix": 5.99,
-"rayon": "Légumes et fruits › Légumes › Asperges, artichauts, avocat",
-"url": "https://www.picard.fr/produits/mini-coeurs-artichauts-entiers-000000000000075522.html"
-},
 "000000000000075530": {
 "format": "le sachet de 600 g",
 "kilo": 4.33,
@@ -7405,15 +7225,6 @@
 "rayon": "Desserts › Pâtisseries › Macarons, mignardises",
 "url": "https://www.picard.fr/produits/12-macarons-citron-speculos-fruits-rouges-chocolat-000000000000082085.html"
 },
-"000000000000082109": {
-"format": "la boîte de 145 g",
-"kilo": 37.93,
-"nom": "2 vacherins vanille-framboise",
-"par": "kg",
-"prix": 5.5,
-"rayon": "Desserts › Desserts glacés › Desserts glacés individuels",
-"url": "https://www.picard.fr/produits/2-vacherins-vanille-framboise-000000000000082109.html"
-},
 "000000000000082138": {
 "format": "la boîte de 590 g",
 "kilo": 27.1,
@@ -7441,15 +7252,6 @@
 "rayon": "Desserts › Pâtisseries › Tartes, tartelettes",
 "url": "https://www.picard.fr/produits/tarte-normande-000000000000082148.html"
 },
-"000000000000082149": {
-"format": "la boîte de 80 g",
-"kilo": 47.5,
-"nom": "Croustillant façon citron meringué, 1 part",
-"par": "kg",
-"prix": 3.8,
-"rayon": "Desserts › Pâtisseries › Desserts pâtissiers",
-"url": "https://www.picard.fr/produits/croustillant-citron-meringue-000000000000082149.html"
-},
 "000000000000082151": {
 "format": "la boîte de 160 g",
 "kilo": 15.62,
@@ -7467,15 +7269,6 @@
 "prix": 1.99,
 "rayon": "Pains et viennoiseries › Pains › Petits pains",
 "url": "https://www.picard.fr/produits/6-petits-pains-multigraines-000000000000082152.html"
-},
-"000000000000082161": {
-"format": "le sachet de 450 g",
-"kilo": 5.97,
-"nom": "Pain tranché céréales bio",
-"par": "kg",
-"prix": 2.69,
-"rayon": "Pains et viennoiseries › Pains › Pains BIO",
-"url": "https://www.picard.fr/produits/pain-tranche-cereales-bio-000000000000082161.html"
 },
 "000000000000082165": {
 "format": "la boîte de 80 g",
@@ -7927,24 +7720,6 @@
 "rayon": "Desserts › Pâtisseries › Tartes, tartelettes",
 "url": "https://www.picard.fr/produits/2-tartelet.-abricot-260g-000000000000082442.html"
 },
-"000000000000082443": {
-"format": "la boîte de 280 g",
-"kilo": 24.96,
-"nom": "Brioche feuilletée, pur beurre, 6 parts",
-"par": "kg",
-"prix": 6.99,
-"rayon": "Pains et viennoiseries › Viennoiseries › Brioches",
-"url": "https://www.picard.fr/produits/brioche-feuilletee-000000000000082443.html"
-},
-"000000000000082452": {
-"format": "la boîte de 95 g",
-"kilo": 31.47,
-"nom": "Cookie vibes chocolat blanc - framboise - matcha",
-"par": "kg",
-"prix": 2.99,
-"rayon": "Desserts › Pâtisseries › Pâtisseries individuelles",
-"url": "https://www.picard.fr/produits/cookie-vibes-chocolat-blanc-framboise-matcha-000000000000082452.html"
-},
 "000000000000082455": {
 "format": "la boîte de 60 g",
 "kilo": 49.83,
@@ -7998,15 +7773,6 @@
 "prix": 13.9,
 "rayon": "Desserts › Pâtisseries › Tartes, tartelettes",
 "url": "https://www.picard.fr/produits/tarte-choco-gourmande-000000000000082511.html"
-},
-"000000000000082518": {
-"format": "la boîte de 520 g",
-"kilo": 15.36,
-"nom": "Tarte fruits exotiques, 6 parts",
-"par": "kg",
-"prix": 7.99,
-"rayon": "Desserts › Pâtisseries › Tartes, tartelettes",
-"url": "https://www.picard.fr/produits/tarte-fruits-exotiques-000000000000082518.html"
 },
 "000000000000082521": {
 "format": "la boîte de 95 g",
@@ -8098,15 +7864,6 @@
 "rayon": "Pains et viennoiseries › Pâtes à cuire › Pâtes à tarte",
 "url": "https://www.picard.fr/produits/2-pates-sablee-pre-etalee-000000000000082577.html"
 },
-"000000000000082578": {
-"format": "la boîte de 500 g",
-"kilo": 10.2,
-"nom": "2 pâtes feuilletées Le Gall",
-"par": "kg",
-"prix": 5.1,
-"rayon": "Pains et viennoiseries › Pâtes à cuire › Pâtes à tarte",
-"url": "https://www.picard.fr/produits/2-pates-feuilletees-le-gall-000000000000082578.html"
-},
 "000000000000082582": {
 "format": "la boîte de 500 g",
 "kilo": 10.2,
@@ -8124,15 +7881,6 @@
 "prix": 9.99,
 "rayon": "Desserts › Pâtisseries › Desserts pâtissiers",
 "url": "https://www.picard.fr/produits/9-mini-coupes-patissieres-000000000000082603.html"
-},
-"000000000000082616": {
-"format": "la boîte de 95 g",
-"kilo": 42.0,
-"nom": "Chou chocolat au cacao Equateur - sésame, 1 part",
-"par": "kg",
-"prix": 3.99,
-"rayon": "Desserts › Pâtisseries › Desserts pâtissiers",
-"url": "https://www.picard.fr/produits/chou-chocolat-au-cacao-equateur---sesame-000000000000082616.html"
 },
 "000000000000082628": {
 "format": "la boîte de 100 g",
@@ -8188,15 +7936,6 @@
 "rayon": "Desserts › Pâtisseries › Galettes",
 "url": "https://www.picard.fr/produits/galette-cookies-000000000000082650.html"
 },
-"000000000000082705": {
-"format": "la boîte de 90 g",
-"kilo": 28.88,
-"nom": "Brioche à la cannelle",
-"par": "kg",
-"prix": 2.6,
-"rayon": "Cuisine du monde › Types de plat › Desserts du monde",
-"url": "https://www.picard.fr/produits/brioche-cannelle-000000000000082705.html"
-},
 "000000000000082739": {
 "format": "la boîte de 240 g",
 "kilo": 16.62,
@@ -8251,15 +7990,6 @@
 "rayon": "Pains et viennoiseries › Viennoiseries › Brioches",
 "url": "https://www.picard.fr/produits/2-brioches-facon-pain-perdu-sauce-caramel-000000000000082838.html"
 },
-"000000000000082888": {
-"format": "la pièce de 985 g",
-"kilo": 18.78,
-"nom": "Pyramide de sorbet, 30 boules, 12 à 15 parts",
-"par": "kg",
-"prix": 18.5,
-"rayon": "Desserts › Desserts glacés",
-"url": "https://www.picard.fr/produits/pyramide-sorbet-30-boules-12-15-parts-000000000000082888.html"
-},
 "000000000000082901": {
 "format": "la boîte de 210 g",
 "kilo": 23.76,
@@ -8305,21 +8035,12 @@
 "rayon": "Plats cuisinés › Gammes › Snack Now",
 "url": "https://www.picard.fr/produits/pizza-4-fromages-000000000000083027.html"
 },
-"000000000000083069": {
-"format": "la boîte de 160 g",
-"kilo": 30.62,
-"nom": "Bagel saumon fumé, fromage frais, ciboulette",
-"par": "kg",
-"prix": 4.9,
-"rayon": "Plats cuisinés › Gammes › Snack Now",
-"url": "https://www.picard.fr/produits/bagel-saumon-fume-fromage-frais-ciboulette-000000000000083069.html"
-},
 "000000000000083085": {
 "format": "la boîte de 180 g",
-"kilo": 38.83,
+"kilo": 41.66,
 "nom": "2 millefeuilles de saumon fumé",
 "par": "kg",
-"prix": 6.99,
+"prix": 7.5,
 "rayon": "Apéritifs et entrées › Entrées › Entrées froides",
 "url": "https://www.picard.fr/produits/2-millefeuilles-saumon-fume-000000000000083085.html"
 },
@@ -8404,15 +8125,6 @@
 "rayon": "Glaces et sorbets",
 "url": "https://www.picard.fr/produits/sorbet-mangue-passion-000000000000084025.html"
 },
-"000000000000084028": {
-"format": "le bac de 380 g",
-"kilo": 14.73,
-"nom": "Sorbet Le citron Pure Sélection",
-"par": "kg",
-"prix": 5.6,
-"rayon": "Glaces et sorbets › Marques › Pure sélection",
-"url": "https://www.picard.fr/produits/sorbet-citron-000000000000084028.html"
-},
 "000000000000084029": {
 "format": "le bac de 380 g",
 "kilo": 15.26,
@@ -8439,33 +8151,6 @@
 "prix": 4.6,
 "rayon": "Glaces et sorbets › Marques › Fou de",
 "url": "https://www.picard.fr/produits/creme-glacee-chocolat-avec-pepites-chocolat-000000000000084055.html"
-},
-"000000000000084087": {
-"format": "le pot de 378 g",
-"kilo": 16.93,
-"nom": "Sorbet abricot royal du Roussillon, La Belle Aude",
-"par": "kg",
-"prix": 6.4,
-"rayon": "Glaces et sorbets › Types, Formats › Pots de glace",
-"url": "https://www.picard.fr/produits/abricot-royal-roussillon-belle-aude-000000000000084087.html"
-},
-"000000000000084095": {
-"format": "le bac de 650 g",
-"kilo": 6.76,
-"nom": "Sorbet citron vert",
-"par": "kg",
-"prix": 4.4,
-"rayon": "Glaces et sorbets › Marques › Fou de",
-"url": "https://www.picard.fr/produits/sorbet-citron-vert-000000000000084095.html"
-},
-"000000000000084096": {
-"format": "le bac de 650 g",
-"kilo": 6.46,
-"nom": "Sorbet fraise",
-"par": "kg",
-"prix": 4.2,
-"rayon": "Glaces et sorbets › Marques › Fou de",
-"url": "https://www.picard.fr/produits/sorbet-fraise-000000000000084096.html"
 },
 "000000000000084097": {
 "format": "le bac de 650 g",
@@ -8629,15 +8314,6 @@
 "rayon": "Glaces et sorbets › Types, Formats › Crèmes glacées",
 "url": "https://www.picard.fr/produits/vanilla-caramel-brownie-000000000000084184.html"
 },
-"000000000000084186": {
-"format": "le pot de 363 g",
-"kilo": 17.63,
-"nom": "Crème glacée noisette pralinée, La Belle Aude",
-"par": "kg",
-"prix": 6.4,
-"rayon": "Glaces et sorbets › Types, Formats › Pots de glace",
-"url": "https://www.picard.fr/produits/creme-glacee-noisette-pralinee-belle-aude-000000000000084186.html"
-},
 "000000000000084187": {
 "format": "la boîte de 460 g",
 "kilo": 21.71,
@@ -8664,15 +8340,6 @@
 "prix": 2.5,
 "rayon": "Glaces et sorbets › Types, Formats › Pots de glace",
 "url": "https://www.picard.fr/produits/pot-glace-sorbet-facon-pavlova-000000000000084218.html"
-},
-"000000000000084220": {
-"format": "le pot de 102 g",
-"kilo": 24.5,
-"nom": "Sorbet mangue-passion",
-"par": "kg",
-"prix": 2.5,
-"rayon": "Glaces et sorbets › Marques › Délices d'un instant",
-"url": "https://www.picard.fr/produits/1-pot-mangue-passion-102g-000000000000084220.html"
 },
 "000000000000084227": {
 "format": "la boîte de 282 g",
@@ -8773,15 +8440,6 @@
 "rayon": "Glaces et sorbets › Types, Formats › Glaces à l'italienne",
 "url": "https://www.picard.fr/produits/creme-glacee-cappuccino-000000000000084293.html"
 },
-"000000000000084296": {
-"format": "le pot de 168 g",
-"kilo": 14.88,
-"nom": "Crème glacée sésame noir",
-"par": "kg",
-"prix": 2.5,
-"rayon": "Glaces et sorbets",
-"url": "https://www.picard.fr/produits/pot-glace-sesame-noir-000000000000084296.html"
-},
 "000000000000084300": {
 "format": "la boîte de 270 g",
 "kilo": 17.4,
@@ -8800,24 +8458,6 @@
 "rayon": "Glaces et sorbets › Marques › Délices d'un instant",
 "url": "https://www.picard.fr/produits/cookie-glace-000000000000084301.html"
 },
-"000000000000084303": {
-"format": "bâtonnet de 64 g",
-"kilo": 31.09,
-"nom": "1 bâtonnet chocolat fleur de sel",
-"par": "kg",
-"prix": 1.99,
-"rayon": "Glaces et sorbets › Marques › Délices d'un instant",
-"url": "https://www.picard.fr/produits/batonnet-glace-chocolat-fleur-de-sel-000000000000084303.html"
-},
-"000000000000084304": {
-"format": "bâtonnet de 62 g",
-"kilo": 32.09,
-"nom": "1 bâtonnet fraise basilic",
-"par": "kg",
-"prix": 1.99,
-"rayon": "Glaces et sorbets › Marques › Délices d'un instant",
-"url": "https://www.picard.fr/produits/batonnet-fraise-basilic-000000000000084304.html"
-},
 "000000000000084310": {
 "format": "la pièce de 26 g",
 "kilo": 38.07,
@@ -8826,15 +8466,6 @@
 "prix": 0.99,
 "rayon": "Desserts › Desserts glacés › Mochis",
 "url": "https://www.picard.fr/produits/mochi-glace-mangue-000000000000084310.html"
-},
-"000000000000084311": {
-"format": "la pièce de 26 g",
-"kilo": 38.07,
-"nom": "1 mochi sésame noir",
-"par": "kg",
-"prix": 0.99,
-"rayon": "Desserts › Desserts glacés › Mochis",
-"url": "https://www.picard.fr/produits/mochi-glace-sesame-noir-000000000000084311.html"
 },
 "000000000000084312": {
 "format": "la pièce de 26 g",
@@ -8863,33 +8494,6 @@
 "rayon": "Glaces et sorbets › Marques › Magnum",
 "url": "https://www.picard.fr/produits/6-mini-magnum-double-caramel-000000000000084318.html"
 },
-"000000000000084321": {
-"format": "le pot de 378 g",
-"kilo": 16.93,
-"nom": "Orange sanguine, sorbet plein fruit La Belle Aude",
-"par": "kg",
-"prix": 6.4,
-"rayon": "Glaces et sorbets › Parfums › Agrumes",
-"url": "https://www.picard.fr/produits/orange-sanguine-b.-aude-000000000000084321.html"
-},
-"000000000000084322": {
-"format": "la boîte de 340 g",
-"kilo": 17.61,
-"nom": "Glace Collection provence 4 parfums",
-"par": "kg",
-"prix": 5.99,
-"rayon": "Glaces et sorbets › Types, Formats › Pots de glace",
-"url": "https://www.picard.fr/produits/glace-collection-provence-4-parfums-000000000000084322.html"
-},
-"000000000000084324": {
-"format": "la boîte de 340 g",
-"kilo": 17.61,
-"nom": "Sorbet Collection été 4 parfums,Maison de la glace",
-"par": "kg",
-"prix": 5.99,
-"rayon": "Glaces et sorbets › Types, Formats › Pots de glace",
-"url": "https://www.picard.fr/produits/sorbet-collection-ete-000000000000084324.html"
-},
 "000000000000084332": {
 "format": "la boîte de 208 g",
 "kilo": 23.99,
@@ -8898,33 +8502,6 @@
 "prix": 4.99,
 "rayon": "Glaces et sorbets › Types, Formats › Glaces pour enfants",
 "url": "https://www.picard.fr/produits/4-smarties-pop-up-208g-000000000000084332.html"
-},
-"000000000000084336": {
-"format": "la boîte de 136 g",
-"kilo": 36.69,
-"nom": "2 omelettes norvégiennes",
-"par": "kg",
-"prix": 4.99,
-"rayon": "Desserts › Desserts glacés › Desserts glacés individuels",
-"url": "https://www.picard.fr/produits/2-omelette-norvegienne-000000000000084336.html"
-},
-"000000000000084337": {
-"format": "la boîte de 480 g",
-"kilo": 22.89,
-"nom": "Bûche glacée 3 chocolats, façon rocher, 8 parts",
-"par": "kg",
-"prix": 10.99,
-"rayon": "Glaces et sorbets › Types, Formats › Bûches glacées",
-"url": "https://www.picard.fr/produits/buche-glacee-3-chocolats-000000000000084337.html"
-},
-"000000000000084338": {
-"format": "la boîte de 540 g",
-"kilo": 18.5,
-"nom": "Bûche glacée fruits rouges-pomme, poire, 8 parts",
-"par": "kg",
-"prix": 9.99,
-"rayon": "Glaces et sorbets › Types, Formats › Bûches glacées",
-"url": "https://www.picard.fr/produits/buche-glacee-fruits-rouges-pomme-poire-000000000000084338.html"
 },
 "000000000000084345": {
 "format": "la boîte de 310 g",
@@ -8962,15 +8539,6 @@
 "rayon": "Glaces et sorbets › Marques › Magnum",
 "url": "https://www.picard.fr/produits/4-magnum-white-chocolate-000000000000084356.html"
 },
-"000000000000084358": {
-"format": "le bac de 380 g",
-"kilo": 14.73,
-"nom": "Sorbet La noix de coco",
-"par": "kg",
-"prix": 5.6,
-"rayon": "Glaces et sorbets › Marques › Pure sélection",
-"url": "https://www.picard.fr/produits/sorbet-noix-coco-pure-selection-000000000000084358.html"
-},
 "000000000000084359": {
 "format": "la boîte de 222 g",
 "kilo": 22.47,
@@ -8989,15 +8557,6 @@
 "rayon": "Desserts › Desserts glacés › Mochis",
 "url": "https://www.picard.fr/produits/2-mochis-glaces-coco-000000000000084360.html"
 },
-"000000000000084361": {
-"format": "la boîte de 110 g",
-"kilo": 40.9,
-"nom": "2 moutons glacés, décors en pop-corn",
-"par": "kg",
-"prix": 4.5,
-"rayon": "Glaces et sorbets › Types, Formats › Glaces pour enfants",
-"url": "https://www.picard.fr/produits/2-moutons-glaces-000000000000084361.html"
-},
 "000000000000084363": {
 "format": "la boîte de 120 g",
 "kilo": 37.5,
@@ -9015,24 +8574,6 @@
 "prix": 2.99,
 "rayon": "Glaces et sorbets › Types, Formats › Glaces à l'italienne",
 "url": "https://www.picard.fr/produits/creme-glace-fior-di-latte-000000000000084364.html"
-},
-"000000000000084367": {
-"format": "le pot de 102 g",
-"kilo": 24.5,
-"nom": "Sorbet citron - yuzu",
-"par": "kg",
-"prix": 2.5,
-"rayon": "Glaces et sorbets › Marques › Délices d'un instant",
-"url": "https://www.picard.fr/produits/sorbet-citron-yuzu-000000000000084367.html"
-},
-"000000000000084382": {
-"format": "la boîte de 290 g",
-"kilo": 12.41,
-"nom": "5 bâtonnets pomme, goyave, framboise",
-"par": "kg",
-"prix": 3.6,
-"rayon": "Glaces et sorbets › Types, Formats › Bâtonnets de glace, barres glacées",
-"url": "https://www.picard.fr/produits/5-batonnets-pomme-goyave-framboise-000000000000084382.html"
 },
 "000000000000084406": {
 "format": "le bac de 200 g",
@@ -9079,24 +8620,6 @@
 "rayon": "Glaces et sorbets › Marques › Fou de",
 "url": "https://www.picard.fr/produits/sorbet-fruits-rouges-650g-000000000000084425.html"
 },
-"000000000000084435": {
-"format": "la boîte de 270 g",
-"kilo": 17.4,
-"nom": "4 bâtonnets spéculoos",
-"par": "kg",
-"prix": 4.7,
-"rayon": "Glaces et sorbets › Types, Formats › Bâtonnets de glace, barres glacées",
-"url": "https://www.picard.fr/produits/4-batonnets-speculoos-000000000000084435.html"
-},
-"000000000000084451": {
-"format": "le bac de 380 g",
-"kilo": 14.73,
-"nom": "Sorbet L'ananas Pure Sélection",
-"par": "kg",
-"prix": 5.6,
-"rayon": "Glaces et sorbets › Marques › Pure sélection",
-"url": "https://www.picard.fr/produits/sorbet-ananas-pure-selection-000000000000084451.html"
-},
 "000000000000084453": {
 "format": "la boîte de 390 g",
 "kilo": 23.05,
@@ -9123,15 +8646,6 @@
 "prix": 3.99,
 "rayon": "Glaces et sorbets › Types, Formats › Pots de glace",
 "url": "https://www.picard.fr/produits/4-sundaes-vanille-sauce-framboise-000000000000084458.html"
-},
-"000000000000084460": {
-"format": "la boîte de 210 g",
-"kilo": 14.23,
-"nom": "6 mini-bâtonnets fraise orange",
-"par": "kg",
-"prix": 2.99,
-"rayon": "Glaces et sorbets › Types, Formats › Glaces pour enfants",
-"url": "https://www.picard.fr/produits/6-mini-batonnets-fraise-orange-000000000000084460.html"
 },
 "000000000000084485": {
 "format": "le pot de 80 g",
@@ -9286,15 +8800,6 @@
 "rayon": "Glaces et sorbets › Marques › Magnum",
 "url": "https://www.picard.fr/produits/6-mini-magnum-utopia-000000000000084538.html"
 },
-"000000000000084541": {
-"format": "bâtonnet de 70 g",
-"kilo": 35.71,
-"nom": "Bâtonnet vanille sauce caramel aromatisée",
-"par": "kg",
-"prix": 2.5,
-"rayon": "Glaces et sorbets › Types, Formats › Bâtonnets de glace, barres glacées",
-"url": "https://www.picard.fr/produits/batonnet-vanille-sauce-caramel-aromatisee-000000000000084541.html"
-},
 "000000000000084542": {
 "format": "la boîte de 260 g",
 "kilo": 22.69,
@@ -9367,33 +8872,6 @@
 "rayon": "Glaces et sorbets › Types, Formats › Bûches glacées",
 "url": "https://www.picard.fr/produits/buche-glacee-poire-belle-helene-000000000000084556.html"
 },
-"000000000000084557": {
-"format": "la boîte de 284 g",
-"kilo": 19.36,
-"nom": "4 bâtonnets NUII pistache",
-"par": "kg",
-"prix": 5.5,
-"rayon": "Glaces et sorbets › Types, Formats › Bâtonnets de glace, barres glacées",
-"url": "https://www.picard.fr/produits/4-batonnets-nuii-pistache-000000000000084557.html"
-},
-"000000000000084558": {
-"format": "la boîte de 282 g",
-"kilo": 12.41,
-"nom": "6 bâtonnets Oasis so Fruiz",
-"par": "kg",
-"prix": 3.5,
-"rayon": "Glaces et sorbets › Types, Formats › Bâtonnets de glace, barres glacées",
-"url": "https://www.picard.fr/produits/6-batonnets-oasis-so-fruiz-000000000000084558.html"
-},
-"000000000000084560": {
-"format": "la boîte de 120 g",
-"kilo": 36.66,
-"nom": "2 monstres glacés",
-"par": "kg",
-"prix": 4.4,
-"rayon": "Desserts › Desserts glacés › Desserts glacés individuels",
-"url": "https://www.picard.fr/produits/2-monstres-halloween-glaces-000000000000084560.html"
-},
 "000000000000084561": {
 "format": "le pot de 388 g",
 "kilo": 17.52,
@@ -9403,42 +8881,6 @@
 "rayon": "Glaces et sorbets › Marques › Glaces Ben & Jerry's",
 "url": "https://www.picard.fr/produits/pot-brookies-cream-b-j-000000000000084561.html"
 },
-"000000000000084562": {
-"format": "la boîte de 252 g",
-"kilo": 18.65,
-"nom": "4 bâtonnets vanille noisette",
-"par": "kg",
-"prix": 4.7,
-"rayon": "Glaces et sorbets › Types, Formats › Bâtonnets de glace, barres glacées",
-"url": "https://www.picard.fr/produits/4-batonnets-vanille-noisette-000000000000084562.html"
-},
-"000000000000084566": {
-"format": "la boîte de 348 g",
-"kilo": 8.59,
-"nom": "6 bâtonnets menthe, glace à l'eau",
-"par": "kg",
-"prix": 2.99,
-"rayon": "Glaces et sorbets › Types, Formats › Glaces pour enfants",
-"url": "https://www.picard.fr/produits/6-batonnets-menthe-000000000000084566.html"
-},
-"000000000000084567": {
-"format": "bâtonnet de 64 g",
-"kilo": 31.09,
-"nom": "1 bâtonnet citron yuzu menthe",
-"par": "kg",
-"prix": 1.99,
-"rayon": "Glaces et sorbets › Marques › Délices d'un instant",
-"url": "https://www.picard.fr/produits/batonnet-citron-yuzu-menthe-000000000000084567.html"
-},
-"000000000000084568": {
-"format": "la boîte de 275 g",
-"kilo": 13.09,
-"nom": "5 bâtonnets pomme, orange sanguine, bergamote",
-"par": "kg",
-"prix": 3.6,
-"rayon": "Glaces et sorbets › Types, Formats › Bâtonnets de glace, barres glacées",
-"url": "https://www.picard.fr/produits/5-batonnets-glaces-pomme-orange-000000000000084568.html"
-},
 "000000000000084569": {
 "format": "la boîte de 560 g",
 "kilo": 35.69,
@@ -9447,15 +8889,6 @@
 "prix": 19.99,
 "rayon": "Glaces et sorbets › Types, Formats › Bûches glacées",
 "url": "https://www.picard.fr/produits/buche-glacee-stracciatella-000000000000084569.html"
-},
-"000000000000084570": {
-"format": "la boîte de 275 g",
-"kilo": 13.09,
-"nom": "5 bâtonnets mangue ananas coco",
-"par": "kg",
-"prix": 3.6,
-"rayon": "Glaces et sorbets › Types, Formats › Sorbets",
-"url": "https://www.picard.fr/produits/5-batonnets-mangue-ananas-coco-000000000000084570.html"
 },
 "000000000000084573": {
 "format": "bâtonnet de 70 g",
@@ -9520,24 +8953,6 @@
 "rayon": "Desserts › Desserts glacés",
 "url": "https://www.picard.fr/produits/feuillete-glace-tiramisu-000000000000084581.html"
 },
-"000000000000084583": {
-"format": "la boîte de 432 g",
-"kilo": 9.72,
-"nom": "6 cônes vanille rhum raisin",
-"par": "kg",
-"prix": 4.2,
-"rayon": "Glaces et sorbets › Types, Formats › Cônes glacés",
-"url": "https://www.picard.fr/produits/6-cones-glaces-rhum-raisin-vanille-000000000000084583.html"
-},
-"000000000000084584": {
-"format": "l'étui de 60 g",
-"kilo": 33.16,
-"nom": "Barre glacée cacahuète",
-"par": "kg",
-"prix": 1.99,
-"rayon": "Glaces et sorbets › Types, Formats › Bâtonnets de glace, barres glacées",
-"url": "https://www.picard.fr/produits/1-barre-glacee-cacahuete-000000000000084584.html"
-},
 "000000000000084585": {
 "format": "l'étui de 60 g",
 "kilo": 33.16,
@@ -9547,21 +8962,12 @@
 "rayon": "Glaces et sorbets › Marques › Délices d'un instant",
 "url": "https://www.picard.fr/produits/1-barre-glacee-noisette-000000000000084585.html"
 },
-"000000000000084586": {
-"format": "la boîte de 348 g",
-"kilo": 8.59,
-"nom": "6 bâtonnets orange glace à l'eau",
-"par": "kg",
-"prix": 2.99,
-"rayon": "Glaces et sorbets › Types, Formats › Sorbets",
-"url": "https://www.picard.fr/produits/6-batonnets-orange-000000000000084586.html"
-},
 "000000000000084592": {
 "format": "la boîte de 580 g",
-"kilo": 36.18,
+"kilo": 34.46,
 "nom": "Bûche glacée bougies enchantées, 8 parts",
 "par": "kg",
-"prix": 20.99,
+"prix": 19.99,
 "rayon": "Glaces et sorbets › Types, Formats › Bûches glacées",
 "url": "https://www.picard.fr/produits/buche-glacee-vegane-bougies-enchantees-000000000000084592.html"
 },
@@ -9619,24 +9025,6 @@
 "rayon": "Glaces et sorbets › Types, Formats › Bûches glacées",
 "url": "https://www.picard.fr/produits/buche-glacee-exotique-000000000000084615.html"
 },
-"000000000000084625": {
-"format": "la boîte de 605 g",
-"kilo": 33.04,
-"nom": "Bûche glacée La magie des cadeaux, 8 parts",
-"par": "kg",
-"prix": 19.99,
-"rayon": "Desserts › Desserts glacés › Desserts glacés à partager",
-"url": "https://www.picard.fr/produits/buche-glacee-la-magie-des-cadeaux-000000000000084625.html"
-},
-"000000000000084628": {
-"format": "la boîte de 260 g",
-"kilo": 22.69,
-"nom": "4 cônes Magnum mangue et chocolat blanc",
-"par": "kg",
-"prix": 5.9,
-"rayon": "Glaces et sorbets › Marques › Magnum",
-"url": "https://www.picard.fr/produits/4-cones-magnum-mangue-et-chocolat-blanc-000000000000084628.html"
-},
 "000000000000084635": {
 "format": "la boîte de 480 g",
 "kilo": 41.64,
@@ -9654,33 +9042,6 @@
 "prix": 19.99,
 "rayon": "Glaces et sorbets › Types, Formats › Bûches glacées",
 "url": "https://www.picard.fr/produits/dessert-glace-bio-collection-rubis-000000000000084641.html"
-},
-"000000000000084642": {
-"format": "la boîte de 290 g",
-"kilo": 12.41,
-"nom": "5 bâtonnets fraise framboise poivron",
-"par": "kg",
-"prix": 3.6,
-"rayon": "Glaces et sorbets › Parfums › Fraises, Fruits rouges",
-"url": "https://www.picard.fr/produits/5-batonnets-fraise-framboise-poivron-000000000000084642.html"
-},
-"000000000000084643": {
-"format": "la boîte de 240 g",
-"kilo": 15.0,
-"nom": "6 bâtonnets chocolat",
-"par": "kg",
-"prix": 3.6,
-"rayon": "Glaces et sorbets › Types, Formats › Bâtonnets de glace, barres glacées",
-"url": "https://www.picard.fr/produits/6-batonnets-chocolat-000000000000084643.html"
-},
-"000000000000084644": {
-"format": "la boîte de 240 g",
-"kilo": 15.0,
-"nom": "6 bâtonnets vanille",
-"par": "kg",
-"prix": 3.6,
-"rayon": "Glaces et sorbets › Types, Formats › Bâtonnets de glace, barres glacées",
-"url": "https://www.picard.fr/produits/6-batonnets-vanille-000000000000084644.html"
 },
 "000000000000084646": {
 "format": "le bac de 200 g",
@@ -11076,21 +10437,12 @@
 },
 "000000000000086023": {
 "format": "barquette de 350 g",
-"kilo": 19.14,
+"kilo": 18.0,
 "nom": "Saumon en croûte d'amande, risotto",
 "par": "kg",
-"prix": 6.7,
+"prix": 6.3,
 "rayon": "Plats cuisinés › Gammes › Bons petits plats",
 "url": "https://www.picard.fr/produits/saumon-croute-amande-risotto-000000000000086023.html"
-},
-"000000000000086028": {
-"format": "barquette de 350 g",
-"kilo": 17.11,
-"nom": "Boeuf mariné, nouilles, légumes sautés, sauce soja",
-"par": "kg",
-"prix": 5.99,
-"rayon": "Plats cuisinés › Gammes › Bons petits plats",
-"url": "https://www.picard.fr/produits/boeuf-marine-nouilles-legumes-sautes-sauce-soja-000000000000086028.html"
 },
 "000000000000086033": {
 "format": "le sachet de 900 g",
@@ -11100,15 +10452,6 @@
 "prix": 5.3,
 "rayon": "Plats cuisinés › Gammes › Esprit de famille",
 "url": "https://www.picard.fr/produits/poelee-gnocchis-tomates-mozzarella-000000000000086033.html"
-},
-"000000000000086062": {
-"format": "barquette de 300 g",
-"kilo": 13.3,
-"nom": "Melanzane alla parmigiana, aubergines parmesane",
-"par": "kg",
-"prix": 3.99,
-"rayon": "Plats cuisinés › Formats › Plats individuels",
-"url": "https://www.picard.fr/produits/aubergines-parmesane-000000000000086062.html"
 },
 "000000000000086068": {
 "format": "barquette de 350 g",
@@ -11272,15 +10615,6 @@
 "rayon": "Apéritifs et entrées › Apéritifs › Apéritifs exotiques, tapas",
 "url": "https://www.picard.fr/produits/houmous-000000000000086166.html"
 },
-"000000000000086170": {
-"format": "le bol de 250 g",
-"kilo": 17.2,
-"nom": "Moussaka à la libanaise",
-"par": "kg",
-"prix": 4.3,
-"rayon": "Cuisine du monde › Pays › Plats Méditerranéens",
-"url": "https://www.picard.fr/produits/moussaka-libanaise-000000000000086170.html"
-},
 "000000000000086175": {
 "format": "barquette de 300 g",
 "kilo": 9.96,
@@ -11416,15 +10750,6 @@
 "rayon": "Plats cuisinés › Gammes › Plus d'équilibre",
 "url": "https://www.picard.fr/produits/aiguillettes-poulet-miel-epices-000000000000086248.html"
 },
-"000000000000086261": {
-"format": "l'étui de 152 g",
-"kilo": 28.28,
-"nom": "12 mini gyoza Cuisine Evasion",
-"par": "kg",
-"prix": 4.3,
-"rayon": "Cuisine du monde › Pays › Plats japonais",
-"url": "https://www.picard.fr/produits/12-mini-gyoza-000000000000086261.html"
-},
 "000000000000086267": {
 "format": "la boîte de 160 g",
 "kilo": 27.43,
@@ -11496,15 +10821,6 @@
 "prix": 19.99,
 "rayon": "Plats cuisinés › Types de plats cuisinés › Plats de fêtes",
 "url": "https://www.picard.fr/produits/lotte-du-cap-crevettes-et-saint-jacques-sauce-au-riesling-000000000000086351.html"
-},
-"000000000000086357": {
-"format": "la boîte de 350 g",
-"kilo": 15.71,
-"nom": "Truffade de l'Aubrac",
-"par": "kg",
-"prix": 5.5,
-"rayon": "Plats cuisinés › Types de plats cuisinés › Plats cuisinés végétariens",
-"url": "https://www.picard.fr/produits/truffade-de-l-aubrac-000000000000086357.html"
 },
 "000000000000086360": {
 "format": "le sachet de 500 g",
@@ -11794,15 +11110,6 @@
 "rayon": "Cuisine du monde › Types de plat › Plats cuisinés",
 "url": "https://www.picard.fr/produits/colombo-poulet-350g-000000000000086489.html"
 },
-"000000000000086490": {
-"format": "la boîte de 178 g",
-"kilo": 20.78,
-"nom": "4 bâtonnets chocolat noisette",
-"par": "kg",
-"prix": 3.7,
-"rayon": "Glaces et sorbets › Types, Formats › Glaces vegan",
-"url": "https://www.picard.fr/produits/4-batonnets-chocolat-noisette-000000000000086490.html"
-},
 "000000000000086491": {
 "format": "la boîte de 220 g",
 "kilo": 21.77,
@@ -11893,15 +11200,6 @@
 "rayon": "Plats cuisinés › Types de plats cuisinés › Couscous, pâtes, risottos",
 "url": "https://www.picard.fr/produits/900g-pates%2Ffrom-brebis-000000000000086508.html"
 },
-"000000000000086512": {
-"format": "la boîte de 350 g",
-"kilo": 14.25,
-"nom": "Chicken curry balti, poulet, riz, sce curry balti",
-"par": "kg",
-"prix": 4.99,
-"rayon": "Plats cuisinés › Types de plats cuisinés › Plats du monde",
-"url": "https://www.picard.fr/produits/chicken-curry-balti-000000000000086512.html"
-},
 "000000000000086513": {
 "format": "la boîte de 120 g",
 "kilo": 41.58,
@@ -11910,15 +11208,6 @@
 "prix": 4.99,
 "rayon": "Cuisine du monde › Pays › Plats Amérique Latine",
 "url": "https://www.picard.fr/produits/8-tostadas-120g-000000000000086513.html"
-},
-"000000000000086517": {
-"format": "la boîte de 240 g",
-"kilo": 24.95,
-"nom": "6 brochettes de poulet tandoori",
-"par": "kg",
-"prix": 5.99,
-"rayon": "Cuisine du monde › Types de plat › Bouchées, Brochettes",
-"url": "https://www.picard.fr/produits/6-brochettes-poulet-tandoori-000000000000086517.html"
 },
 "000000000000086521": {
 "format": "le sachet de 800 g",
@@ -12010,15 +11299,6 @@
 "rayon": "Plats cuisinés › Gammes › Formule Express",
 "url": "https://www.picard.fr/produits/gnocchi-aux-cepes-et-aux-champignons-de-paris-000000000000086542.html"
 },
-"000000000000086543": {
-"format": "barquette de 350 g",
-"kilo": 19.97,
-"nom": "St-Jacques, riz noir duo de carottes,sce lait coco",
-"par": "kg",
-"prix": 6.99,
-"rayon": "Plats cuisinés › Types de plats cuisinés › Plats de fêtes",
-"url": "https://www.picard.fr/produits/saint-jacques-msc-riz-noir-au-citron-duo-de-carottes-sauce-au-lait-000000000000086543.html"
-},
 "000000000000086547": {
 "format": "l'étui de 180 g",
 "kilo": 19.44,
@@ -12054,24 +11334,6 @@
 "prix": 3.99,
 "rayon": "Légumes et fruits › Légumes › Mélanges de légumes",
 "url": "https://www.picard.fr/produits/garniture-de-cuisson-200g-000000000000086552.html"
-},
-"000000000000086554": {
-"format": "barquette de 350 g",
-"kilo": 19.97,
-"nom": "Cabillaud en croûte, écrasé de patate douce",
-"par": "kg",
-"prix": 6.99,
-"rayon": "Plats cuisinés › Types de plats cuisinés › Plats de fêtes",
-"url": "https://www.picard.fr/produits/cabillaud-en-croute-de-noisettes-ecrase-de-patate-douce-legumes-000000000000086554.html"
-},
-"000000000000086557": {
-"format": "la boîte de 350 g",
-"kilo": 15.71,
-"nom": "Gratin de Spaetzle au munster",
-"par": "kg",
-"prix": 5.5,
-"rayon": "Plats cuisinés › Types de plats cuisinés › Gratins, parmentiers, lasagnes",
-"url": "https://www.picard.fr/produits/gratin-de-spaetzle-au-munster-000000000000086557.html"
 },
 "000000000000086580": {
 "format": "le plat de 850 g",
@@ -12126,15 +11388,6 @@
 "prix": 4.95,
 "rayon": "Plats cuisinés › Gammes › Plus d'équilibre",
 "url": "https://www.picard.fr/produits/boeuf-sce-marchand-vin-000000000000086608.html"
-},
-"000000000000086609": {
-"format": "barquette de 330 g",
-"kilo": 14.39,
-"nom": "Filets de maquereau, pâtes orzo, légumes du soleil",
-"par": "kg",
-"prix": 4.75,
-"rayon": "Plats cuisinés › Gammes › Plus d'équilibre",
-"url": "https://www.picard.fr/produits/filets-de-maquereau-sauce-a-la-provencale-000000000000086609.html"
 },
 "000000000000086611": {
 "format": "le bol de 350 g",
@@ -12199,15 +11452,6 @@
 "rayon": "Plats cuisinés › Types de plats cuisinés › Poissons, fruits de mer cuisinés",
 "url": "https://www.picard.fr/produits/navarin-de-la-mer-000000000000086637.html"
 },
-"000000000000086640": {
-"format": "la boîte de 50 g",
-"kilo": 20.0,
-"nom": "Kkwabaegi, beignet torsadé au sucre, cannelle",
-"par": "kg",
-"prix": 1.0,
-"rayon": "Cuisine du monde › Types de plat › Desserts du monde",
-"url": "https://www.picard.fr/produits/kkwabaegi-000000000000086640.html"
-},
 "000000000000086642": {
 "format": "barquette de 400 g",
 "kilo": 8.37,
@@ -12270,24 +11514,6 @@
 "prix": 2.6,
 "rayon": "Plats cuisinés › Gammes › Formule Express",
 "url": "https://www.picard.fr/produits/riz-cantonais-300g-fe-000000000000086702.html"
-},
-"000000000000086703": {
-"format": "barquette de 300 g",
-"kilo": 8.66,
-"nom": "Coquillettes, mini-knacks et sauce à l'emmental",
-"par": "kg",
-"prix": 2.6,
-"rayon": "Plats cuisinés › Gammes › Formule Express",
-"url": "https://www.picard.fr/produits/coquillettes-mini-knacks-et-sauce-a-l-emmental-000000000000086703.html"
-},
-"000000000000086705": {
-"format": "la boîte de 240 g",
-"kilo": 18.75,
-"nom": "8 briouates poulet, raisins, miel, curcuma",
-"par": "kg",
-"prix": 4.5,
-"rayon": "Cuisine du monde › Pays › Plats Méditerranéens",
-"url": "https://www.picard.fr/produits/8-briouates-000000000000086705.html"
 },
 "000000000000086743": {
 "format": "barquette de 300 g",
@@ -12378,15 +11604,6 @@
 "prix": 3.99,
 "rayon": "Légumes et fruits › Légumes › Légumes du soleil",
 "url": "https://www.picard.fr/produits/poivrons-piquillo-grilles-000000000000087012.html"
-},
-"000000000000087019": {
-"format": "fourreau de 250 g",
-"kilo": 11.4,
-"nom": "Céréales à l'asiatique riz, légumes, sce lait coco",
-"par": "kg",
-"prix": 2.85,
-"rayon": "Légumes et fruits › Féculents › Céréales",
-"url": "https://www.picard.fr/produits/cereales-asiatique-riz-legumes-sce-lait-coco-000000000000087019.html"
 },
 "000000000000087022": {
 "format": "le sachet de 600 g",
@@ -12648,15 +11865,6 @@
 "prix": 2.99,
 "rayon": "Légumes et fruits › Légumes › Mélanges de légumes",
 "url": "https://www.picard.fr/produits/melange-choux-romanesco-carottes-parisiennes-000000000000087240.html"
-},
-"000000000000087264": {
-"format": "le sachet de 600 g",
-"kilo": 7.0,
-"nom": "Courge butternut grillée aux oignons rouges",
-"par": "kg",
-"prix": 4.2,
-"rayon": "Légumes et fruits › Légumes cuisinés › Mélanges cuisinés",
-"url": "https://www.picard.fr/produits/courge-butternut-grillee-oignons-rouges-000000000000087264.html"
 },
 "000000000000087265": {
 "format": "le sachet de 600 g",
@@ -13225,15 +12433,6 @@
 "rayon": "Légumes et fruits › Légumes › Mélanges de légumes",
 "url": "https://www.picard.fr/produits/legumes-pour-wok-bio-000000000000087768.html"
 },
-"000000000000087801": {
-"format": "le sachet de 600 g",
-"kilo": 5.75,
-"nom": "Légumes à la bretonne, sarrasin grillé",
-"par": "kg",
-"prix": 3.45,
-"rayon": "Légumes et fruits",
-"url": "https://www.picard.fr/produits/legume-a-la-bretonne-000000000000087801.html"
-},
 "000000000000087810": {
 "format": "le sachet de 450 g",
 "kilo": 5.44,
@@ -13243,15 +12442,6 @@
 "rayon": "Légumes et fruits › Légumes › Herbes aromatiques",
 "url": "https://www.picard.fr/produits/450g-oseille-coupee-srp-000000000000087810.html"
 },
-"000000000000087819": {
-"format": "le sachet de 450 g",
-"kilo": 8.86,
-"nom": "Patates douces bio Local Equitable, Sud-Ouest",
-"par": "kg",
-"prix": 3.99,
-"rayon": "Légumes et fruits › Féculents › Pommes de terre, frites",
-"url": "https://www.picard.fr/produits/patates-douces-bio-local-equitable-000000000000087819.html"
-},
 "000000000000087820": {
 "format": "la boîte de 200 g",
 "kilo": 12.5,
@@ -13260,15 +12450,6 @@
 "prix": 2.5,
 "rayon": "Légumes et fruits › Légumes cuisinés › Gratins",
 "url": "https://www.picard.fr/produits/gratin-gnocchi-champignon-paris-courgette-000000000000087820.html"
-},
-"000000000000087821": {
-"format": "le sachet de 900 g",
-"kilo": 5.88,
-"nom": "Gratin macaroni, légumes et mozzarella",
-"par": "kg",
-"prix": 5.3,
-"rayon": "Légumes et fruits › Légumes cuisinés › Gratins",
-"url": "https://www.picard.fr/produits/gratin-legumes-macaroni-mozzarella-000000000000087821.html"
 },
 "000000000000087859": {
 "format": "le sachet de 600 g",
@@ -13423,15 +12604,6 @@
 "rayon": "Viandes et poissons › Volailles › Volailles cuisinées",
 "url": "https://www.picard.fr/produits/blanquette-volaille-420g-000000000000088019.html"
 },
-"000000000000088039": {
-"format": "l'étui de 150 g",
-"kilo": 113.26,
-"nom": "Le Passionné. Foie gras de canard entier Sud-Ouest",
-"par": "kg",
-"prix": 16.99,
-"rayon": "Viandes et poissons › Volailles › Foies gras",
-"url": "https://www.picard.fr/produits/le-passionne-000000000000088039.html"
-},
 "000000000000088050": {
 "format": "le sachet de 550 g",
 "kilo": 16.16,
@@ -13486,15 +12658,6 @@
 "rayon": "Viandes et poissons › Volailles › Volailles cuisinées",
 "url": "https://www.picard.fr/produits/pintade-farcie-farce-bloc-foie-gras-canard-000000000000088220.html"
 },
-"000000000000088221": {
-"format": "la boîte de 400 g",
-"kilo": 14.97,
-"nom": "4 saucisses fumées",
-"par": "kg",
-"prix": 5.99,
-"rayon": "Viandes et poissons › Viandes › Porc",
-"url": "https://www.picard.fr/produits/4-saucisses-fumees-000000000000088221.html"
-},
 "000000000000088238": {
 "format": "la pièce de 1 kg",
 "kilo": 27.99,
@@ -13512,15 +12675,6 @@
 "prix": 51.29,
 "rayon": "Viandes et poissons › Volailles › Pintade",
 "url": "https://www.picard.fr/produits/poularde-farcie-farce-morilles-vin-jaune-000000000000088246.html"
-},
-"000000000000088250": {
-"format": "la boîte de 500 g",
-"kilo": 17.98,
-"nom": "Ribs à la mexicaine à cuire, 2 pièces",
-"par": "kg",
-"prix": 8.99,
-"rayon": "Viandes et poissons › Barbecue",
-"url": "https://www.picard.fr/produits/ribs-a-la-mexicaine-000000000000088250.html"
 },
 "000000000000088263": {
 "format": "la boîte de 320 g",
@@ -13711,15 +12865,6 @@
 "rayon": "Apéritifs et entrées › Entrées › Entrées Foie gras",
 "url": "https://www.picard.fr/produits/le-croquant-000000000000088479.html"
 },
-"000000000000089006": {
-"format": "le sachet de 600 g",
-"kilo": 9.98,
-"nom": "Salade à la scandinave",
-"par": "kg",
-"prix": 5.99,
-"rayon": "Apéritifs et entrées › Entrées › Entrées froides",
-"url": "https://www.picard.fr/produits/salade-a-la-scandinave-000000000000089006.html"
-},
 "000000000000089010": {
 "format": "la boîte de 180 g",
 "kilo": 33.27,
@@ -13855,15 +13000,6 @@
 "rayon": "Pizzas et tartes › Pizzas › Pizzas créatives",
 "url": "https://www.picard.fr/produits/pizza-tomate-poulet-artichaut-000000000000089113.html"
 },
-"000000000000089118": {
-"format": "le sachet de 440 g",
-"kilo": 13.86,
-"nom": "4 coquilles aux fruits de mer",
-"par": "kg",
-"prix": 6.1,
-"rayon": "Apéritifs et entrées",
-"url": "https://www.picard.fr/produits/4-coquilles-fruits-mer-000000000000089118.html"
-},
 "000000000000089119": {
 "format": "le sachet de 260 g",
 "kilo": 26.11,
@@ -13990,15 +13126,6 @@
 "rayon": "Plats cuisinés › Gammes › Snack Now",
 "url": "https://www.picard.fr/produits/burger-bacon-sauce-burger-000000000000089179.html"
 },
-"000000000000089180": {
-"format": "la boîte de 240 g",
-"kilo": 20.79,
-"nom": "12 bouchées panées au fromage",
-"par": "kg",
-"prix": 4.99,
-"rayon": "Apéritifs et entrées › Apéritifs › Bouchées, petits fours",
-"url": "https://www.picard.fr/produits/12-bouchee-panee-fromage-000000000000089180.html"
-},
 "000000000000089182": {
 "format": "la boîte de 129 g",
 "kilo": 81.31,
@@ -14008,15 +13135,6 @@
 "rayon": "Viandes et poissons › Fruits de mer › Escargots",
 "url": "https://www.picard.fr/produits/escargots-tres-grosx12-lr-000000000000089182.html"
 },
-"000000000000089184": {
-"format": "la boîte de 280 g",
-"kilo": 16.07,
-"nom": "2 chaussons poulet, champignon, emmental",
-"par": "kg",
-"prix": 4.5,
-"rayon": "Pizzas et tartes › Tartes salées › Feuilletés",
-"url": "https://www.picard.fr/produits/2-chaussons-poulet-champignon-000000000000089184.html"
-},
 "000000000000089227": {
 "format": "la boîte de 400 g",
 "kilo": 10.75,
@@ -14025,15 +13143,6 @@
 "prix": 4.3,
 "rayon": "Apéritifs et entrées › Entrées › Entrées chaudes",
 "url": "https://www.picard.fr/produits/4-paniers-jambon-400g-000000000000089227.html"
-},
-"000000000000089230": {
-"format": "la boîte de 185 g",
-"kilo": 53.51,
-"nom": "24 sandwichs club",
-"par": "kg",
-"prix": 9.9,
-"rayon": "Apéritifs et entrées › Apéritifs › Apéritifs froids",
-"url": "https://www.picard.fr/produits/24-sandwichs-club-000000000000089230.html"
 },
 "000000000000089231": {
 "format": "la boîte de 180 g",
@@ -14124,15 +13233,6 @@
 "prix": 4.99,
 "rayon": "Plats cuisinés › Formats › Plats individuels",
 "url": "https://www.picard.fr/produits/nouilles-de-riz-leg-300g-000000000000089305.html"
-},
-"000000000000089319": {
-"format": "la boîte de 220 g",
-"kilo": 45.4,
-"nom": "2 cassolettes au bar à la crevette, à l'écrevisse",
-"par": "kg",
-"prix": 9.99,
-"rayon": "Apéritifs et entrées › Entrées › Cassolettes, coquilles et escargots",
-"url": "https://www.picard.fr/produits/2-cassolettes-au-bar-a-la-crevette-a-l-ecrevisse-et-aux-petits-legumes-000000000000089319.html"
 },
 "000000000000089322": {
 "format": "la boîte de 290 g",
@@ -14242,15 +13342,6 @@
 "rayon": "Pizzas et tartes › Pizzas › Pizzas traditionnelles",
 "url": "https://www.picard.fr/produits/pizza-funghi-e-tartufo-000000000000089421.html"
 },
-"000000000000089423": {
-"format": "la boîte de 400 g",
-"kilo": 12.0,
-"nom": "Pizza cheddar, lardon fumé, oignon rouge",
-"par": "kg",
-"prix": 4.8,
-"rayon": "Pizzas et tartes › Pizzas › Pizzas créatives",
-"url": "https://www.picard.fr/produits/pizza-cheddar-lardon-oignon-000000000000089423.html"
-},
 "000000000000089428": {
 "format": "le sachet de 280 g",
 "kilo": 16.07,
@@ -14359,15 +13450,6 @@
 "rayon": "Apéritifs et entrées › Apéritifs › Apéritifs froids",
 "url": "https://www.picard.fr/produits/8-montgolfieres-foie-gras-000000000000089457.html"
 },
-"000000000000089458": {
-"format": "la boîte de 240 g",
-"kilo": 18.75,
-"nom": "Frittatine stracciatella, bouchées de pâtes panée",
-"par": "kg",
-"prix": 4.5,
-"rayon": "Apéritifs et entrées › Apéritifs › Apéritifs chauds",
-"url": "https://www.picard.fr/produits/frittatine-alla-stracciatella-e-pesto-000000000000089458.html"
-},
 "000000000000089461": {
 "format": "la boîte de 100 g",
 "kilo": 29.9,
@@ -14385,15 +13467,6 @@
 "prix": 7.99,
 "rayon": "Apéritifs et entrées › Apéritifs › Apéritifs froids",
 "url": "https://www.picard.fr/produits/8-montgolfieres-cajou-000000000000089463.html"
-},
-"000000000000089465": {
-"format": "la boîte de 210 g",
-"kilo": 16.66,
-"nom": "Pizza panini, sandwich pizza jambon, tomate",
-"par": "kg",
-"prix": 3.5,
-"rayon": "Pizzas et tartes › Pizzas",
-"url": "https://www.picard.fr/produits/pizza-panini-000000000000089465.html"
 },
 "000000000000089490": {
 "format": "la boîte de 160 g",
@@ -14413,15 +13486,6 @@
 "rayon": "Pizzas et tartes › Pizzas › Pizzas créatives",
 "url": "https://www.picard.fr/produits/pizza-3-fromages-salami-000000000000089501.html"
 },
-"000000000000089503": {
-"format": "la boîte de 250 g",
-"kilo": 19.96,
-"nom": "Burrata al forno burrata entière et sauce pesto",
-"par": "kg",
-"prix": 4.99,
-"rayon": "Apéritifs et entrées › Entrées › Entrées à partager",
-"url": "https://www.picard.fr/produits/burrata-al-forno-000000000000089503.html"
-},
 "000000000000089505": {
 "format": "barquette de 350 g",
 "kilo": 9.4,
@@ -14430,24 +13494,6 @@
 "prix": 3.29,
 "rayon": "Plats cuisinés › Gammes › Tout bon tout veggie",
 "url": "https://www.picard.fr/produits/linguine-facon-bolo-veg-000000000000089505.html"
-},
-"000000000000089506": {
-"format": "la boîte de 260 g",
-"kilo": 16.15,
-"nom": "Tarte fine inédite, jambon végétal La Vie TM",
-"par": "kg",
-"prix": 4.2,
-"rayon": "Pizzas et tartes › Tartes salées › Tartes à partager",
-"url": "https://www.picard.fr/produits/tarte-jambon-vegetal-la-vie-tm-mozzarella-000000000000089506.html"
-},
-"000000000000089507": {
-"format": "la boîte de 200 g",
-"kilo": 17.5,
-"nom": "Pizza con prosciutto,jambon cru, figues,mascarpone",
-"par": "kg",
-"prix": 3.5,
-"rayon": "Pizzas et tartes › Pizzas › Pizzas créatives",
-"url": "https://www.picard.fr/produits/pizza-prosciutto-000000000000089507.html"
 },
 "000000000000089510": {
 "format": "la boîte de 200 g",
@@ -14484,15 +13530,6 @@
 "prix": 5.49,
 "rayon": "Plats cuisinés › Snacks, Salades › Street food",
 "url": "https://www.picard.fr/produits/pink-burger-180g-la-vietm-000000000000089519.html"
-},
-"000000000000089521": {
-"format": "le sachet de 600 g",
-"kilo": 9.16,
-"nom": "Salade à la mexicaine",
-"par": "kg",
-"prix": 5.5,
-"rayon": "Apéritifs et entrées › Entrées › Entrées à partager",
-"url": "https://www.picard.fr/produits/salade-a-la-mexicaine-000000000000089521.html"
 },
 "000000000000089522": {
 "format": "barquette de 300 g",
@@ -14538,15 +13575,6 @@
 "prix": 8.99,
 "rayon": "Apéritifs et entrées › Entrées › Cassolettes, coquilles et escargots",
 "url": "https://www.picard.fr/produits/4-coquil-st-jacq-bretonne-msc-000000000000089539.html"
-},
-"000000000000089555": {
-"format": "la boîte de 160 g",
-"kilo": 17.5,
-"nom": "Veg'gets saveur barbecue",
-"par": "kg",
-"prix": 2.8,
-"rayon": "Plats cuisinés › Types de plats cuisinés › Plats cuisinés végétariens",
-"url": "https://www.picard.fr/produits/veg-gets-saveur-barbecue-000000000000089555.html"
 },
 "000000000000089565": {
 "format": "la boîte de 130 g",
@@ -14719,15 +13747,6 @@
 "rayon": "Plats cuisinés › Gammes › Formule Express",
 "url": "https://www.picard.fr/produits/hachis-parmentier-individuel-000000000000089781.html"
 },
-"000000000000089782": {
-"format": "la boîte de 300 g",
-"kilo": 12.33,
-"nom": "Bâtonnets panés à la mozzarella",
-"par": "kg",
-"prix": 3.7,
-"rayon": "Apéritifs et entrées › Apéritifs",
-"url": "https://www.picard.fr/produits/batonnets-panes-mozzarella-000000000000089782.html"
-},
 "000000000000089790": {
 "format": "la boîte de 310 g",
 "kilo": 22.54,
@@ -14754,15 +13773,6 @@
 "prix": 5.99,
 "rayon": "Apéritifs et entrées › Apéritifs › Apéritifs chauds",
 "url": "https://www.picard.fr/produits/8-panini-aperitifs-000000000000089947.html"
-},
-"000000000000200168": {
-"format": "le sachet de 900 g",
-"kilo": 7.33,
-"nom": "Paëlla de la mer colin d'Alaska, crevettes",
-"par": "kg",
-"prix": 6.6,
-"rayon": "Plats cuisinés › Gammes › Esprit de famille",
-"url": "https://www.picard.fr/produits/paella-de-la-mer-int-000000000000200168.html"
 },
 "000000000000400001": {
 "format": "la boîte de 140 g",
@@ -14792,6 +13802,6 @@
 "url": "https://www.picard.fr/produits/douceurs-de-france-000000000000400041.html"
 }
 },
-"releve": "2026-11-23",
+"releve": "2026-11-30",
 "source": "picard.fr"
 }
