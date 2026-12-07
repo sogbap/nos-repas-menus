@@ -3,19 +3,19 @@
   "etat": {
    "defi": {
     "etapes": [
-     "Faire suer l'oignon dans la matière grasse jusqu'à ce qu'il soit translucide",
-     "Ajouter les épices moulues et remuer sans arrêt à feu moyen, 30 secondes à 1 minute, jusqu'à ce que ça sente fort",
-     "Ajouter le concentré de tomate et le laisser foncer 1 à 2 minutes",
-     "Verser aussitôt le liquide (bouillon, tomates) pour stopper la cuisson avant que les épices ne brûlent"
+     "Sécher la viande avec du papier absorbant et la saler juste avant de la cuire",
+     "La saisir à feu vif en deux fois, sans la toucher pendant 2 à 3 minutes, jusqu'à une croûte brune",
+     "Retirer la viande, faire revenir l'oignon dans la même poêle, puis verser le liquide d'un coup",
+     "Gratter énergiquement le fond pendant que ça bouillonne et laisser réduire de moitié avant de remettre la viande"
     ],
     "fait": false,
-    "mois": "2026-11",
-    "ou": "Couscous de légumes d'hiver (w45-20), mafé de bœuf (w45-08), curry japonais (w45-18), bigos (w45-10), mujaddara (w45-17)",
-    "pourquoi": "Les arômes des épices se dissolvent dans le gras et grillent légèrement : avec la même cuillère, le plat a deux fois plus de goût, sans sel ni crème en plus.",
-    "technique": "Faire revenir les épices moulues (et le concentré de tomate) 30 secondes à 2 minutes dans l'huile ou le beurre chaud, avec l'oignon, avant d'ajouter le moindre liquide.",
-    "titre": "Réveiller les épices dans la matière grasse"
+    "mois": "2026-12",
+    "ou": "Poulet vallée d'Auge au cidre (w50-01), poulet comtois au vin blanc (w50-05), bœuf aux carottes (w50-06), sauté de porc aux pruneaux (w50-10), tartiflette (w50-11)",
+    "pourquoi": "Les sucs caramélisés collés au fond sont le goût le plus concentré du plat : en les dissolvant dans le liquide, la sauce prend une profondeur de mijoté sans crème ni beurre en plus.",
+    "technique": "Saisir la viande à feu vif en petites quantités sans la remuer pour qu'elle colore, puis verser un liquide (vin, cidre, vinaigre, bouillon) dans la poêle chaude et gratter les sucs bruns du fond avec une spatule.",
+    "titre": "Saisir, puis déglacer les sucs"
    },
-   "semaine": "2026-W49",
+   "semaine": "2026-W50",
    "theme": null
   }
  },
@@ -2860,6 +2860,30 @@
    "recherche": "pousses de soja",
    "vente": "pack"
   },
+  "p-pruneaux-denoyautes": {
+   "base": "g",
+   "conseil": "Pruneaux d'Agen dénoyautés, rayon fruits secs.",
+   "nom": "Pruneaux dénoyautés",
+   "packs": [
+    {
+     "label": "sachet de 250 g",
+     "q": 250
+    },
+    {
+     "label": "sachet de 500 g",
+     "q": 500
+    }
+   ],
+   "prix": {
+    "maj": "2026-12-07",
+    "n": 0,
+    "par": "kg",
+    "src": "Estimation (prix courant Leclerc)",
+    "v": 8.9
+   },
+   "recherche": "pruneaux denoyautes",
+   "vente": "pack"
+  },
   "p-raisin": {
    "base": "g",
    "conseil": "Grappe ferme, grains bien attachés.",
@@ -2892,6 +2916,30 @@
     "v": 8.76
    },
    "recherche": "raisins secs",
+   "vente": "pack"
+  },
+  "p-reblochon": {
+   "base": "g",
+   "conseil": "Un demi-reblochon suffit pour 4 parts ; le reste se garde une semaine bien emballé.",
+   "nom": "Reblochon",
+   "packs": [
+    {
+     "label": "demi-reblochon 240 g",
+     "q": 240
+    },
+    {
+     "label": "reblochon 450 g",
+     "q": 450
+    }
+   ],
+   "prix": {
+    "maj": "2026-12-07",
+    "n": 0,
+    "par": "kg",
+    "src": "Estimation (prix courant Leclerc)",
+    "v": 13.5
+   },
+   "recherche": "reblochon",
    "vente": "pack"
   },
   "p-riz-basmati": {
@@ -35594,7 +35642,7 @@
    "secret": "Laisser le vinaigre réduire à sec ou presque avant le vin : l'acidité s'arrondit et la sauce devient profonde au lieu d'être piquante.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -35904,7 +35952,7 @@
    "secret": "Laissez les champignons dorer à feu vif sans les remuer pendant 2 minutes : ils rendent leur eau puis caramélisent, et c'est tout le goût de bois du plat.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -36189,7 +36237,7 @@
    "secret": "La moutarde s'ajoute hors du feu : chauffée, elle perd son piquant et devient amère.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [
     "Express"
    ],
@@ -36543,7 +36591,7 @@
    "secret": "Écraser une louche de légumes et de haricots contre la paroi : la garbure s'épaissit toute seule et devient onctueuse sans crème.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -36855,7 +36903,7 @@
    "secret": "Une cuillère de moutarde à l'ancienne dans la bière : elle coupe l'amertume du houblon et lie la sauce.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -37174,7 +37222,7 @@
    "secret": "Le zeste de clémentine : c'est l'agrume de saison qui remplace l'écorce d'orange séchée des grand-mères provençales et réveille le vin.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [
     "Week-end"
    ],
@@ -37545,7 +37593,7 @@
    "secret": "Le riz cru dans la farce : il gonfle dans le jus de la viande et garde les choux moelleux au lieu de les dessécher.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [
     "Week-end"
    ],
@@ -37856,7 +37904,7 @@
    "secret": "Le beurre froid ajouté hors du feu dans la sauce réduite : la sauce devient lisse, épaisse et brillante comme au restaurant.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [
     "Express"
    ],
@@ -38163,7 +38211,7 @@
    "secret": "Le trait de vinaigre et la moutarde à la toute fin : ils réveillent la lentille, qui sinon reste terreuse.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -38461,7 +38509,7 @@
    "secret": "La moutarde à l'intérieur et la béchamel dessus : le croque reste moelleux au cœur et croustillant en surface, sans beurre sur le pain.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [
     "Express"
    ],
@@ -38781,7 +38829,7 @@
    "secret": "Les pommes dorées à part et ajoutées au dernier moment : elles restent en quartiers caramélisés au lieu de fondre en compote dans la sauce.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -39103,7 +39151,7 @@
    "secret": "Cuire le colin doucement dans le lait à l'ail : le lait se parfume et sert ensuite à rendre la brandade crémeuse, sans crème.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -39390,7 +39438,7 @@
    "secret": "Bien sécher le colin avant de le fariner : c'est la condition pour une croûte dorée au lieu d'un poisson qui bouillit dans son eau.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [
     "Express"
    ],
@@ -39743,7 +39791,7 @@
    "secret": "L'aïoli ajouté hors du feu et mélangé à un peu de bouillon : la soupe devient veloutée et ne se sépare pas.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -40052,7 +40100,7 @@
    "secret": "Assaisonner les lentilles encore chaudes : elles absorbent la vinaigrette jusqu'au cœur au lieu de la laisser glisser.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [
     "Express"
    ],
@@ -40345,7 +40393,7 @@
    "secret": "Retirer l'omelette du feu quand le centre est encore tremblant : elle finit de cuire dans la poêle et reste moelleuse.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [
     "Express"
    ],
@@ -40640,7 +40688,7 @@
    "secret": "Une demi-cuillère de moutarde dans la béchamel : on ne la sent pas, mais elle réveille le comté.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -40959,7 +41007,7 @@
    "secret": "Écraser une cuillère de haricots dans la sauce : elle devient crémeuse et enrobe les lingots.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [
     "Express"
    ],
@@ -41278,7 +41326,7 @@
    "secret": "La patience sur les oignons : 20 minutes jusqu'à la couleur ambre, c'est là que se fait tout le goût, le bouillon ne fait que le porter.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -41636,7 +41684,7 @@
    "secret": "Les champignons hachés fin et bien dorés avant les lentilles : ils donnent la mâche et le goût de viande au plat.",
    "semaine": "2026-W49",
    "source": "hebdo",
-   "statut": "propose",
+   "statut": "archive",
    "tags": [],
    "type": "plat",
    "ustensiles": [
@@ -41650,6 +41698,5933 @@
    ],
    "vege": true,
    "veille": "La base lentilles-champignons peut cuire la veille."
+  },
+  "w50-01": {
+   "accroche": "Des cuisses dorées puis mijotées dans le cidre brut avec des poireaux, une sauce légèrement crémée qui sent la pomme.",
+   "ajoute": "2026-12-07",
+   "batch": [
+    "Cuire tout le riz de la semaine en une fois (ce plat et le pilon basquaise)."
+   ],
+   "conservation": {
+    "congel": true,
+    "frigo": 3,
+    "rechauffage": "Micro-ondes 2 à 3 min couvert, un trait d'eau sur le riz."
+   },
+   "cuisine": "France",
+   "cuisson": 30,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "a": "Il y a souvent de la terre entre les feuilles : rincez bien.",
+     "g": [
+      "poireau",
+      "coupes"
+     ],
+     "i": [
+      "Poireaux"
+     ],
+     "n": "Couper les poireaux",
+     "r": "commis",
+     "t": "Coupez la racine et la partie vert foncé des poireaux. Fendez-les en deux dans la longueur et lavez-les sous l'eau en écartant les feuilles. Coupez-les en demi-rondelles de 5 mm."
+    },
+    {
+     "g": [
+      "oignon",
+      "champignons",
+      "coupes"
+     ],
+     "i": [
+      "Oignon",
+      "Carotte",
+      "Champignons de Paris"
+     ],
+     "n": "Couper les autres légumes",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en fines lamelles de 3 mm. Pelez les carottes et coupez-les en rondelles de 3 mm. Essuyez les champignons et coupez-les en lamelles de 5 mm."
+    },
+    {
+     "a": "Ça peut gicler : baissez un peu le feu si le beurre noircit. Lavez-vous les mains au savon après avoir touché le poulet cru.",
+     "g": [
+      "volaille",
+      "dorer"
+     ],
+     "i": [
+      "Cuisses de poulet",
+      "Beurre"
+     ],
+     "m": 8,
+     "n": "Dorer les cuisses",
+     "p": "La peau est brune et croustillante. L'intérieur n'est pas encore cuit, c'est normal.",
+     "r": "chef",
+     "t": "Salez les cuisses. Faites fondre le beurre dans la cocotte à feu moyen-vif. Posez les cuisses côté peau vers le bas, sans qu'elles se touchent, et laissez-les 8 minutes sans y toucher. Retournez-les, laissez 1 minute, puis mettez-les dans une assiette."
+    },
+    {
+     "a": "Versez le cidre doucement : ça mousse.",
+     "g": [
+      "sucs"
+     ],
+     "i": [
+      "Cidre brut",
+      "Thym frais"
+     ],
+     "m": 5,
+     "n": "Cuire les légumes",
+     "p": "Les légumes sont ramollis et l'oignon est translucide.",
+     "r": "chef",
+     "t": "Dans la cocotte, avec la graisse restée au fond, mettez l'oignon, les poireaux, les carottes et les champignons. Remuez 5 minutes à feu moyen. Versez le cidre et grattez le fond avec la cuillère en bois pour décoller les morceaux bruns. Ajoutez les brins de thym."
+    },
+    {
+     "a": "Si la cuisse est encore rosée au cœur, couvrez et laissez 5 minutes de plus.",
+     "g": [
+      "volaille"
+     ],
+     "m": 22,
+     "n": "Cuire le poulet",
+     "p": "La viande est tendre, le jus qui en sort est clair, sans rose.",
+     "r": "ensemble",
+     "t": "Remettez les cuisses dans la cocotte, peau vers le haut, avec le jus de l'assiette. Quand ça bout, passez à feu doux et couvrez : de petites bulles doivent monter doucement."
+    },
+    {
+     "a": "Ne soulevez pas le couvercle pendant la cuisson.",
+     "g": [
+      "riz"
+     ],
+     "i": [
+      "Riz basmati",
+      "Eau=2*Riz basmati"
+     ],
+     "m": 12,
+     "n": "Cuire le riz",
+     "p": "Toute l'eau est absorbée et les grains se séparent à la fourchette.",
+     "r": "commis",
+     "t": "Rincez le riz dans une passoire et mettez-le dans une casserole avec l'eau et une pincée de sel. Portez à ébullition à feu vif, puis passez à feu doux, couvrez et lancez le minuteur. À la fin, coupez le feu et laissez 5 minutes à couvert."
+    },
+    {
+     "a": "Ne remettez pas la cocotte sur le feu vif après la crème : elle pourrait tourner.",
+     "g": [
+      "herbes"
+     ],
+     "i": [
+      "Crème fraîche légère 15 %",
+      "Moutarde de Dijon",
+      "Persil plat"
+     ],
+     "n": "Finir la sauce",
+     "p": "La sauce est lisse et légèrement crémée.",
+     "r": "chef",
+     "t": "Mettez les cuisses dans un plat. Coupez le feu. Dans un bol, mélangez la crème et la moutarde avec 2 cuillères de sauce chaude, puis versez dans la cocotte en remuant. Goûtez et ajoutez sel et poivre si besoin. Hachez le persil, remettez les cuisses et parsemez de persil."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 2,
+   "id": "w50-01",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 150,
+     "n": "Cuisses de poulet",
+     "p": 13.5,
+     "q": 200,
+     "r": "Boucherie & volaille",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 30,
+     "n": "Poireaux",
+     "p": 1.4,
+     "q": 120,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 36,
+     "n": "Carotte",
+     "p": 0.8,
+     "q": 80,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 22,
+     "n": "Champignons de Paris",
+     "p": 3,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 30,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Cidre brut",
+     "p": 0,
+     "q": 100,
+     "r": "Boissons",
+     "u": "ml"
+    },
+    {
+     "c": "lait",
+     "k": 160,
+     "n": "Crème fraîche légère 15 %",
+     "p": 2.8,
+     "q": 20,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Moutarde de Dijon",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Thym frais",
+     "p": 0,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "brin",
+     "v": 1
+    },
+    {
+     "c": "mg",
+     "k": 745,
+     "n": "Beurre",
+     "p": 0.7,
+     "q": 4,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "fec",
+     "k": 350,
+     "n": "Riz basmati",
+     "p": 8,
+     "q": 50,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 2,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Défaire la cuisse en filaments dans les poireaux crémés et mélanger au riz : une boîte qui se réchauffe parfaitement.",
+    "titre": "Riz au poulet effiloché"
+   },
+   "nom": "Poulet vallée d'Auge au cidre, poireaux fondants et riz",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#C9A227",
+    "#6A994E",
+    "#F1E3C8",
+    "#8C5E34"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "excellent",
+   "secret": "La moutarde mélangée à la crème hors du feu : elle réveille le cidre sans le faire tourner.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Grande cocotte avec couvercle",
+    "planche et couteau",
+    "casserole avec couvercle",
+    "passoire",
+    "cuillère en bois",
+    "assiette"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-02": {
+   "accroche": "Un mijoté de cuisses à la tomate, à l'ail et aux olives vertes, avec une pointe de zeste de citron pour finir.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": true,
+    "frigo": 3,
+    "rechauffage": "Micro-ondes 3 min couvert."
+   },
+   "cuisine": "France",
+   "cuisson": 30,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "oignon",
+      "ail",
+      "coupes"
+     ],
+     "i": [
+      "Oignon",
+      "Carotte",
+      "Ail"
+     ],
+     "n": "Couper oignon, carotte, ail",
+     "r": "commis",
+     "t": "Pelez l'oignon et la carotte et coupez-les en petits dés de 5 mm. Pelez l'ail, écrasez-le avec le plat du couteau et hachez-le finement."
+    },
+    {
+     "g": [
+      "citron"
+     ],
+     "i": [
+      "Citron jaune"
+     ],
+     "n": "Râper le citron",
+     "r": "commis",
+     "t": "Lavez le citron. Râpez la peau jaune sur la râpe fine, sans le blanc, qui est amer. Mettez le zeste dans un petit bol."
+    },
+    {
+     "a": "Ça gicle : baissez le feu s'il fume trop. Lavez-vous les mains au savon après avoir touché le poulet cru.",
+     "g": [
+      "volaille",
+      "dorer"
+     ],
+     "i": [
+      "Cuisses de poulet",
+      "Huile d'olive|0.5"
+     ],
+     "m": 8,
+     "n": "Dorer les cuisses",
+     "p": "La peau est bien dorée. L'intérieur n'est pas encore cuit, c'est normal.",
+     "r": "chef",
+     "t": "Salez les cuisses. Faites chauffer la moitié de l'huile dans la cocotte à feu vif. Posez les cuisses côté peau vers le bas et laissez-les 8 minutes sans y toucher. Retournez-les, laissez 1 minute, puis mettez-les dans une assiette."
+    },
+    {
+     "a": "L'ail brûle vite : remuez sans arrêt.",
+     "g": [
+      "sucs"
+     ],
+     "i": [
+      "Herbes de Provence",
+      "Vin blanc sec",
+      "Huile d'olive|0.5"
+     ],
+     "m": 5,
+     "n": "Cuire les légumes",
+     "p": "L'oignon est translucide et ça sent bon les herbes.",
+     "r": "chef",
+     "t": "Dans la même cocotte, ajoutez le reste de l'huile, l'oignon, la carotte et l'ail. Remuez 5 minutes à feu moyen. Ajoutez les herbes de Provence, puis versez le vin blanc et grattez le fond avec une cuillère en bois. Laissez bouillir 1 minute."
+    },
+    {
+     "g": [
+      "volaille"
+     ],
+     "i": [
+      "Tomates concassées",
+      "Olives vertes dénoyautées"
+     ],
+     "m": 22,
+     "n": "Cuire le poulet",
+     "p": "La viande est tendre et le jus qui en sort est clair, sans rose.",
+     "r": "ensemble",
+     "t": "Ajoutez les tomates en morceaux et les olives, puis remettez les cuisses dans la cocotte. Quand ça bout, passez à feu doux et couvrez : de petites bulles doivent monter doucement."
+    },
+    {
+     "g": [
+      "pates"
+     ],
+     "n": "Chauffer l'eau des pâtes",
+     "r": "commis",
+     "t": "Remplissez une grande casserole d'eau (au moins 1 litre pour 100 g de pâtes), couvrez et mettez à feu vif. Lancez cette étape environ 12 minutes avant la fin de la cuisson du poulet."
+    },
+    {
+     "a": "Ne jetez pas l'eau de cuisson avant d'en avoir gardé une tasse.",
+     "g": [
+      "pates"
+     ],
+     "i": [
+      "Coquillettes"
+     ],
+     "m": 9,
+     "n": "Cuire les coquillettes",
+     "p": "Les pâtes sont tendres mais encore un peu fermes sous la dent.",
+     "r": "commis",
+     "t": "Quand l'eau bout à gros bouillons, salez-la, versez les pâtes et remuez une fois. Vérifiez le temps sur le paquet. Avant d'égoutter, gardez une petite tasse d'eau de cuisson."
+    },
+    {
+     "g": [
+      "herbes"
+     ],
+     "i": [
+      "Persil plat"
+     ],
+     "n": "Finir et servir",
+     "r": "chef",
+     "t": "Hachez le persil. Parsemez le poulet de zeste de citron et de persil juste avant de servir, avec les coquillettes."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 2,
+   "id": "w50-02",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 150,
+     "n": "Cuisses de poulet",
+     "p": 13.5,
+     "q": 200,
+     "r": "Boucherie & volaille",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 25,
+     "n": "Tomates concassées",
+     "p": 1.2,
+     "q": 150,
+     "r": "Conserves & bocaux",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 36,
+     "n": "Carotte",
+     "p": 0.8,
+     "q": 60,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 130,
+     "n": "Ail",
+     "p": 6,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "gousse",
+     "v": 1,
+     "w": 5
+    },
+    {
+     "c": "mg",
+     "k": 145,
+     "n": "Olives vertes dénoyautées",
+     "p": 1,
+     "q": 15,
+     "r": "Conserves & bocaux",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 70,
+     "n": "Vin blanc sec",
+     "p": 0.1,
+     "q": 50,
+     "r": "Boissons",
+     "u": "ml"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Herbes de Provence",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile d'olive",
+     "p": 0,
+     "q": 5,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "fec",
+     "k": 355,
+     "n": "Coquillettes",
+     "p": 12,
+     "q": 55,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 30,
+     "n": "Citron jaune",
+     "p": 0.7,
+     "q": 0.1,
+     "r": "Fruits & légumes",
+     "u": "pc",
+     "w": 100
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 2,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Désosser la cuisse et mélanger la sauce aux coquillettes : encore meilleur le lendemain.",
+    "titre": "Coquillettes à la provençale"
+   },
+   "nom": "Poulet à la provençale, tomates, olives et herbes, coquillettes",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#C1121F",
+    "#6A994E",
+    "#F4D35E",
+    "#F1E3C8"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "excellent",
+   "secret": "Le zeste de citron râpé au dernier moment : il allège la sauce tomate et réveille les olives.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Grande cocotte avec couvercle",
+    "planche et couteau",
+    "râpe fine",
+    "grande casserole",
+    "passoire",
+    "assiette"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-03": {
+   "accroche": "Pilons rôtis puis mijotés dans une piperade de poivrons grillés au paprika fumé et à l'ail.",
+   "ajoute": "2026-12-07",
+   "batch": [
+    "Le riz peut être cuit en même temps que celui du poulet au cidre."
+   ],
+   "conservation": {
+    "congel": true,
+    "frigo": 3,
+    "rechauffage": "Micro-ondes 3 min couvert."
+   },
+   "cuisine": "France",
+   "cuisson": 35,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "oignon",
+      "ail"
+     ],
+     "i": [
+      "Oignon",
+      "Ail"
+     ],
+     "n": "Couper oignon et ail",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en lamelles de 3 mm. Pelez l'ail, écrasez-le avec le plat du couteau et hachez-le finement."
+    },
+    {
+     "g": [
+      "coupes"
+     ],
+     "i": [
+      "Poivrons grillés (bocal)"
+     ],
+     "n": "Couper les poivrons",
+     "r": "commis",
+     "t": "Égouttez les poivrons grillés et coupez-les en lanières de 1 cm."
+    },
+    {
+     "a": "Ça gicle : baissez le feu s'il fume. Lavez-vous les mains au savon après avoir touché le poulet cru.",
+     "g": [
+      "volaille",
+      "dorer"
+     ],
+     "i": [
+      "Pilons de poulet",
+      "Huile d'olive|0.5"
+     ],
+     "m": 10,
+     "n": "Dorer les pilons",
+     "p": "Ils sont bien bruns de tous les côtés. L'intérieur n'est pas encore cuit, c'est normal.",
+     "r": "chef",
+     "t": "Salez les pilons. Faites chauffer la moitié de l'huile dans la cocotte à feu moyen-vif. Posez les pilons sans qu'ils se touchent et tournez-les toutes les 2 minutes. Mettez-les ensuite dans une assiette."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Huile d'olive|0.5"
+     ],
+     "m": 4,
+     "n": "Cuire l'oignon et l'ail",
+     "p": "L'oignon est translucide.",
+     "r": "chef",
+     "t": "Dans la même cocotte, ajoutez le reste de l'huile, l'oignon et l'ail. Remuez 4 minutes à feu moyen."
+    },
+    {
+     "a": "Les épices brûlent très vite : passez à l'étape suivante dès les 30 secondes écoulées.",
+     "g": [
+      "feu"
+     ],
+     "i": [
+      "Paprika fumé",
+      "Piment de Cayenne"
+     ],
+     "n": "Ajouter les épices",
+     "p": "Ça sent fort les épices.",
+     "r": "chef",
+     "t": "Ajoutez le paprika fumé et le piment de Cayenne et remuez sans arrêt pendant 30 secondes."
+    },
+    {
+     "i": [
+      "Tomates concassées"
+     ],
+     "n": "Ajouter poivrons et tomates",
+     "r": "chef",
+     "t": "Ajoutez les poivrons et les tomates en morceaux et remuez."
+    },
+    {
+     "g": [
+      "volaille"
+     ],
+     "m": 12,
+     "n": "Cuire les pilons",
+     "p": "La sauce bout doucement autour des pilons.",
+     "r": "ensemble",
+     "t": "Remettez les pilons dans la cocotte avec le jus de l'assiette. Quand ça bout, passez à feu doux et couvrez : de petites bulles doivent monter doucement."
+    },
+    {
+     "a": "Si un pilon est encore rosé près de l'os, laissez 5 minutes de plus.",
+     "g": [
+      "volaille"
+     ],
+     "m": 13,
+     "n": "Retourner les pilons",
+     "p": "La viande se détache facilement de l'os et le jus qui en sort est clair, sans rose.",
+     "r": "ensemble",
+     "t": "Retournez les pilons, couvrez et laissez cuire à feu doux. Lancez le riz maintenant."
+    },
+    {
+     "a": "Ne soulevez pas le couvercle pendant la cuisson.",
+     "g": [
+      "riz"
+     ],
+     "i": [
+      "Riz basmati",
+      "Eau=2*Riz basmati"
+     ],
+     "m": 12,
+     "n": "Cuire le riz",
+     "p": "Toute l'eau est absorbée et les grains se séparent à la fourchette.",
+     "r": "commis",
+     "t": "Rincez le riz dans une passoire et mettez-le dans une casserole avec l'eau et une pincée de sel. Portez à ébullition à feu vif, puis passez à feu doux, couvrez et lancez le minuteur. À la fin, coupez le feu et laissez 5 minutes à couvert."
+    },
+    {
+     "g": [
+      "reduire"
+     ],
+     "i": [
+      "Persil plat"
+     ],
+     "n": "Épaissir la sauce et servir",
+     "r": "chef",
+     "t": "Si la sauce est trop liquide, enlevez le couvercle et faites bouillir doucement quelques minutes en remuant, jusqu'à ce qu'elle colle à la cuillère. Hachez le persil et parsemez-en le plat."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 3,
+   "id": "w50-03",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 140,
+     "n": "Pilons de poulet",
+     "p": 13,
+     "q": 230,
+     "r": "Boucherie & volaille",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 30,
+     "n": "Poivrons grillés (bocal)",
+     "p": 1,
+     "q": 80,
+     "r": "Conserves & bocaux",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 25,
+     "n": "Tomates concassées",
+     "p": 1.2,
+     "q": 120,
+     "r": "Conserves & bocaux",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 130,
+     "n": "Ail",
+     "p": 6,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "gousse",
+     "v": 1,
+     "w": 5
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Paprika fumé",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Piment de Cayenne",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "pincée"
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile d'olive",
+     "p": 0,
+     "q": 5,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "fec",
+     "k": 350,
+     "n": "Riz basmati",
+     "p": 8,
+     "q": 60,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 2,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Désosser les pilons et mélanger au riz avec la piperade.",
+    "titre": "Riz basquaise"
+   },
+   "nom": "Pilons de poulet à la basquaise, poivrons grillés, tomate et riz",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#D62828",
+    "#F77F00",
+    "#F1E3C8",
+    "#6A994E"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 10,
+   "rechauffe": "excellent",
+   "secret": "Une pincée de piment de Cayenne en plus du paprika fumé, c'est l'idée du piment d'Espelette sans en acheter un pot.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Grande cocotte avec couvercle",
+    "planche et couteau",
+    "casserole avec couvercle",
+    "passoire",
+    "cuillère en bois",
+    "assiette"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-04": {
+   "accroche": "Le goût de la blanquette du dimanche en 30 minutes : sauce veloutée au citron, champignons et carottes fondantes.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": false,
+    "frigo": 3,
+    "rechauffage": "Micro-ondes 2 min, à puissance moyenne."
+   },
+   "cuisine": "France",
+   "cuisson": 20,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "a": "Lavez-vous les mains au savon après avoir touché le poulet cru.",
+     "g": [
+      "volaille",
+      "coupes"
+     ],
+     "i": [
+      "Escalopes de dinde"
+     ],
+     "n": "Couper la dinde",
+     "r": "commis",
+     "t": "Coupez les escalopes de dinde en cubes de 2 à 3 cm."
+    },
+    {
+     "g": [
+      "oignon",
+      "champignons",
+      "coupes"
+     ],
+     "i": [
+      "Carotte",
+      "Champignons de Paris",
+      "Oignon"
+     ],
+     "n": "Couper les légumes",
+     "r": "commis",
+     "t": "Pelez les carottes et coupez-les en rondelles de 3 mm. Essuyez les champignons et coupez-les en quartiers. Pelez l'oignon et coupez-le en petits dés de 5 mm."
+    },
+    {
+     "g": [
+      "bouillon"
+     ],
+     "i": [
+      "Bouillon de volaille (cube)"
+     ],
+     "n": "Préparer le bouillon",
+     "r": "commis",
+     "t": "Faites chauffer l'eau dans une petite casserole, émiettez le cube dedans et remuez jusqu'à ce qu'il soit fondu. Gardez-le chaud."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Beurre"
+     ],
+     "m": 4,
+     "n": "Cuire l'oignon",
+     "p": "L'oignon est translucide.",
+     "r": "chef",
+     "t": "Faites fondre le beurre dans la grande casserole à feu moyen. Ajoutez l'oignon et remuez 4 minutes sans le laisser brunir."
+    },
+    {
+     "g": [
+      "volaille"
+     ],
+     "m": 2,
+     "n": "Ajouter la dinde",
+     "p": "Les morceaux sont blancs à l'extérieur. L'intérieur n'est pas encore cuit, c'est normal.",
+     "r": "chef",
+     "t": "Ajoutez les cubes de dinde et remuez 2 minutes, sans les laisser dorer."
+    },
+    {
+     "i": [
+      "Farine"
+     ],
+     "n": "Ajouter la farine",
+     "p": "Il n'y a plus de farine visible.",
+     "r": "chef",
+     "t": "Saupoudrez la farine sur la viande et remuez 1 minute."
+    },
+    {
+     "i": [
+      "Laurier"
+     ],
+     "n": "Verser le bouillon",
+     "r": "chef",
+     "t": "Versez le bouillon chaud petit à petit en remuant, pour éviter les grumeaux. Ajoutez les carottes, les champignons et le laurier."
+    },
+    {
+     "a": "Si la sauce attache au fond, baissez le feu et remuez.",
+     "g": [
+      "feu"
+     ],
+     "m": 15,
+     "n": "Cuire la blanquette",
+     "p": "Les carottes sont tendres à la pointe du couteau et la dinde n'est plus rose.",
+     "r": "chef",
+     "t": "Quand ça bout, passez à feu doux : de petites bulles doivent monter doucement. Laissez cuire sans couvrir. Lancez le riz au bout de 3 minutes."
+    },
+    {
+     "a": "Ne soulevez pas le couvercle pendant la cuisson.",
+     "g": [
+      "riz"
+     ],
+     "i": [
+      "Riz basmati",
+      "Eau=2*Riz basmati"
+     ],
+     "m": 12,
+     "n": "Cuire le riz",
+     "p": "Toute l'eau est absorbée et les grains se séparent à la fourchette.",
+     "r": "commis",
+     "t": "Rincez le riz dans une passoire et mettez-le dans une casserole avec l'eau et une pincée de sel. Portez à ébullition à feu vif, puis passez à feu doux, couvrez et lancez le minuteur. À la fin, coupez le feu et laissez 5 minutes à couvert."
+    },
+    {
+     "a": "Ajoutez le citron hors du feu : la crème pourrait tourner.",
+     "g": [
+      "citron",
+      "herbes"
+     ],
+     "i": [
+      "Crème fraîche légère 15 %",
+      "Citron jaune",
+      "Persil plat"
+     ],
+     "n": "Finir la sauce",
+     "p": "La sauce est blanche et crémeuse.",
+     "r": "chef",
+     "t": "Retirez le laurier. Coupez le feu, ajoutez la crème, remuez, puis pressez le citron et ajoutez un filet de jus. Goûtez et ajoutez sel et poivre si besoin. Hachez le persil et parsemez-en le plat."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 2,
+   "id": "w50-04",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 105,
+     "n": "Escalopes de dinde",
+     "p": 23,
+     "q": 140,
+     "r": "Boucherie & volaille",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 22,
+     "n": "Champignons de Paris",
+     "p": 3,
+     "q": 100,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 36,
+     "n": "Carotte",
+     "p": 0.8,
+     "q": 100,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 30,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 5,
+     "n": "Bouillon de volaille (cube)",
+     "p": 0.3,
+     "q": 200,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "ml"
+    },
+    {
+     "c": "lait",
+     "k": 160,
+     "n": "Crème fraîche légère 15 %",
+     "p": 2.8,
+     "q": 25,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "fec",
+     "k": 360,
+     "n": "Farine",
+     "p": 10,
+     "q": 6,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "mg",
+     "k": 745,
+     "n": "Beurre",
+     "p": 0.7,
+     "q": 5,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 30,
+     "n": "Citron jaune",
+     "p": 0.7,
+     "q": 0.15,
+     "r": "Fruits & légumes",
+     "u": "pc",
+     "w": 100
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Laurier",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "feuille"
+    },
+    {
+     "c": "fec",
+     "k": 350,
+     "n": "Riz basmati",
+     "p": 8,
+     "q": 70,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 2,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    }
+   ],
+   "midi": null,
+   "nom": "Blanquette express de dinde, champignons et carottes, riz",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#FFF3B0",
+    "#F77F00",
+    "#C9ADA7",
+    "#6A994E"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 10,
+   "rechauffe": "bon",
+   "secret": "Le jus de citron ajouté hors du feu : c'est lui qui donne le goût de vraie blanquette sans jaune d'œuf.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [
+    "Express"
+   ],
+   "type": "plat",
+   "ustensiles": [
+    "Grande casserole avec couvercle",
+    "petite casserole",
+    "casserole avec couvercle",
+    "planche et couteau",
+    "cuillère en bois",
+    "passoire"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-05": {
+   "accroche": "Des cuisses braisées au vin blanc, une sauce liée au comté qui file un peu, des champignons et des pommes de terre fondantes.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": false,
+    "frigo": 3,
+    "rechauffage": "Micro-ondes 3 min couvert."
+   },
+   "cuisine": "France",
+   "cuisson": 30,
+   "cumul": 0,
+   "difficulte": 2,
+   "etapes": [
+    {
+     "g": [
+      "oignon",
+      "coupes"
+     ],
+     "i": [
+      "Échalote"
+     ],
+     "n": "Couper l'échalote",
+     "r": "commis",
+     "t": "Pelez l'échalote et coupez-la en petits dés de 3 mm."
+    },
+    {
+     "g": [
+      "champignons"
+     ],
+     "i": [
+      "Champignons de Paris"
+     ],
+     "n": "Couper les champignons",
+     "r": "commis",
+     "t": "Essuyez les champignons et coupez-les en quartiers."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "i": [
+      "Pommes de terre"
+     ],
+     "n": "Couper les pommes de terre",
+     "r": "commis",
+     "t": "Pelez les pommes de terre et coupez-les en morceaux de 3 cm."
+    },
+    {
+     "a": "Ça gicle : baissez le feu s'il fume. Lavez-vous les mains au savon après avoir touché le poulet cru.",
+     "g": [
+      "volaille",
+      "dorer"
+     ],
+     "i": [
+      "Cuisses de poulet",
+      "Huile neutre (colza)"
+     ],
+     "m": 8,
+     "n": "Dorer les cuisses",
+     "p": "La peau est bien dorée. L'intérieur n'est pas encore cuit, c'est normal.",
+     "r": "chef",
+     "t": "Salez les cuisses. Faites chauffer l'huile dans la cocotte à feu vif. Posez les cuisses côté peau vers le bas et laissez-les 8 minutes sans y toucher. Retournez-les, laissez 1 minute, puis mettez-les dans une assiette."
+    },
+    {
+     "g": [
+      "champignons"
+     ],
+     "m": 5,
+     "n": "Cuire échalote et champignons",
+     "p": "Les champignons ont rendu leur eau puis commencent à dorer.",
+     "r": "chef",
+     "t": "Dans la même cocotte, ajoutez l'échalote et les champignons. Remuez 5 minutes à feu moyen."
+    },
+    {
+     "g": [
+      "sucs",
+      "reduire"
+     ],
+     "i": [
+      "Vin blanc sec"
+     ],
+     "m": 3,
+     "n": "Faire réduire le vin",
+     "p": "Il reste environ la moitié du liquide et l'odeur d'alcool a disparu.",
+     "r": "chef",
+     "t": "Versez le vin blanc, grattez le fond avec une cuillère en bois et laissez bouillir jusqu'à ce qu'il en reste la moitié."
+    },
+    {
+     "g": [
+      "volaille"
+     ],
+     "i": [
+      "Thym frais"
+     ],
+     "m": 22,
+     "n": "Cuire poulet et pommes de terre",
+     "p": "Les pommes de terre sont tendres à la pointe du couteau et le jus du poulet est clair, sans rose.",
+     "r": "ensemble",
+     "t": "Ajoutez les pommes de terre, le thym et 1 cm d'eau. Posez les cuisses dessus. Quand ça bout, passez à feu doux et couvrez : de petites bulles doivent monter doucement."
+    },
+    {
+     "a": "Gardez le feu doux : le fromage fondu à feu vif devient filandreux.",
+     "g": [
+      "feu"
+     ],
+     "i": [
+      "Comté râpé",
+      "Crème fraîche légère 15 %"
+     ],
+     "n": "Préparer la sauce au comté",
+     "p": "Le fromage est complètement fondu.",
+     "r": "chef",
+     "t": "Mettez poulet et pommes de terre dans un plat. Dans la cocotte, à feu doux, ajoutez la crème et le comté et remuez jusqu'à obtenir une sauce lisse. Versez-la sur le plat."
+    },
+    {
+     "i": [
+      "Salade verte",
+      "Vinaigre de cidre"
+     ],
+     "n": "Assaisonner la salade",
+     "r": "commis",
+     "t": "Lavez et essorez la salade, mettez-la dans un saladier, versez le vinaigre de cidre et mélangez."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 2,
+   "id": "w50-05",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 150,
+     "n": "Cuisses de poulet",
+     "p": 13.5,
+     "q": 200,
+     "r": "Boucherie & volaille",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 22,
+     "n": "Champignons de Paris",
+     "p": 3,
+     "q": 100,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 72,
+     "n": "Échalote",
+     "p": 2.5,
+     "q": 20,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 70,
+     "n": "Vin blanc sec",
+     "p": 0.1,
+     "q": 60,
+     "r": "Boissons",
+     "u": "ml"
+    },
+    {
+     "c": "lait",
+     "k": 410,
+     "n": "Comté râpé",
+     "p": 27,
+     "q": 15,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "lait",
+     "k": 160,
+     "n": "Crème fraîche légère 15 %",
+     "p": 2.8,
+     "q": 20,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "fec",
+     "k": 80,
+     "n": "Pommes de terre",
+     "p": 2,
+     "q": 180,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile neutre (colza)",
+     "p": 0,
+     "q": 5,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Thym frais",
+     "p": 0,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "brin",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 15,
+     "n": "Salade verte",
+     "p": 1.2,
+     "q": 60,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Vinaigre de cidre",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cs"
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Se réchauffe tel quel ; la salade dans un compartiment à part.",
+    "titre": "Boîte poulet-pommes de terre"
+   },
+   "nom": "Poulet comtois au vin blanc et au comté, champignons et pommes de terre",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#E9C46A",
+    "#8C5E34",
+    "#F1E3C8",
+    "#6A994E"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "excellent",
+   "secret": "Réduire le vin blanc de moitié avant d'ajouter le reste : l'acidité se concentre et équilibre le comté.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Grande cocotte avec couvercle",
+    "planche et couteau",
+    "cuillère en bois",
+    "assiette",
+    "saladier"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-06": {
+   "accroche": "Le classique du dimanche fondant en 45 minutes grâce à la cocotte, avec beaucoup de carottes.",
+   "ajoute": "2026-12-07",
+   "batch": [
+    "Meilleur réchauffé : on peut le cuire la veille."
+   ],
+   "conservation": {
+    "congel": true,
+    "frigo": 4,
+    "rechauffage": "Casserole couverte à feu doux ou micro-ondes 3 min."
+   },
+   "cuisine": "France",
+   "cuisson": 30,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "a": "Lavez-vous les mains au savon après avoir touché la viande crue.",
+     "g": [
+      "coupes"
+     ],
+     "n": "Couper le bœuf",
+     "r": "commis",
+     "t": "Coupez le paleron en gros cubes de 4 cm."
+    },
+    {
+     "g": [
+      "coupes"
+     ],
+     "i": [
+      "Carotte"
+     ],
+     "n": "Couper les carottes",
+     "r": "commis",
+     "t": "Pelez les carottes et coupez-les en rondelles de 1 cm."
+    },
+    {
+     "g": [
+      "oignon",
+      "ail"
+     ],
+     "i": [
+      "Oignon",
+      "Ail"
+     ],
+     "n": "Couper l'oignon et l'ail",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en petits dés de 5 mm. Pelez l'ail et écrasez-le avec le plat du couteau."
+    },
+    {
+     "g": [
+      "bouillon"
+     ],
+     "i": [
+      "Bouillon de bœuf (cube)"
+     ],
+     "n": "Préparer le bouillon",
+     "r": "commis",
+     "t": "Faites chauffer l'eau, émiettez le cube dedans et remuez jusqu'à ce qu'il soit fondu."
+    },
+    {
+     "a": "Ça gicle : posez les cubes en vous éloignant de la cuve.",
+     "g": [
+      "dorer"
+     ],
+     "i": [
+      "Paleron de bœuf (à braiser)|0.5",
+      "Huile neutre (colza)|0.5"
+     ],
+     "m": 4,
+     "n": "Dorer la première moitié",
+     "p": "Les cubes sont bien bruns. L'intérieur n'est pas encore cuit, c'est normal.",
+     "r": "chef",
+     "t": "Faites chauffer la moitié de l'huile dans la cuve de l'autocuiseur, sans couvercle, à feu vif. Mettez la moitié du bœuf, sans que les cubes se touchent, et laissez 4 minutes sans y toucher avant de les retourner. Mettez-les dans une assiette."
+    },
+    {
+     "a": "Ne mettez pas tout le bœuf d'un coup : il bouillirait au lieu de dorer.",
+     "g": [
+      "dorer"
+     ],
+     "i": [
+      "Paleron de bœuf (à braiser)|0.5",
+      "Huile neutre (colza)|0.5"
+     ],
+     "m": 4,
+     "n": "Dorer la seconde moitié",
+     "p": "Les cubes sont bien bruns de tous les côtés.",
+     "r": "chef",
+     "t": "Faites de même avec le reste du bœuf et le reste de l'huile, puis laissez-le dans la cuve."
+    },
+    {
+     "i": [
+      "Concentré de tomate"
+     ],
+     "m": 2,
+     "n": "Ajouter oignon et concentré",
+     "p": "Le concentré a foncé et l'oignon est translucide.",
+     "r": "chef",
+     "t": "Remettez la première moitié du bœuf. Ajoutez l'oignon et le concentré de tomate et remuez 2 minutes."
+    },
+    {
+     "g": [
+      "sucs"
+     ],
+     "i": [
+      "Vin blanc sec"
+     ],
+     "n": "Verser le vin",
+     "p": "Le fond de la cuve est propre.",
+     "r": "chef",
+     "t": "Versez le vin blanc et grattez énergiquement le fond avec une cuillère en bois pour décoller les morceaux bruns. Laissez bouillir 1 minute."
+    },
+    {
+     "a": "N'ouvrez l'autocuiseur qu'une fois la pression complètement retombée.",
+     "g": [
+      "feu"
+     ],
+     "i": [
+      "Thym frais",
+      "Laurier"
+     ],
+     "m": 30,
+     "n": "Cuire sous pression",
+     "p": "Le bœuf est tendre : il se coupe à la fourchette.",
+     "r": "chef",
+     "t": "Ajoutez les carottes, l'ail, le bouillon, le thym et le laurier. Fermez l'autocuiseur et montez à feu vif. Quand la soupape siffle, passez à feu doux et lancez le minuteur."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "i": [
+      "Pommes de terre"
+     ],
+     "n": "Couper les pommes de terre",
+     "r": "commis",
+     "t": "Pelez les pommes de terre et coupez-les en morceaux de 3 cm. Lancez cette étape 10 minutes après le début de la cuisson sous pression."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "m": 20,
+     "n": "Cuire les pommes de terre",
+     "p": "La pointe d'un couteau s'enfonce sans résistance.",
+     "r": "commis",
+     "t": "Mettez-les dans une casserole, couvrez d'eau froide, ajoutez une pincée de sel et portez à ébullition. Passez à feu moyen et laissez cuire."
+    },
+    {
+     "i": [
+      "Lait demi-écrémé",
+      "Beurre"
+     ],
+     "n": "Écraser la purée",
+     "p": "La purée est lisse, sans morceaux.",
+     "r": "commis",
+     "t": "Faites chauffer le lait. Égouttez les pommes de terre, remettez-les dans la casserole et écrasez-les. Ajoutez le lait chaud et le beurre et mélangez."
+    },
+    {
+     "g": [
+      "reduire"
+     ],
+     "i": [
+      "Persil plat"
+     ],
+     "n": "Finir et servir",
+     "r": "chef",
+     "t": "Ouvrez l'autocuiseur. Si la sauce est trop liquide, faites-la bouillir quelques minutes sans couvercle. Hachez le persil et parsemez-en le plat."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 3,
+   "id": "w50-06",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 150,
+     "n": "Paleron de bœuf (à braiser)",
+     "p": 20,
+     "q": 130,
+     "r": "Boucherie & volaille",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 36,
+     "n": "Carotte",
+     "p": 0.8,
+     "q": 200,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 130,
+     "n": "Ail",
+     "p": 6,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "gousse",
+     "v": 1,
+     "w": 5
+    },
+    {
+     "c": "aro",
+     "k": 70,
+     "n": "Vin blanc sec",
+     "p": 0.1,
+     "q": 50,
+     "r": "Boissons",
+     "u": "ml"
+    },
+    {
+     "c": "aro",
+     "k": 5,
+     "n": "Bouillon de bœuf (cube)",
+     "p": 0.3,
+     "q": 150,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "ml"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Concentré de tomate",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Laurier",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "feuille"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Thym frais",
+     "p": 0,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "brin",
+     "v": 1
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile neutre (colza)",
+     "p": 0,
+     "q": 5,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "fec",
+     "k": 80,
+     "n": "Pommes de terre",
+     "p": 2,
+     "q": 180,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "lait",
+     "k": 46,
+     "n": "Lait demi-écrémé",
+     "p": 3.3,
+     "q": 40,
+     "r": "Crèmerie & fromages",
+     "u": "ml"
+    },
+    {
+     "c": "mg",
+     "k": 745,
+     "n": "Beurre",
+     "p": 0.7,
+     "q": 5,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 2,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Défaire le bœuf en filaments avec ses carottes, couvrir de purée et passer au four ou au micro-ondes.",
+    "titre": "Parmentier express"
+   },
+   "nom": "Bœuf aux carottes à l'autocuiseur, purée maison",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#6F1D1B",
+    "#F77F00",
+    "#FFF3B0",
+    "#6A994E"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "excellent",
+   "secret": "Faire dorer la viande en deux fois, sans entasser : la croûte brune est le goût de la sauce.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Autocuiseur",
+    "planche et couteau",
+    "casserole avec couvercle",
+    "passoire",
+    "presse-purée ou fourchette",
+    "petite casserole",
+    "cuillère en bois",
+    "assiette"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-07": {
+   "accroche": "Le hachis du bistrot avec beaucoup de légumes dans la farce et une purée allégée au céleri-rave, bien gratinée.",
+   "ajoute": "2026-12-07",
+   "batch": [
+    "Préparer une seule purée pour le hachis et la garder chaude."
+   ],
+   "conservation": {
+    "congel": true,
+    "frigo": 3,
+    "rechauffage": "Four 15 min à 180 °C ou micro-ondes 3 min."
+   },
+   "cuisine": "France",
+   "cuisson": 25,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "four"
+     ],
+     "n": "Préchauffer le four",
+     "r": "commis",
+     "t": "Allumez le four à 200 °C."
+    },
+    {
+     "g": [
+      "pommes-de-terre",
+      "coupes"
+     ],
+     "i": [
+      "Pommes de terre",
+      "Céleri-rave"
+     ],
+     "n": "Couper pommes de terre et céleri",
+     "r": "commis",
+     "t": "Pelez les pommes de terre et le céleri-rave et coupez-les en morceaux de 3 cm."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "m": 20,
+     "n": "Cuire la purée",
+     "p": "La pointe d'un couteau s'enfonce sans résistance.",
+     "r": "commis",
+     "t": "Mettez-les dans une casserole, couvrez d'eau froide, ajoutez une pincée de sel et portez à ébullition. Passez à feu moyen et laissez cuire."
+    },
+    {
+     "g": [
+      "coupes"
+     ],
+     "i": [
+      "Carotte"
+     ],
+     "n": "Râper les carottes",
+     "r": "commis",
+     "t": "Pelez les carottes et râpez-les sur les gros trous de la râpe."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Oignon"
+     ],
+     "n": "Couper l'oignon",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en très petits dés de 3 mm."
+    },
+    {
+     "a": "Cuisez la viande hachée jusqu'à ce qu'il n'y ait plus de rose.",
+     "g": [
+      "dorer"
+     ],
+     "i": [
+      "Bœuf haché 10 % (steaks)",
+      "Huile d'olive|0.5"
+     ],
+     "m": 6,
+     "n": "Dorer la viande hachée",
+     "p": "Il n'y a plus de rose et la viande est brune par endroits.",
+     "r": "chef",
+     "t": "Faites chauffer la moitié de l'huile dans la poêle à feu vif. Ajoutez la viande hachée et laissez-la 3 minutes sans y toucher, pour qu'elle accroche et brunisse au fond. Puis émiettez-la avec la cuillère en bois."
+    },
+    {
+     "i": [
+      "Concentré de tomate"
+     ],
+     "m": 5,
+     "n": "Ajouter les légumes",
+     "p": "Les carottes ont ramolli et le concentré a foncé.",
+     "r": "chef",
+     "t": "Ajoutez l'oignon, les carottes et le concentré de tomate. Remuez 5 minutes à feu moyen."
+    },
+    {
+     "a": "Si elle devient sèche, ajoutez une cuillère à soupe d'eau.",
+     "g": [
+      "bouillon",
+      "reduire"
+     ],
+     "i": [
+      "Bouillon de bœuf (cube)",
+      "Thym frais"
+     ],
+     "n": "Ajouter le bouillon",
+     "p": "La farce est moelleuse, sans liquide au fond.",
+     "r": "chef",
+     "t": "Faites chauffer l'eau, émiettez le cube dedans et remuez jusqu'à ce qu'il soit fondu. Versez-le dans la poêle, ajoutez le thym et laissez bouillir doucement jusqu'à ce que le mélange soit moelleux, sans flaque de liquide."
+    },
+    {
+     "i": [
+      "Lait demi-écrémé",
+      "Muscade"
+     ],
+     "n": "Écraser la purée",
+     "p": "La purée est lisse.",
+     "r": "commis",
+     "t": "Faites chauffer le lait. Égouttez les pommes de terre et le céleri, remettez-les dans la casserole et écrasez-les. Ajoutez le lait chaud et la muscade et mélangez."
+    },
+    {
+     "i": [
+      "Emmental râpé"
+     ],
+     "n": "Monter le hachis",
+     "r": "ensemble",
+     "t": "Étalez la farce dans le plat. Recouvrez avec la purée, lissez avec le dos d'une cuillère et parsemez d'emmental."
+    },
+    {
+     "a": "Le plat est brûlant : utilisez des maniques.",
+     "g": [
+      "four"
+     ],
+     "m": 15,
+     "n": "Gratiner le hachis",
+     "p": "Le dessus est doré et ça bouillonne sur les bords.",
+     "r": "ensemble",
+     "t": "Enfournez le plat à 200 °C."
+    },
+    {
+     "i": [
+      "Salade verte",
+      "Moutarde de Dijon",
+      "Huile d'olive|0.5"
+     ],
+     "n": "Assaisonner la salade",
+     "r": "commis",
+     "t": "Lavez et essorez la salade. Dans un saladier, mélangez la moutarde et le reste de l'huile, ajoutez la salade et mélangez."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 3,
+   "id": "w50-07",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 170,
+     "n": "Bœuf haché 10 % (steaks)",
+     "p": 20,
+     "q": 120,
+     "r": "Boucherie & volaille",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 36,
+     "n": "Carotte",
+     "p": 0.8,
+     "q": 80,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Concentré de tomate",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "aro",
+     "k": 5,
+     "n": "Bouillon de bœuf (cube)",
+     "p": 0.3,
+     "q": 50,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "ml"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Thym frais",
+     "p": 0,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "brin",
+     "v": 1
+    },
+    {
+     "c": "fec",
+     "k": 80,
+     "n": "Pommes de terre",
+     "p": 2,
+     "q": 200,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 30,
+     "n": "Céleri-rave",
+     "p": 1.3,
+     "q": 80,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "lait",
+     "k": 46,
+     "n": "Lait demi-écrémé",
+     "p": 3.3,
+     "q": 40,
+     "r": "Crèmerie & fromages",
+     "u": "ml"
+    },
+    {
+     "c": "lait",
+     "k": 380,
+     "n": "Emmental râpé",
+     "p": 28,
+     "q": 15,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Muscade",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "pincée"
+    },
+    {
+     "c": "leg",
+     "k": 15,
+     "n": "Salade verte",
+     "p": 1.2,
+     "q": 60,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Moutarde de Dijon",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile d'olive",
+     "p": 0,
+     "q": 4,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Découper une part dans le plat et la réchauffer ; la salade à part.",
+    "titre": "Une part de hachis"
+   },
+   "nom": "Hachis parmentier de bœuf aux carottes, purée au céleri, salade verte",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#8C5E34",
+    "#F77F00",
+    "#F1E3C8",
+    "#6A994E"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 20,
+   "rechauffe": "excellent",
+   "secret": "Laisser le bœuf haché brunir au fond sans y toucher : c'est la croûte brune qui donne le goût de mijoté.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Plat à gratin",
+    "grande poêle",
+    "casserole avec couvercle",
+    "planche et couteau",
+    "presse-purée ou fourchette",
+    "râpe",
+    "saladier"
+   ],
+   "vege": false,
+   "veille": "Le hachis peut être monté la veille et gratiné au dernier moment."
+  },
+  "w50-08": {
+   "accroche": "Des boulettes au persil et à l'ail saisies puis finies dans une sauce tomate aux olives et aux herbes : la version française des polpette.",
+   "ajoute": "2026-12-07",
+   "batch": [
+    "Doubler les boulettes et en congeler la moitié crues."
+   ],
+   "conservation": {
+    "congel": true,
+    "frigo": 3,
+    "rechauffage": "Micro-ondes 2 min 30 couvert."
+   },
+   "cuisine": "France",
+   "cuisson": 15,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "ail",
+      "herbes"
+     ],
+     "i": [
+      "Ail",
+      "Persil plat|0.5"
+     ],
+     "n": "Préparer ail et persil",
+     "r": "commis",
+     "t": "Pelez l'ail et râpez-le finement. Hachez le persil et partagez-le en deux : une moitié pour les boulettes, une moitié pour servir."
+    },
+    {
+     "g": [
+      "oeufs"
+     ],
+     "i": [
+      "Œufs",
+      "Chapelure panko"
+     ],
+     "n": "Mouiller la chapelure",
+     "p": "La chapelure est humide et forme une pâte.",
+     "r": "commis",
+     "t": "Dans un saladier, battez l'œuf à la fourchette, ajoutez la chapelure et laissez gonfler 2 minutes."
+    },
+    {
+     "a": "Lavez-vous les mains au savon après avoir touché la viande crue.",
+     "i": [
+      "Bœuf haché 10 % (steaks)"
+     ],
+     "n": "Mélanger la viande",
+     "p": "Le mélange est homogène.",
+     "r": "commis",
+     "t": "Ajoutez la viande hachée, l'ail et la moitié du persil dans le saladier. Salez, poivrez et mélangez à la main jusqu'à ce que ce soit homogène."
+    },
+    {
+     "n": "Former les boulettes",
+     "p": "Toutes les boulettes ont à peu près la même taille.",
+     "r": "commis",
+     "t": "Prenez un peu de mélange et roulez-le entre vos paumes pour former des boulettes de la taille d'une noix."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Oignon"
+     ],
+     "n": "Couper l'oignon",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en petits dés de 5 mm."
+    },
+    {
+     "g": [
+      "dorer"
+     ],
+     "i": [
+      "Huile d'olive|0.5"
+     ],
+     "m": 5,
+     "n": "Dorer les boulettes",
+     "p": "Elles sont dorées sur toutes les faces. L'intérieur n'est pas encore cuit, c'est normal.",
+     "r": "chef",
+     "t": "Faites chauffer la moitié de l'huile dans la poêle à feu vif. Posez les boulettes sans qu'elles se touchent et tournez-les régulièrement. Mettez-les ensuite dans une assiette."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Huile d'olive|0.5"
+     ],
+     "m": 3,
+     "n": "Cuire l'oignon",
+     "p": "L'oignon est translucide.",
+     "r": "chef",
+     "t": "Dans la même poêle, ajoutez le reste de l'huile et l'oignon. Remuez 3 minutes à feu moyen."
+    },
+    {
+     "a": "Ne touchez pas aux boulettes pendant les 3 premières minutes : elles pourraient se casser.",
+     "i": [
+      "Herbes de Provence",
+      "Tomates concassées",
+      "Olives vertes dénoyautées"
+     ],
+     "m": 10,
+     "n": "Cuire les boulettes en sauce",
+     "p": "Les boulettes sont fermes et sans rose à l'intérieur.",
+     "r": "chef",
+     "t": "Ajoutez les herbes de Provence, les tomates en morceaux et les olives. Remettez les boulettes. Quand ça bout, passez à feu doux : de petites bulles doivent monter doucement. Lancez l'eau des pâtes."
+    },
+    {
+     "g": [
+      "pates"
+     ],
+     "n": "Chauffer l'eau des pâtes",
+     "r": "commis",
+     "t": "Remplissez une grande casserole d'eau (au moins 1 litre pour 100 g de pâtes), couvrez et mettez à feu vif."
+    },
+    {
+     "g": [
+      "pates"
+     ],
+     "i": [
+      "Coquillettes"
+     ],
+     "m": 9,
+     "n": "Cuire les coquillettes",
+     "p": "Les pâtes sont tendres mais encore un peu fermes sous la dent.",
+     "r": "commis",
+     "t": "Quand l'eau bout à gros bouillons, salez-la, versez les pâtes et remuez une fois. Vérifiez le temps sur le paquet. Avant d'égoutter, gardez une petite tasse d'eau de cuisson."
+    },
+    {
+     "i": [
+      "Parmesan",
+      "Persil plat|0.5",
+      "Jeunes pousses"
+     ],
+     "n": "Servir",
+     "r": "ensemble",
+     "t": "Râpez le parmesan. Servez les boulettes et les coquillettes parsemées de parmesan et du reste de persil, avec les jeunes pousses."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "bol",
+   "fraicheur": 2,
+   "id": "w50-08",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 170,
+     "n": "Bœuf haché 10 % (steaks)",
+     "p": 20,
+     "q": 120,
+     "r": "Boucherie & volaille",
+     "u": "g"
+    },
+    {
+     "c": "prot",
+     "e": 1,
+     "k": 140,
+     "n": "Œufs",
+     "p": 12.5,
+     "q": 0.25,
+     "r": "Crèmerie & fromages",
+     "u": "pc",
+     "w": 55
+    },
+    {
+     "c": "fec",
+     "k": 380,
+     "n": "Chapelure panko",
+     "p": 11,
+     "q": 8,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 130,
+     "n": "Ail",
+     "p": 6,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "gousse",
+     "v": 1,
+     "w": 5
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 4,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 25,
+     "n": "Tomates concassées",
+     "p": 1.2,
+     "q": 150,
+     "r": "Conserves & bocaux",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 40,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "mg",
+     "k": 145,
+     "n": "Olives vertes dénoyautées",
+     "p": 1,
+     "q": 12,
+     "r": "Conserves & bocaux",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Herbes de Provence",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile d'olive",
+     "p": 0,
+     "q": 5,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "fec",
+     "k": 355,
+     "n": "Coquillettes",
+     "p": 12,
+     "q": 60,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "lait",
+     "k": 390,
+     "n": "Parmesan",
+     "p": 33,
+     "q": 6,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 20,
+     "n": "Jeunes pousses",
+     "p": 2,
+     "q": 40,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Tout mélangé dans la boîte ; les jeunes pousses à part.",
+    "titre": "Bol boulettes-coquillettes"
+   },
+   "nom": "Boulettes de bœuf à la provençale, sauce tomate aux olives, coquillettes",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#C1121F",
+    "#8C5E34",
+    "#6A994E",
+    "#F4D35E"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "excellent",
+   "secret": "Mouiller la chapelure avec l'œuf avant de l'ajouter à la viande : les boulettes restent moelleuses même réchauffées.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [
+    "Express"
+   ],
+   "type": "plat",
+   "ustensiles": [
+    "Grande poêle avec couvercle",
+    "grande casserole",
+    "saladier",
+    "planche et couteau",
+    "passoire",
+    "râpe fine"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-09": {
+   "accroche": "Le chou, les carottes et les pommes de terre cuisent dans le bouillon des saucisses et des lardons : un plat d'hiver qui embaume la cuisine.",
+   "ajoute": "2026-12-07",
+   "batch": [
+    "Le reste du chou blanc sert pour le colin moutarde (lanières poêlées)."
+   ],
+   "conservation": {
+    "congel": true,
+    "frigo": 4,
+    "rechauffage": "Casserole à feu doux ou micro-ondes 3 min."
+   },
+   "cuisine": "France",
+   "cuisson": 30,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "chou"
+     ],
+     "i": [
+      "Chou blanc"
+     ],
+     "n": "Couper le chou",
+     "r": "commis",
+     "t": "Retirez les feuilles abîmées du chou et coupez-le en lanières de 2 cm."
+    },
+    {
+     "g": [
+      "coupes"
+     ],
+     "i": [
+      "Carotte",
+      "Navet"
+     ],
+     "n": "Couper carottes et navets",
+     "r": "commis",
+     "t": "Pelez les carottes et les navets et coupez-les en tronçons de 2 cm."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "i": [
+      "Pommes de terre"
+     ],
+     "n": "Couper les pommes de terre",
+     "r": "commis",
+     "t": "Pelez les pommes de terre et coupez-les en gros morceaux de 3 cm."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Oignon"
+     ],
+     "n": "Couper l'oignon",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en lamelles de 3 mm."
+    },
+    {
+     "g": [
+      "bouillon"
+     ],
+     "i": [
+      "Bouillon de volaille (cube)"
+     ],
+     "n": "Préparer le bouillon",
+     "r": "commis",
+     "t": "Faites chauffer l'eau, émiettez le cube dedans et remuez jusqu'à ce qu'il soit fondu."
+    },
+    {
+     "a": "Lavez-vous les mains au savon après avoir touché la viande crue.",
+     "i": [
+      "Saucisses de Toulouse"
+     ],
+     "n": "Piquer les saucisses",
+     "r": "commis",
+     "t": "Piquez les saucisses à la fourchette sur toute leur longueur, pour qu'elles n'éclatent pas."
+    },
+    {
+     "a": "Les saucisses ne sont pas encore cuites à cœur, c'est normal.",
+     "g": [
+      "dorer"
+     ],
+     "i": [
+      "Lardons fumés"
+     ],
+     "m": 8,
+     "n": "Dorer saucisses et lardons",
+     "p": "Les saucisses sont dorées et les lardons ont rendu leur graisse.",
+     "r": "chef",
+     "t": "Dans la cocotte, sans huile, à feu moyen-vif, mettez les saucisses et les lardons. Retournez les saucisses de temps en temps."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "m": 2,
+     "n": "Ajouter l'oignon",
+     "p": "L'oignon est translucide.",
+     "r": "chef",
+     "t": "Ajoutez l'oignon et remuez 2 minutes."
+    },
+    {
+     "g": [
+      "chou"
+     ],
+     "m": 5,
+     "n": "Faire fondre le chou",
+     "p": "Le chou a réduit de volume et commence à dorer.",
+     "r": "chef",
+     "t": "Ajoutez le chou et remuez de temps en temps pendant 5 minutes, dans la graisse des saucisses."
+    },
+    {
+     "n": "Verser le bouillon",
+     "r": "chef",
+     "t": "Versez le bouillon chaud sur le chou et mélangez."
+    },
+    {
+     "g": [
+      "feu"
+     ],
+     "i": [
+      "Laurier",
+      "Thym frais"
+     ],
+     "m": 22,
+     "n": "Cuire les légumes",
+     "p": "Les légumes sont tendres à la pointe du couteau et les saucisses sont cuites à cœur, sans rose.",
+     "r": "ensemble",
+     "t": "Ajoutez les carottes, les navets, les pommes de terre, le laurier et le thym. Quand ça bout, passez à feu doux et couvrez : de petites bulles doivent monter doucement. À l'autocuiseur, comptez 10 minutes sous pression."
+    },
+    {
+     "g": [
+      "boites"
+     ],
+     "i": [
+      "Haricots blancs (conserve, égouttés)"
+     ],
+     "m": 5,
+     "n": "Ajouter les haricots",
+     "p": "Les haricots sont chauds.",
+     "r": "commis",
+     "t": "Égouttez les haricots blancs et ajoutez-les dans la cocotte. Laissez cuire 5 minutes à feu doux."
+    },
+    {
+     "i": [
+      "Moutarde à l'ancienne"
+     ],
+     "n": "Servir",
+     "r": "ensemble",
+     "t": "Servez la potée avec la moutarde à l'ancienne."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "bol",
+   "fraicheur": 3,
+   "id": "w50-09",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 280,
+     "n": "Saucisses de Toulouse",
+     "p": 15,
+     "q": 110,
+     "r": "Boucherie & volaille",
+     "u": "g"
+    },
+    {
+     "c": "prot",
+     "k": 270,
+     "n": "Lardons fumés",
+     "p": 15,
+     "q": 20,
+     "r": "Charcuterie & traiteur",
+     "u": "g"
+    },
+    {
+     "c": "prot",
+     "k": 100,
+     "n": "Haricots blancs (conserve, égouttés)",
+     "p": 7,
+     "q": 80,
+     "r": "Conserves & bocaux",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 25,
+     "n": "Chou blanc",
+     "p": 1.3,
+     "q": 180,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 36,
+     "n": "Carotte",
+     "p": 0.8,
+     "q": 80,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 20,
+     "n": "Navet",
+     "p": 0.8,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 30,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "fec",
+     "k": 80,
+     "n": "Pommes de terre",
+     "p": 2,
+     "q": 120,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 5,
+     "n": "Bouillon de volaille (cube)",
+     "p": 0.3,
+     "q": 250,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "ml"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Laurier",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "feuille"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Thym frais",
+     "p": 0,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "brin",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Moutarde à l'ancienne",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Se réchauffe telle quelle avec un peu de bouillon.",
+    "titre": "Potée en boîte"
+   },
+   "nom": "Potée auvergnate au chou, saucisses, carottes et pommes de terre",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#6A994E",
+    "#F77F00",
+    "#8C5E34",
+    "#F1E3C8"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "excellent",
+   "secret": "Faire fondre le chou dans la graisse des saucisses avant le bouillon : il prend un goût sucré et fumé au lieu de bouilli.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Cocotte avec couvercle",
+    "planche et couteau",
+    "petite casserole",
+    "fourchette"
+   ],
+   "vege": false,
+   "veille": "Encore meilleure le lendemain : peut se cuire la veille."
+  },
+  "w50-10": {
+   "accroche": "Un sauté de porc doré puis mijoté avec des pruneaux d'Agen qui fondent dans la sauce, une touche de vinaigre pour l'équilibre.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": true,
+    "frigo": 4,
+    "rechauffage": "Micro-ondes 3 min couvert."
+   },
+   "cuisine": "France",
+   "cuisson": 30,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "a": "Lavez-vous les mains au savon après avoir touché la viande crue.",
+     "g": [
+      "coupes"
+     ],
+     "i": [
+      "Sauté de porc"
+     ],
+     "n": "Couper le porc",
+     "r": "commis",
+     "t": "Coupez le sauté de porc en cubes de 3 cm s'il ne l'est pas déjà."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Oignon"
+     ],
+     "n": "Couper l'oignon",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en lamelles de 3 mm."
+    },
+    {
+     "g": [
+      "coupes"
+     ],
+     "i": [
+      "Carotte"
+     ],
+     "n": "Couper les carottes",
+     "r": "commis",
+     "t": "Pelez les carottes et coupez-les en rondelles de 5 mm."
+    },
+    {
+     "g": [
+      "bouillon"
+     ],
+     "i": [
+      "Bouillon de volaille (cube)"
+     ],
+     "n": "Préparer le bouillon",
+     "r": "commis",
+     "t": "Faites chauffer l'eau, émiettez le cube dedans et remuez jusqu'à ce qu'il soit fondu."
+    },
+    {
+     "g": [
+      "dorer"
+     ],
+     "i": [
+      "Huile neutre (colza)|0.5"
+     ],
+     "m": 4,
+     "n": "Dorer la première moitié",
+     "p": "Les cubes sont bien dorés. L'intérieur n'est pas encore cuit, c'est normal.",
+     "r": "chef",
+     "t": "Faites chauffer la moitié de l'huile dans la cocotte à feu vif. Mettez la moitié du porc sans que les cubes se touchent et laissez-les 4 minutes sans y toucher avant de les retourner. Mettez-les dans une assiette."
+    },
+    {
+     "a": "Ne mettez pas tout le porc d'un coup : il bouillirait au lieu de dorer.",
+     "g": [
+      "dorer"
+     ],
+     "i": [
+      "Huile neutre (colza)|0.5"
+     ],
+     "m": 4,
+     "n": "Dorer la seconde moitié",
+     "p": "Les cubes sont bien dorés.",
+     "r": "chef",
+     "t": "Faites de même avec le reste du porc et le reste de l'huile, puis mettez-les dans l'assiette avec les premiers."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "m": 4,
+     "n": "Cuire l'oignon",
+     "p": "L'oignon est translucide.",
+     "r": "chef",
+     "t": "Dans la même cocotte, ajoutez l'oignon et remuez 4 minutes à feu moyen."
+    },
+    {
+     "i": [
+      "Concentré de tomate"
+     ],
+     "m": 1,
+     "n": "Ajouter le concentré",
+     "p": "Le concentré a foncé.",
+     "r": "chef",
+     "t": "Ajoutez le concentré de tomate et remuez 1 minute."
+    },
+    {
+     "a": "Le vinaigre dégage des vapeurs piquantes : éloignez votre visage.",
+     "g": [
+      "sucs"
+     ],
+     "i": [
+      "Vinaigre de cidre"
+     ],
+     "n": "Verser vinaigre et bouillon",
+     "r": "chef",
+     "t": "Versez d'abord le vinaigre de cidre et grattez le fond avec une cuillère en bois. Versez ensuite le bouillon."
+    },
+    {
+     "g": [
+      "feu"
+     ],
+     "i": [
+      "Pruneaux dénoyautés",
+      "Thym frais"
+     ],
+     "m": 25,
+     "n": "Cuire le porc",
+     "p": "Le porc est tendre, sans rose, et les carottes sont tendres à la pointe du couteau.",
+     "r": "ensemble",
+     "t": "Remettez le porc avec son jus. Ajoutez les carottes, les pruneaux et le thym. Quand ça bout, passez à feu doux et couvrez : de petites bulles doivent monter doucement."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "i": [
+      "Pommes de terre"
+     ],
+     "n": "Couper les pommes de terre",
+     "r": "commis",
+     "t": "Pelez les pommes de terre et coupez-les en morceaux de 3 cm. Lancez cette étape 5 minutes après le début de la cuisson du porc."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "m": 20,
+     "n": "Cuire les pommes de terre",
+     "p": "La pointe d'un couteau s'enfonce sans résistance.",
+     "r": "commis",
+     "t": "Mettez-les dans une casserole, couvrez d'eau froide, ajoutez une pincée de sel et portez à ébullition. Passez à feu moyen et laissez cuire."
+    },
+    {
+     "g": [
+      "reduire"
+     ],
+     "i": [
+      "Persil plat"
+     ],
+     "n": "Épaissir la sauce et servir",
+     "r": "chef",
+     "t": "Enlevez le couvercle et laissez bouillir doucement jusqu'à ce que la sauce épaississe et colle à la cuillère. Hachez le persil et parsemez-en le plat."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 3,
+   "id": "w50-10",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 160,
+     "n": "Sauté de porc",
+     "p": 19,
+     "q": 150,
+     "r": "Boucherie & volaille",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 240,
+     "n": "Pruneaux dénoyautés",
+     "p": 2.4,
+     "q": 25,
+     "r": "Épicerie sucrée",
+     "s": 1,
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 36,
+     "n": "Carotte",
+     "p": 0.8,
+     "q": 120,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 5,
+     "n": "Bouillon de volaille (cube)",
+     "p": 0.3,
+     "q": 150,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "ml"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Concentré de tomate",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Vinaigre de cidre",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cs"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Thym frais",
+     "p": 0,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "brin",
+     "v": 1
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile neutre (colza)",
+     "p": 0,
+     "q": 5,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "fec",
+     "k": 80,
+     "n": "Pommes de terre",
+     "p": 2,
+     "q": 200,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 2,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Se réchauffe parfaitement ; écraser les pommes de terre dans la sauce.",
+    "titre": "Porc aux pruneaux en boîte"
+   },
+   "nom": "Sauté de porc aux pruneaux d'Agen, carottes et pommes vapeur",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#5E2B1E",
+    "#F77F00",
+    "#F1E3C8",
+    "#6A994E"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "excellent",
+   "secret": "Verser d'abord le vinaigre de cidre dans la poêle chaude : l'acidité répond au sucré des pruneaux, comme le ferait l'armagnac.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Grande cocotte avec couvercle",
+    "planche et couteau",
+    "casserole",
+    "passoire",
+    "cuillère en bois",
+    "assiette",
+    "petite casserole"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-11": {
+   "accroche": "Le plaisir savoyard en version recalculée : moins de fromage mais un vrai reblochon qui coule, des lardons, du jambon et une grande salade vinaigrée.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": false,
+    "frigo": 2,
+    "rechauffage": "Four 10 min à 200 °C ou micro-ondes 2 min."
+   },
+   "cuisine": "France",
+   "cuisson": 25,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "four"
+     ],
+     "n": "Préchauffer le four",
+     "r": "commis",
+     "t": "Allumez le four à 220 °C."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "i": [
+      "Pommes de terre"
+     ],
+     "m": 18,
+     "n": "Cuire les pommes de terre",
+     "p": "La pointe d'un couteau s'enfonce sans résistance.",
+     "r": "commis",
+     "t": "Lavez les pommes de terre et gardez la peau. Mettez-les dans une casserole, couvrez d'eau froide, ajoutez une pincée de sel et portez à ébullition. Passez à feu moyen."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Oignon"
+     ],
+     "n": "Couper l'oignon",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en lamelles de 3 mm."
+    },
+    {
+     "g": [
+      "dorer"
+     ],
+     "i": [
+      "Lardons fumés"
+     ],
+     "m": 4,
+     "n": "Dorer les lardons",
+     "p": "Les lardons sont dorés et ont rendu leur graisse.",
+     "r": "chef",
+     "t": "Dans la grande poêle, sans huile, mettez les lardons à feu moyen-vif et remuez 4 minutes."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "m": 8,
+     "n": "Cuire les oignons",
+     "p": "Les oignons sont tendres et légèrement dorés.",
+     "r": "chef",
+     "t": "Ajoutez les oignons aux lardons et remuez 8 minutes à feu moyen."
+    },
+    {
+     "g": [
+      "sucs"
+     ],
+     "i": [
+      "Vin blanc sec"
+     ],
+     "n": "Verser le vin",
+     "p": "Il ne reste presque plus de liquide.",
+     "r": "chef",
+     "t": "Versez le vin blanc, grattez le fond de la poêle et laissez bouillir 1 minute."
+    },
+    {
+     "a": "Elles sont brûlantes : attendez quelques minutes avant de les toucher.",
+     "g": [
+      "coupes"
+     ],
+     "n": "Couper les pommes de terre",
+     "r": "commis",
+     "t": "Égouttez les pommes de terre. Quand vous pouvez les tenir, coupez-les en rondelles de 1 cm."
+    },
+    {
+     "i": [
+      "Jambon blanc découenné",
+      "Reblochon"
+     ],
+     "n": "Couper jambon et reblochon",
+     "r": "commis",
+     "t": "Coupez le jambon en lanières de 1 cm. Coupez le reblochon en tranches en gardant la croûte."
+    },
+    {
+     "i": [
+      "Crème fraîche légère 15 %"
+     ],
+     "n": "Monter la tartiflette",
+     "r": "ensemble",
+     "t": "Dans le plat, mélangez les pommes de terre, les lardons et oignons, le jambon et la crème. Posez les tranches de reblochon dessus, croûte vers le haut."
+    },
+    {
+     "a": "Le plat est brûlant : utilisez des maniques.",
+     "g": [
+      "four"
+     ],
+     "m": 15,
+     "n": "Cuire au four",
+     "p": "Le reblochon a fondu et dore par endroits.",
+     "r": "chef",
+     "t": "Enfournez à 220 °C."
+    },
+    {
+     "i": [
+      "Salade verte",
+      "Vinaigre de cidre",
+      "Huile neutre (colza)"
+     ],
+     "n": "Assaisonner la salade",
+     "r": "commis",
+     "t": "Lavez et essorez la salade. Dans un saladier, mélangez le vinaigre, l'huile, du sel et du poivre, ajoutez la salade et mélangez."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 2,
+   "id": "w50-11",
+   "ingredients": [
+    {
+     "c": "fec",
+     "k": 80,
+     "n": "Pommes de terre",
+     "p": 2,
+     "q": 230,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "prot",
+     "k": 270,
+     "n": "Lardons fumés",
+     "p": 15,
+     "q": 40,
+     "r": "Charcuterie & traiteur",
+     "u": "g"
+    },
+    {
+     "c": "prot",
+     "k": 115,
+     "n": "Jambon blanc découenné",
+     "p": 20,
+     "q": 50,
+     "r": "Charcuterie & traiteur",
+     "u": "g"
+    },
+    {
+     "c": "lait",
+     "k": 330,
+     "n": "Reblochon",
+     "p": 20,
+     "q": 45,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 70,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 70,
+     "n": "Vin blanc sec",
+     "p": 0.1,
+     "q": 30,
+     "r": "Boissons",
+     "u": "ml"
+    },
+    {
+     "c": "lait",
+     "k": 160,
+     "n": "Crème fraîche légère 15 %",
+     "p": 2.8,
+     "q": 15,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 15,
+     "n": "Salade verte",
+     "p": 1.2,
+     "q": 90,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Vinaigre de cidre",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cs"
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile neutre (colza)",
+     "p": 0,
+     "q": 3,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Une part réchauffée, la salade à part dans la boîte.",
+    "titre": "Tartiflette réchauffée"
+   },
+   "nom": "Tartiflette allégée au reblochon et jambon, grande salade verte",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#F4D35E",
+    "#E9C46A",
+    "#8C5E34",
+    "#6A994E"
+   ],
+   "photos": [],
+   "plaisir": true,
+   "prep": 20,
+   "rechauffe": "bon",
+   "secret": "Verser le vin blanc sur les oignons dans la poêle chaude : l'acidité coupe le gras du fromage et on en met moitié moins sans le regretter.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Plat à gratin",
+    "grande casserole",
+    "grande poêle",
+    "planche et couteau",
+    "saladier",
+    "passoire"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-12": {
+   "accroche": "Des filets de colin pochés dans une sauce tomate à l'ail, aux câpres et aux olives : le soleil en plein décembre en 25 minutes.",
+   "ajoute": "2026-12-07",
+   "batch": [
+    "Le sachet de colin de 1 kg sert aussi au gratin florentine et au colin en croûte de moutarde."
+   ],
+   "conservation": {
+    "congel": false,
+    "frigo": 2,
+    "rechauffage": "Micro-ondes 2 min à puissance moyenne, couvert."
+   },
+   "cuisine": "France",
+   "cuisson": 15,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "poisson"
+     ],
+     "i": [
+      "Filets de colin d'Alaska surgelés"
+     ],
+     "n": "Décongeler le colin",
+     "r": "commis",
+     "t": "Le mieux est de le mettre la veille au frigo. Sinon, gardez les filets dans un sachet bien fermé et plongez-le 15 à 20 minutes dans un grand bol d'eau froide. Séchez-les ensuite avec du papier absorbant. Vous pouvez aussi cuire les filets encore surgelés en ajoutant 4 minutes de cuisson."
+    },
+    {
+     "g": [
+      "oignon",
+      "ail"
+     ],
+     "i": [
+      "Oignon",
+      "Ail"
+     ],
+     "n": "Couper oignon et ail",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en lamelles de 3 mm. Pelez l'ail, écrasez-le et hachez-le finement."
+    },
+    {
+     "g": [
+      "citron"
+     ],
+     "i": [
+      "Citron jaune"
+     ],
+     "n": "Préparer le citron",
+     "r": "commis",
+     "t": "Lavez le citron. Avec un économe, retirez une bande de peau jaune, sans le blanc. Gardez le citron pour la fin."
+    },
+    {
+     "a": "Ne soulevez pas le couvercle pendant la cuisson.",
+     "g": [
+      "riz"
+     ],
+     "i": [
+      "Riz basmati",
+      "Eau=2*Riz basmati"
+     ],
+     "m": 12,
+     "n": "Cuire le riz",
+     "p": "Toute l'eau est absorbée et les grains se séparent à la fourchette.",
+     "r": "commis",
+     "t": "Rincez le riz dans une passoire et mettez-le dans une casserole avec l'eau, la bande de zeste de citron et une pincée de sel. Portez à ébullition à feu vif, puis passez à feu doux, couvrez et lancez le minuteur. À la fin, coupez le feu et laissez 5 minutes à couvert."
+    },
+    {
+     "a": "L'ail brûle vite : remuez sans arrêt.",
+     "g": [
+      "oignon",
+      "ail"
+     ],
+     "i": [
+      "Huile d'olive"
+     ],
+     "m": 4,
+     "n": "Cuire oignon et ail",
+     "p": "L'oignon est translucide.",
+     "r": "chef",
+     "t": "Faites chauffer l'huile dans la poêle à feu moyen. Ajoutez l'oignon et l'ail et remuez 4 minutes."
+    },
+    {
+     "a": "Si elle devient trop sèche, ajoutez une cuillère à soupe d'eau.",
+     "g": [
+      "reduire"
+     ],
+     "i": [
+      "Herbes de Provence",
+      "Tomates concassées",
+      "Câpres",
+      "Olives vertes dénoyautées"
+     ],
+     "m": 6,
+     "n": "Préparer la sauce",
+     "p": "La sauce est épaisse et ne forme plus de flaque d'eau.",
+     "r": "chef",
+     "t": "Ajoutez les herbes de Provence, les tomates en morceaux, les câpres et les olives. Laissez bouillir doucement sans couvrir, en remuant, jusqu'à ce que la sauce épaississe."
+    },
+    {
+     "a": "Ne le remuez pas : il s'émietterait.",
+     "g": [
+      "poisson"
+     ],
+     "m": 8,
+     "n": "Cuire le colin",
+     "p": "Le poisson est blanc et opaque jusqu'au cœur et se défait en lamelles.",
+     "r": "chef",
+     "t": "Posez les filets dans la sauce. Couvrez et laissez cuire à feu doux : de petites bulles doivent monter doucement."
+    },
+    {
+     "g": [
+      "citron",
+      "herbes"
+     ],
+     "i": [
+      "Persil plat",
+      "Jeunes pousses"
+     ],
+     "n": "Servir",
+     "r": "ensemble",
+     "t": "Retirez la bande de zeste du riz. Pressez le citron et arrosez le poisson d'un filet de jus. Hachez le persil et parsemez-en le plat. Servez avec le riz et les jeunes pousses."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 2,
+   "id": "w50-12",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 80,
+     "n": "Filets de colin d'Alaska surgelés",
+     "p": 17,
+     "q": 150,
+     "r": "Surgelés",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 25,
+     "n": "Tomates concassées",
+     "p": 1.2,
+     "q": 150,
+     "r": "Conserves & bocaux",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 130,
+     "n": "Ail",
+     "p": 6,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "gousse",
+     "v": 1,
+     "w": 5
+    },
+    {
+     "c": "aro",
+     "k": 23,
+     "n": "Câpres",
+     "p": 2.4,
+     "q": 6,
+     "r": "Conserves & bocaux",
+     "u": "g"
+    },
+    {
+     "c": "mg",
+     "k": 145,
+     "n": "Olives vertes dénoyautées",
+     "p": 1,
+     "q": 12,
+     "r": "Conserves & bocaux",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Herbes de Provence",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile d'olive",
+     "p": 0,
+     "q": 8,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "fec",
+     "k": 350,
+     "n": "Riz basmati",
+     "p": 8,
+     "q": 75,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 30,
+     "n": "Citron jaune",
+     "p": 0.7,
+     "q": 0.25,
+     "r": "Fruits & légumes",
+     "u": "pc",
+     "w": 100
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 3,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 20,
+     "n": "Jeunes pousses",
+     "p": 2,
+     "q": 30,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Émietter le colin dans la sauce et le riz : bon tiède ou réchauffé doucement.",
+    "titre": "Riz au colin provençal"
+   },
+   "nom": "Colin à la provençale, tomates, câpres et olives, riz au citron",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#C1121F",
+    "#FFFFFF",
+    "#6A994E",
+    "#F4D35E"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 10,
+   "rechauffe": "bon",
+   "secret": "Laisser la sauce réduire avant d'ajouter le poisson : le colin rend de l'eau et la sauce reste concentrée.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [
+    "Express"
+   ],
+   "type": "plat",
+   "ustensiles": [
+    "Grande poêle avec couvercle",
+    "casserole avec couvercle",
+    "planche et couteau",
+    "passoire",
+    "bol"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-13": {
+   "accroche": "Le colin posé sur un lit d'épinards à la muscade, nappé d'une béchamel au lait et gratiné à l'emmental.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": false,
+    "frigo": 2,
+    "rechauffage": "Micro-ondes 2 min 30 couvert."
+   },
+   "cuisine": "France",
+   "cuisson": 25,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "four"
+     ],
+     "n": "Préchauffer le four",
+     "r": "commis",
+     "t": "Allumez le four à 200 °C."
+    },
+    {
+     "g": [
+      "poisson"
+     ],
+     "i": [
+      "Filets de colin d'Alaska surgelés"
+     ],
+     "n": "Décongeler le colin",
+     "r": "commis",
+     "t": "Le mieux est de le mettre la veille au frigo. Sinon, gardez les filets dans un sachet bien fermé et plongez-le 15 à 20 minutes dans un grand bol d'eau froide. Séchez-les ensuite avec du papier absorbant."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "i": [
+      "Pommes de terre"
+     ],
+     "n": "Couper les pommes de terre",
+     "r": "commis",
+     "t": "Pelez les pommes de terre et coupez-les en morceaux de 3 cm."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "m": 20,
+     "n": "Cuire les pommes de terre",
+     "p": "La pointe d'un couteau s'enfonce sans résistance.",
+     "r": "commis",
+     "t": "Mettez-les dans une casserole, couvrez d'eau froide, ajoutez une pincée de sel et portez à ébullition. Passez à feu moyen et laissez cuire."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Échalote"
+     ],
+     "n": "Couper l'échalote",
+     "r": "commis",
+     "t": "Pelez l'échalote et coupez-la en petits dés de 3 mm."
+    },
+    {
+     "i": [
+      "Beurre|0.25"
+     ],
+     "m": 2,
+     "n": "Cuire l'échalote",
+     "p": "L'échalote est translucide.",
+     "r": "chef",
+     "t": "Faites fondre le quart du beurre dans la grande poêle à feu moyen. Ajoutez l'échalote et remuez 2 minutes."
+    },
+    {
+     "a": "Ne passez pas à l'étape suivante avant d'avoir bien évaporé l'eau : elle noierait la sauce.",
+     "g": [
+      "epinards"
+     ],
+     "i": [
+      "Épinards hachés surgelés",
+      "Muscade"
+     ],
+     "m": 8,
+     "n": "Cuire les épinards",
+     "p": "Il n'y a plus d'eau au fond de la poêle et les épinards sont secs.",
+     "r": "chef",
+     "t": "Ajoutez les épinards surgelés. Remuez à feu moyen jusqu'à ce que toute l'eau ait disparu. Salez, poivrez et ajoutez la muscade."
+    },
+    {
+     "i": [
+      "Farine",
+      "Beurre|0.75"
+     ],
+     "m": 1,
+     "n": "Fondre le beurre et la farine",
+     "p": "Le mélange est lisse et mousseux.",
+     "r": "chef",
+     "t": "Dans une casserole, faites fondre le reste du beurre à feu moyen. Ajoutez la farine et remuez 1 minute."
+    },
+    {
+     "a": "Si des grumeaux se forment, fouettez plus fort hors du feu.",
+     "g": [
+      "feu"
+     ],
+     "i": [
+      "Lait demi-écrémé"
+     ],
+     "m": 5,
+     "n": "Verser le lait",
+     "p": "La sauce est lisse et recouvre le dos d'une cuillère.",
+     "r": "chef",
+     "t": "Versez le lait froid petit à petit en fouettant, sans arrêter, jusqu'à ce que la sauce épaississe. Salez et poivrez."
+    },
+    {
+     "g": [
+      "citron"
+     ],
+     "i": [
+      "Citron jaune",
+      "Emmental râpé"
+     ],
+     "n": "Garnir le plat",
+     "r": "ensemble",
+     "t": "Mettez les épinards au fond du plat. Posez le colin dessus et arrosez d'un trait de jus de citron. Versez la sauce sur le poisson et parsemez d'emmental."
+    },
+    {
+     "a": "Le plat est brûlant : utilisez des maniques.",
+     "g": [
+      "four",
+      "poisson"
+     ],
+     "m": 20,
+     "n": "Cuire au four",
+     "p": "Le poisson est blanc et opaque jusqu'au cœur et le dessus est doré.",
+     "r": "ensemble",
+     "t": "Enfournez le plat à 200 °C."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 2,
+   "id": "w50-13",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 80,
+     "n": "Filets de colin d'Alaska surgelés",
+     "p": 17,
+     "q": 160,
+     "r": "Surgelés",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 25,
+     "n": "Épinards hachés surgelés",
+     "p": 3,
+     "q": 180,
+     "r": "Surgelés",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 72,
+     "n": "Échalote",
+     "p": 2.5,
+     "q": 15,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "lait",
+     "k": 46,
+     "n": "Lait demi-écrémé",
+     "p": 3.3,
+     "q": 120,
+     "r": "Crèmerie & fromages",
+     "u": "ml"
+    },
+    {
+     "c": "fec",
+     "k": 360,
+     "n": "Farine",
+     "p": 10,
+     "q": 8,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "mg",
+     "k": 745,
+     "n": "Beurre",
+     "p": 0.7,
+     "q": 8,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "lait",
+     "k": 380,
+     "n": "Emmental râpé",
+     "p": 28,
+     "q": 15,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Muscade",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "pincée"
+    },
+    {
+     "c": "fec",
+     "k": 80,
+     "n": "Pommes de terre",
+     "p": 2,
+     "q": 220,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 30,
+     "n": "Citron jaune",
+     "p": 0.7,
+     "q": 0.1,
+     "r": "Fruits & légumes",
+     "u": "pc",
+     "w": 100
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Une part de gratin et des pommes de terre, réchauffés ensemble.",
+    "titre": "Une part de gratin"
+   },
+   "nom": "Gratin de colin à la florentine, épinards et béchamel légère, pommes de terre",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#2D6A4F",
+    "#FFFFFF",
+    "#F4D35E",
+    "#F1E3C8"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "bon",
+   "secret": "Bien sécher les épinards à la poêle avant de les mettre au four : sinon l'eau noie la béchamel.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Plat à gratin",
+    "casserole",
+    "grande poêle",
+    "planche et couteau",
+    "passoire",
+    "fouet"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-14": {
+   "accroche": "Le colin rôti sous une croûte dorée à la moutarde à l'ancienne, avec un chou blanc poêlé bien caramélisé.",
+   "ajoute": "2026-12-07",
+   "batch": [
+    "Utilise le reste du chou blanc de la potée."
+   ],
+   "conservation": {
+    "congel": false,
+    "frigo": 2,
+    "rechauffage": "Four 8 min à 200 °C pour garder la croûte, ou micro-ondes 2 min."
+   },
+   "cuisine": "France",
+   "cuisson": 20,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "four"
+     ],
+     "n": "Préchauffer le four",
+     "r": "commis",
+     "t": "Allumez le four à 210 °C."
+    },
+    {
+     "g": [
+      "poisson"
+     ],
+     "i": [
+      "Filets de colin d'Alaska surgelés"
+     ],
+     "n": "Décongeler le colin",
+     "r": "commis",
+     "t": "Le mieux est de le mettre la veille au frigo. Sinon, gardez les filets dans un sachet bien fermé et plongez-le 15 à 20 minutes dans un grand bol d'eau froide. Séchez-les ensuite avec du papier absorbant."
+    },
+    {
+     "g": [
+      "pommes-de-terre"
+     ],
+     "i": [
+      "Pommes de terre"
+     ],
+     "n": "Couper les pommes de terre",
+     "r": "commis",
+     "t": "Lavez les pommes de terre et coupez-les en quartiers, avec la peau."
+    },
+    {
+     "i": [
+      "Huile d'olive|0.6"
+     ],
+     "n": "Huiler les pommes de terre",
+     "r": "commis",
+     "t": "Sur la plaque, mélangez les pommes de terre avec une partie de l'huile et une pincée de sel."
+    },
+    {
+     "g": [
+      "four"
+     ],
+     "m": 18,
+     "n": "Rôtir les pommes de terre",
+     "p": "Les pommes de terre commencent à dorer sur les bords.",
+     "r": "chef",
+     "t": "Enfournez la plaque à 210 °C."
+    },
+    {
+     "g": [
+      "herbes"
+     ],
+     "i": [
+      "Chapelure panko",
+      "Persil plat",
+      "Huile d'olive|0.4"
+     ],
+     "n": "Préparer la chapelure",
+     "p": "La chapelure est humide et brillante.",
+     "r": "commis",
+     "t": "Hachez le persil. Dans un bol, mélangez la chapelure, le persil et le reste de l'huile."
+    },
+    {
+     "i": [
+      "Moutarde à l'ancienne"
+     ],
+     "n": "Moutarder le colin",
+     "r": "chef",
+     "t": "Séchez les filets avec du papier absorbant. Étalez la moutarde sur le dessus des filets."
+    },
+    {
+     "n": "Couvrir de chapelure",
+     "p": "Le dessus est entièrement couvert.",
+     "r": "chef",
+     "t": "Couvrez la moutarde de chapelure en appuyant avec les doigts."
+    },
+    {
+     "a": "Le plat est brûlant : utilisez des maniques.",
+     "g": [
+      "four",
+      "poisson"
+     ],
+     "m": 12,
+     "n": "Cuire le colin",
+     "p": "Le dessus est doré et le poisson est blanc et opaque jusqu'au cœur.",
+     "r": "chef",
+     "t": "Posez le colin sur la plaque, à côté des pommes de terre, et enfournez 12 minutes."
+    },
+    {
+     "g": [
+      "chou",
+      "oignon"
+     ],
+     "i": [
+      "Chou blanc",
+      "Oignon"
+     ],
+     "n": "Couper chou et oignon",
+     "r": "commis",
+     "t": "Pendant ce temps, coupez le chou en lanières de 5 mm. Pelez l'oignon et coupez-le en lamelles de 3 mm."
+    },
+    {
+     "g": [
+      "dorer"
+     ],
+     "i": [
+      "Lardons fumés"
+     ],
+     "m": 3,
+     "n": "Dorer les lardons",
+     "p": "Les lardons sont dorés.",
+     "r": "chef",
+     "t": "Dans la poêle, sans huile, faites dorer les lardons à feu vif pendant 3 minutes en remuant."
+    },
+    {
+     "a": "Il doit dorer, pas cuire à l'étouffée : ne couvrez pas.",
+     "g": [
+      "chou"
+     ],
+     "m": 7,
+     "n": "Cuire le chou",
+     "p": "Le chou est tendre et doré sur les bords.",
+     "r": "chef",
+     "t": "Ajoutez l'oignon et le chou. Remuez à feu vif, sans couvercle, 7 minutes, jusqu'à ce que les bords dorent."
+    },
+    {
+     "g": [
+      "sucs"
+     ],
+     "i": [
+      "Vinaigre de cidre"
+     ],
+     "n": "Verser le vinaigre",
+     "r": "chef",
+     "t": "Versez le vinaigre, grattez le fond de la poêle et laissez bouillir 1 minute, puis servez avec le colin et les pommes de terre."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 2,
+   "id": "w50-14",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 80,
+     "n": "Filets de colin d'Alaska surgelés",
+     "p": 17,
+     "q": 170,
+     "r": "Surgelés",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Moutarde à l'ancienne",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "fec",
+     "k": 380,
+     "n": "Chapelure panko",
+     "p": 11,
+     "q": 15,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 3,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 25,
+     "n": "Chou blanc",
+     "p": 1.3,
+     "q": 180,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "prot",
+     "k": 270,
+     "n": "Lardons fumés",
+     "p": 15,
+     "q": 15,
+     "r": "Charcuterie & traiteur",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 30,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Vinaigre de cidre",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cs"
+    },
+    {
+     "c": "fec",
+     "k": 80,
+     "n": "Pommes de terre",
+     "p": 2,
+     "q": 230,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile d'olive",
+     "p": 0,
+     "q": 10,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Se réchauffe bien ; la croûte ramollit un peu mais garde son goût.",
+    "titre": "Boîte colin-chou"
+   },
+   "nom": "Colin en croûte de moutarde et chapelure, chou poêlé aux lardons et pommes de terre",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#E9C46A",
+    "#FFFFFF",
+    "#6A994E",
+    "#8C5E34"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "bon",
+   "secret": "Le chou poêlé à feu vif sans couvercle : il doit dorer sur les bords, pas cuire à l'étouffée.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Plaque de four",
+    "grande poêle",
+    "bol",
+    "planche et couteau",
+    "pinceau ou cuillère"
+   ],
+   "vege": false,
+   "veille": null
+  },
+  "w50-15": {
+   "accroche": "Un flan généreux au thon, poireaux fondants et emmental, avec une salade de carottes râpées vinaigrée pour le croquant.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": false,
+    "frigo": 3,
+    "rechauffage": "Se mange froide ou tiède."
+   },
+   "cuisine": "France",
+   "cuisson": 30,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "four"
+     ],
+     "n": "Préchauffer le four",
+     "r": "commis",
+     "t": "Allumez le four à 180 °C."
+    },
+    {
+     "a": "Il y a souvent de la terre entre les feuilles : rincez bien.",
+     "g": [
+      "poireau"
+     ],
+     "i": [
+      "Poireaux"
+     ],
+     "n": "Couper les poireaux",
+     "r": "commis",
+     "t": "Coupez la racine et la partie vert foncé. Fendez les poireaux en deux, lavez-les sous l'eau en écartant les feuilles, puis coupez-les en demi-rondelles de 5 mm."
+    },
+    {
+     "i": [
+      "Carotte"
+     ],
+     "n": "Râper les carottes",
+     "r": "commis",
+     "t": "Pelez les carottes et râpez-les sur les gros trous de la râpe."
+    },
+    {
+     "g": [
+      "poireau"
+     ],
+     "i": [
+      "Beurre"
+     ],
+     "m": 10,
+     "n": "Cuire les poireaux",
+     "p": "Les poireaux sont très tendres, sans avoir bruni.",
+     "r": "chef",
+     "t": "Faites fondre le beurre dans la poêle à feu doux, ajoutez les poireaux, couvrez et remuez de temps en temps."
+    },
+    {
+     "g": [
+      "oeufs"
+     ],
+     "i": [
+      "Œufs",
+      "Farine"
+     ],
+     "n": "Fouetter œufs et farine",
+     "p": "La pâte est lisse.",
+     "r": "commis",
+     "t": "Dans le saladier, cassez les œufs, ajoutez la farine et fouettez jusqu'à ce qu'il n'y ait plus de grumeaux."
+    },
+    {
+     "i": [
+      "Lait demi-écrémé",
+      "Muscade"
+     ],
+     "n": "Ajouter le lait",
+     "r": "commis",
+     "t": "Versez le lait petit à petit en fouettant. Ajoutez la muscade, du sel et du poivre."
+    },
+    {
+     "g": [
+      "boites"
+     ],
+     "i": [
+      "Thon au naturel (égoutté)",
+      "Emmental râpé"
+     ],
+     "n": "Ajouter les garnitures",
+     "r": "commis",
+     "t": "Égouttez le thon et émiettez-le à la fourchette. Ajoutez-le dans le saladier avec l'emmental et les poireaux refroidis. Mélangez."
+    },
+    {
+     "i": [
+      "Huile d'olive|0.3"
+     ],
+     "n": "Remplir le moule",
+     "r": "chef",
+     "t": "Huilez le moule avec une partie de l'huile d'olive. Versez le mélange."
+    },
+    {
+     "a": "Le plat est brûlant : utilisez des maniques.",
+     "g": [
+      "four"
+     ],
+     "m": 30,
+     "n": "Cuire la quiche",
+     "p": "Le centre est pris : la lame d'un couteau en ressort propre.",
+     "r": "chef",
+     "t": "Enfournez à 180 °C."
+    },
+    {
+     "g": [
+      "citron",
+      "herbes"
+     ],
+     "i": [
+      "Citron jaune",
+      "Huile d'olive|0.7",
+      "Persil plat"
+     ],
+     "n": "Assaisonner les carottes",
+     "r": "commis",
+     "t": "Hachez le persil. Pressez le citron. Mélangez les carottes avec le jus, le reste de l'huile et le persil."
+    },
+    {
+     "i": [
+      "Pain complet"
+     ],
+     "n": "Servir",
+     "r": "ensemble",
+     "t": "Servez une part de quiche avec les carottes et une tranche de pain complet."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 3,
+   "id": "w50-15",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 110,
+     "n": "Thon au naturel (égoutté)",
+     "p": 25,
+     "q": 60,
+     "r": "Conserves & bocaux",
+     "u": "g"
+    },
+    {
+     "c": "prot",
+     "e": 1,
+     "k": 140,
+     "n": "Œufs",
+     "p": 12.5,
+     "q": 2,
+     "r": "Crèmerie & fromages",
+     "u": "pc",
+     "w": 55
+    },
+    {
+     "c": "leg",
+     "k": 30,
+     "n": "Poireaux",
+     "p": 1.4,
+     "q": 100,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "lait",
+     "k": 46,
+     "n": "Lait demi-écrémé",
+     "p": 3.3,
+     "q": 80,
+     "r": "Crèmerie & fromages",
+     "u": "ml"
+    },
+    {
+     "c": "fec",
+     "k": 360,
+     "n": "Farine",
+     "p": 10,
+     "q": 15,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "lait",
+     "k": 380,
+     "n": "Emmental râpé",
+     "p": 28,
+     "q": 15,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "mg",
+     "k": 745,
+     "n": "Beurre",
+     "p": 0.7,
+     "q": 5,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 36,
+     "n": "Carotte",
+     "p": 0.8,
+     "q": 120,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 3,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 30,
+     "n": "Citron jaune",
+     "p": 0.7,
+     "q": 0.15,
+     "r": "Fruits & légumes",
+     "u": "pc",
+     "w": 100
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile d'olive",
+     "p": 0,
+     "q": 5,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Muscade",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "pincée"
+    },
+    {
+     "c": "fec",
+     "k": 240,
+     "n": "Pain complet",
+     "p": 9,
+     "q": 40,
+     "r": "Boulangerie",
+     "u": "g"
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Parfaite froide en boîte avec la salade de carottes.",
+    "titre": "Quiche froide et carottes"
+   },
+   "nom": "Quiche sans pâte au thon et aux poireaux, salade de carottes au persil",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#6A994E",
+    "#F4D35E",
+    "#F77F00",
+    "#F1E3C8"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "froid",
+   "secret": "Fouetter la farine avec les œufs avant le lait : pas de grumeaux et une texture de quiche sans pâte.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Moule à quiche ou plat",
+    "poêle avec couvercle",
+    "saladier",
+    "fouet",
+    "râpe",
+    "planche et couteau"
+   ],
+   "vege": false,
+   "veille": "Se prépare la veille sans problème."
+  },
+  "w50-16": {
+   "accroche": "La galette bretonne garnie d'épinards à la crème, d'un œuf coulant et de comté : croustillante sur les bords, fondante au centre.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": false,
+    "frigo": 2,
+    "rechauffage": "Poêle 2 min de chaque côté."
+   },
+   "cuisine": "France",
+   "cuisson": 20,
+   "cumul": 0,
+   "difficulte": 2,
+   "etapes": [
+    {
+     "a": "Si elle est épaisse, ajoutez un peu d'eau.",
+     "i": [
+      "Farine de sarrasin",
+      "Eau=2*Farine de sarrasin"
+     ],
+     "n": "Préparer la pâte",
+     "p": "La pâte coule facilement de la cuillère, sans grumeaux.",
+     "r": "commis",
+     "t": "Dans un saladier, mélangez la farine de sarrasin et une pincée de sel. Versez l'eau petit à petit en fouettant, jusqu'à obtenir une pâte fluide comme de la crème liquide."
+    },
+    {
+     "g": [
+      "epinards"
+     ],
+     "i": [
+      "Épinards hachés surgelés"
+     ],
+     "m": 8,
+     "n": "Cuire les épinards",
+     "p": "Il n'y a plus d'eau au fond de la poêle.",
+     "r": "chef",
+     "t": "Dans la petite poêle, à feu moyen, faites chauffer les épinards surgelés en remuant, jusqu'à ce que toute l'eau ait disparu."
+    },
+    {
+     "i": [
+      "Fromage blanc 3 %",
+      "Muscade"
+     ],
+     "n": "Mélanger les épinards",
+     "r": "chef",
+     "t": "Mélangez les épinards avec le fromage blanc et la muscade."
+    },
+    {
+     "g": [
+      "feu"
+     ],
+     "i": [
+      "Beurre"
+     ],
+     "n": "Chauffer la poêle",
+     "p": "Une goutte d'eau y grésille.",
+     "r": "chef",
+     "t": "Faites chauffer la grande poêle à feu moyen-vif. Ajoutez un peu de beurre et étalez-le."
+    },
+    {
+     "a": "Ne retournez pas trop tôt : la galette se déchirerait.",
+     "m": 2,
+     "n": "Cuire la galette",
+     "p": "Les bords se décollent et font de la dentelle.",
+     "r": "chef",
+     "t": "Versez une louche de pâte et inclinez la poêle pour l'étaler. Laissez cuire sans y toucher."
+    },
+    {
+     "i": [
+      "Comté râpé"
+     ],
+     "n": "Garnir la galette",
+     "r": "chef",
+     "t": "Retournez la galette. Étalez les épinards au centre et parsemez de comté."
+    },
+    {
+     "a": "Recommencez avec le reste de la pâte, du beurre, des épinards, du comté et des œufs.",
+     "g": [
+      "oeufs"
+     ],
+     "i": [
+      "Œufs"
+     ],
+     "m": 2,
+     "n": "Cuire l'œuf",
+     "p": "Le blanc est pris et le jaune est encore coulant.",
+     "r": "chef",
+     "t": "Cassez l'œuf au centre, couvrez et laissez cuire."
+    },
+    {
+     "n": "Replier la galette",
+     "r": "chef",
+     "t": "Repliez les quatre bords vers le centre pour former un carré."
+    },
+    {
+     "i": [
+      "Salade verte",
+      "Vinaigre de cidre",
+      "Huile d'olive"
+     ],
+     "n": "Assaisonner la salade",
+     "r": "commis",
+     "t": "Lavez et essorez la salade. Mélangez-la avec le vinaigre de cidre et l'huile d'olive."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 2,
+   "id": "w50-16",
+   "ingredients": [
+    {
+     "c": "fec",
+     "k": 340,
+     "n": "Farine de sarrasin",
+     "p": 12,
+     "q": 55,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "prot",
+     "e": 1,
+     "k": 140,
+     "n": "Œufs",
+     "p": 12.5,
+     "q": 2,
+     "r": "Crèmerie & fromages",
+     "u": "pc",
+     "w": 55
+    },
+    {
+     "c": "leg",
+     "k": 25,
+     "n": "Épinards hachés surgelés",
+     "p": 3,
+     "q": 150,
+     "r": "Surgelés",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "lait",
+     "k": 410,
+     "n": "Comté râpé",
+     "p": 27,
+     "q": 30,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "prot",
+     "k": 75,
+     "n": "Fromage blanc 3 %",
+     "p": 7.5,
+     "q": 50,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "mg",
+     "k": 745,
+     "n": "Beurre",
+     "p": 0.7,
+     "q": 5,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 15,
+     "n": "Salade verte",
+     "p": 1.2,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Vinaigre de cidre",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cs"
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile d'olive",
+     "p": 0,
+     "q": 3,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Muscade",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "pincée"
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Garder une galette nature et les épinards : la rouler le midi avec un œuf dur et la réchauffer à la poêle ou au micro-ondes.",
+    "titre": "Galette roulée"
+   },
+   "nom": "Galettes de sarrasin aux épinards, œuf miroir et comté, salade verte",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#8C5E34",
+    "#2D6A4F",
+    "#F4D35E",
+    "#6A994E"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 10,
+   "rechauffe": "transforme",
+   "secret": "Une poêle vraiment chaude et une pâte très fluide : la galette doit faire de la dentelle sur les bords.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [
+    "Express"
+   ],
+   "type": "plat",
+   "ustensiles": [
+    "Grande poêle antiadhésive avec couvercle",
+    "saladier",
+    "fouet",
+    "petite poêle",
+    "spatule",
+    "saladier à salade"
+   ],
+   "vege": true,
+   "veille": "La pâte gagne à reposer une nuit au frais."
+  },
+  "w50-17": {
+   "accroche": "Une tarte rustique du Nord, pleine de poireaux fondus au beurre et liés aux œufs et au fromage blanc, avec des endives croquantes.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": true,
+    "frigo": 3,
+    "rechauffage": "Four 8 min à 180 °C, ou froide."
+   },
+   "cuisine": "France",
+   "cuisson": 25,
+   "cumul": 0,
+   "difficulte": 2,
+   "etapes": [
+    {
+     "g": [
+      "four"
+     ],
+     "n": "Préchauffer le four",
+     "r": "commis",
+     "t": "Allumez le four à 200 °C."
+    },
+    {
+     "i": [
+      "Farine",
+      "Beurre|0.75"
+     ],
+     "n": "Préparer la base de pâte",
+     "p": "Il n'y a plus de gros morceaux de beurre.",
+     "r": "commis",
+     "t": "Dans un saladier, mélangez la farine et une pincée de sel. Ajoutez la plus grande partie du beurre froid en petits morceaux et frottez du bout des doigts jusqu'à obtenir des miettes de la taille de grains de sable."
+    },
+    {
+     "a": "N'ajoutez pas trop d'eau : la pâte durcirait à la cuisson.",
+     "n": "Former la boule",
+     "p": "La pâte forme une boule qui ne colle plus aux doigts.",
+     "r": "commis",
+     "t": "Ajoutez de l'eau froide cuillère par cuillère en mélangeant, jusqu'à pouvoir former une boule. Enveloppez-la et laissez-la au frigo 30 minutes."
+    },
+    {
+     "a": "Il y a souvent de la terre entre les feuilles : rincez bien.",
+     "g": [
+      "poireau"
+     ],
+     "i": [
+      "Poireaux"
+     ],
+     "n": "Couper les poireaux",
+     "r": "commis",
+     "t": "Coupez la racine et la partie vert foncé. Fendez les poireaux en deux, lavez-les sous l'eau en écartant les feuilles, puis coupez-les en demi-rondelles de 5 mm."
+    },
+    {
+     "g": [
+      "poireau"
+     ],
+     "i": [
+      "Beurre|0.25"
+     ],
+     "m": 12,
+     "n": "Cuire les poireaux",
+     "p": "Les poireaux sont très tendres, sans avoir bruni.",
+     "r": "chef",
+     "t": "Faites fondre le reste du beurre dans la poêle à feu doux, ajoutez les poireaux, couvrez et remuez de temps en temps."
+    },
+    {
+     "g": [
+      "oeufs"
+     ],
+     "i": [
+      "Œufs",
+      "Fromage blanc 3 %",
+      "Emmental râpé",
+      "Muscade"
+     ],
+     "n": "Préparer l'appareil",
+     "p": "Le mélange est lisse.",
+     "r": "commis",
+     "t": "Dans un saladier, fouettez les œufs, le fromage blanc, l'emmental, la muscade, du sel et du poivre."
+    },
+    {
+     "n": "Ajouter les poireaux",
+     "r": "commis",
+     "t": "Ajoutez les poireaux dans le saladier et mélangez."
+    },
+    {
+     "a": "Si elle se déchire, rebouchez avec un morceau de pâte.",
+     "n": "Étaler la pâte",
+     "p": "La pâte recouvre le fond et les bords du moule.",
+     "r": "chef",
+     "t": "Sur le plan de travail, étalez la pâte au rouleau en un disque très fin, d'environ 2 mm. Posez-la dans le moule et appuyez sur les bords."
+    },
+    {
+     "a": "Le plat est brûlant : utilisez des maniques.",
+     "g": [
+      "four"
+     ],
+     "m": 25,
+     "n": "Garnir et cuire",
+     "p": "La garniture est prise et le dessus est doré.",
+     "r": "ensemble",
+     "t": "Versez la garniture sur la pâte. Enfournez à 200 °C."
+    },
+    {
+     "i": [
+      "Endives",
+      "Noix"
+     ],
+     "n": "Préparer les endives",
+     "r": "commis",
+     "t": "Coupez la base des endives et coupez-les en rondelles de 1 cm. Écrasez les noix en gros morceaux avec le plat du couteau."
+    },
+    {
+     "i": [
+      "Moutarde de Dijon",
+      "Vinaigre de cidre"
+     ],
+     "n": "Assaisonner la salade",
+     "r": "commis",
+     "t": "Dans un saladier, mélangez la moutarde et le vinaigre de cidre, puis ajoutez les endives et les noix et mélangez."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 3,
+   "id": "w50-17",
+   "ingredients": [
+    {
+     "c": "fec",
+     "k": 360,
+     "n": "Farine",
+     "p": 10,
+     "q": 45,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "mg",
+     "k": 745,
+     "n": "Beurre",
+     "p": 0.7,
+     "q": 12,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 30,
+     "n": "Poireaux",
+     "p": 1.4,
+     "q": 180,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "prot",
+     "e": 1,
+     "k": 140,
+     "n": "Œufs",
+     "p": 12.5,
+     "q": 2,
+     "r": "Crèmerie & fromages",
+     "u": "pc",
+     "w": 55
+    },
+    {
+     "c": "prot",
+     "k": 75,
+     "n": "Fromage blanc 3 %",
+     "p": 7.5,
+     "q": 80,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "lait",
+     "k": 380,
+     "n": "Emmental râpé",
+     "p": 28,
+     "q": 15,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Muscade",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "pincée"
+    },
+    {
+     "c": "leg",
+     "k": 17,
+     "n": "Endives",
+     "p": 1,
+     "q": 80,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "mg",
+     "k": 690,
+     "n": "Noix",
+     "p": 15,
+     "q": 6,
+     "r": "Épicerie sucrée",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Moutarde de Dijon",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Vinaigre de cidre",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cs"
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Bonne froide ou tiède, la salade d'endives à part.",
+    "titre": "Part de flamiche"
+   },
+   "nom": "Flamiche picarde aux poireaux, salade d'endives aux noix",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#6A994E",
+    "#F4D35E",
+    "#E9C46A",
+    "#FFFFFF"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 20,
+   "rechauffe": "froid",
+   "secret": "Une pâte très fine et beaucoup de poireaux : toute la gourmandise est dans la garniture.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Moule à tarte",
+    "grand saladier",
+    "fouet",
+    "poêle avec couvercle",
+    "rouleau",
+    "planche et couteau"
+   ],
+   "vege": true,
+   "veille": "La pâte et les poireaux peuvent être prêts la veille."
+  },
+  "w50-18": {
+   "accroche": "Tout le goût du Sud-Ouest sans la charcuterie : haricots fondants au thym, tomate et paprika fumé, croûte de chapelure à l'ail.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": true,
+    "frigo": 4,
+    "rechauffage": "Micro-ondes 3 min ; l'œuf à part."
+   },
+   "cuisine": "France",
+   "cuisson": 30,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "champignons",
+      "coupes"
+     ],
+     "i": [
+      "Carotte",
+      "Champignons de Paris"
+     ],
+     "n": "Couper carottes et champignons",
+     "r": "commis",
+     "t": "Pelez les carottes et coupez-les en dés de 5 mm. Essuyez les champignons et coupez-les en quartiers."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Oignon"
+     ],
+     "n": "Couper l'oignon",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en lamelles de 3 mm."
+    },
+    {
+     "g": [
+      "ail",
+      "herbes"
+     ],
+     "i": [
+      "Ail",
+      "Persil plat"
+     ],
+     "n": "Hacher ail et persil",
+     "r": "commis",
+     "t": "Pelez l'ail, écrasez-le avec le plat du couteau et hachez-le finement. Hachez le persil."
+    },
+    {
+     "g": [
+      "bouillon"
+     ],
+     "i": [
+      "Bouillon de légumes (cube)"
+     ],
+     "n": "Préparer le bouillon",
+     "r": "commis",
+     "t": "Faites chauffer l'eau, émiettez le cube dedans et remuez jusqu'à ce qu'il soit fondu."
+    },
+    {
+     "a": "Ne salez pas encore : ils rendraient leur eau.",
+     "g": [
+      "champignons"
+     ],
+     "i": [
+      "Huile d'olive|0.5"
+     ],
+     "m": 4,
+     "n": "Dorer les champignons",
+     "p": "Les champignons sont dorés.",
+     "r": "chef",
+     "t": "Faites chauffer la moitié de l'huile dans la cocotte à feu vif. Ajoutez les champignons et laissez-les 4 minutes sans les remuer."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "m": 4,
+     "n": "Ajouter oignon et carottes",
+     "p": "L'oignon est translucide.",
+     "r": "chef",
+     "t": "Ajoutez l'oignon et les carottes et remuez 4 minutes à feu moyen."
+    },
+    {
+     "a": "Le paprika brûle vite : passez à l'étape suivante dès les 30 secondes écoulées.",
+     "i": [
+      "Paprika fumé"
+     ],
+     "n": "Ajouter le paprika",
+     "p": "Ça sent fort le paprika.",
+     "r": "chef",
+     "t": "Ajoutez le paprika fumé et remuez 30 secondes."
+    },
+    {
+     "g": [
+      "boites"
+     ],
+     "i": [
+      "Tomates concassées",
+      "Haricots blancs (conserve, égouttés)",
+      "Thym frais",
+      "Laurier"
+     ],
+     "m": 15,
+     "n": "Cuire les haricots",
+     "p": "Les haricots sont tendres et la sauce est crémeuse.",
+     "r": "chef",
+     "t": "Ajoutez les tomates en morceaux, les haricots égouttés, le bouillon, le thym et le laurier. Quand ça bout, passez à feu doux : de petites bulles doivent monter doucement."
+    },
+    {
+     "n": "Écraser des haricots",
+     "p": "La sauce est plus épaisse.",
+     "r": "chef",
+     "t": "Avec le dos d'une cuillère, écrasez une louche de haricots contre la paroi de la cocotte pour épaissir la sauce. Retirez le laurier."
+    },
+    {
+     "a": "Utilisez une cuillère pour les plonger : l'eau bouillante éclabousse.",
+     "g": [
+      "oeufs"
+     ],
+     "i": [
+      "Œufs"
+     ],
+     "m": 6,
+     "n": "Cuire les œufs",
+     "p": "Les œufs sont cuits 6 minutes.",
+     "r": "commis",
+     "t": "Faites bouillir de l'eau dans une casserole. Plongez doucement les œufs dedans."
+    },
+    {
+     "g": [
+      "oeufs"
+     ],
+     "n": "Écaler les œufs",
+     "p": "Les œufs sont écalés.",
+     "r": "commis",
+     "t": "Passez les œufs sous l'eau froide, puis écalez-les en tapotant la coquille."
+    },
+    {
+     "i": [
+      "Chapelure panko",
+      "Huile d'olive|0.5"
+     ],
+     "n": "Préparer la croûte",
+     "r": "ensemble",
+     "t": "Mélangez la chapelure, l'ail, le persil et le reste de l'huile dans un bol. Versez les haricots dans le plat et couvrez-les de ce mélange."
+    },
+    {
+     "a": "Ne vous éloignez pas : le gril brûle très vite.",
+     "g": [
+      "four"
+     ],
+     "m": 5,
+     "n": "Gratiner",
+     "p": "La croûte est dorée.",
+     "r": "ensemble",
+     "t": "Passez le plat sous le gril du four."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "bol",
+   "fraicheur": 3,
+   "id": "w50-18",
+   "ingredients": [
+    {
+     "c": "prot",
+     "k": 100,
+     "n": "Haricots blancs (conserve, égouttés)",
+     "p": 7,
+     "q": 220,
+     "r": "Conserves & bocaux",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "prot",
+     "e": 1,
+     "k": 140,
+     "n": "Œufs",
+     "p": 12.5,
+     "q": 2,
+     "r": "Crèmerie & fromages",
+     "u": "pc",
+     "w": 55
+    },
+    {
+     "c": "leg",
+     "k": 36,
+     "n": "Carotte",
+     "p": 0.8,
+     "q": 130,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 22,
+     "n": "Champignons de Paris",
+     "p": 3,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 130,
+     "n": "Ail",
+     "p": 6,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "gousse",
+     "v": 1,
+     "w": 5
+    },
+    {
+     "c": "leg",
+     "k": 25,
+     "n": "Tomates concassées",
+     "p": 1.2,
+     "q": 80,
+     "r": "Conserves & bocaux",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Paprika fumé",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cc"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Thym frais",
+     "p": 0,
+     "q": 1,
+     "r": "Fruits & légumes",
+     "u": "brin",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Laurier",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "feuille"
+    },
+    {
+     "c": "aro",
+     "k": 5,
+     "n": "Bouillon de légumes (cube)",
+     "p": 0.3,
+     "q": 100,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "ml"
+    },
+    {
+     "c": "fec",
+     "k": 380,
+     "n": "Chapelure panko",
+     "p": 11,
+     "q": 10,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile d'olive",
+     "p": 0,
+     "q": 6,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 40,
+     "n": "Persil plat",
+     "p": 3,
+     "q": 3,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Se réchauffe très bien ; ajouter l'œuf mollet coupé en deux au moment de manger.",
+    "titre": "Bol de cassoulet"
+   },
+   "nom": "Cassoulet végétarien aux haricots blancs, carottes et champignons, œuf mollet et croûte à l'ail",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#F1E3C8",
+    "#F77F00",
+    "#8C5E34",
+    "#E9C46A"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 15,
+   "rechauffe": "excellent",
+   "secret": "Écraser une louche de haricots contre la paroi de la cocotte : ils lient la sauce comme dans un vrai cassoulet.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [],
+   "type": "plat",
+   "ustensiles": [
+    "Cocotte avec couvercle",
+    "casserole",
+    "planche et couteau",
+    "petit bol",
+    "plat qui va au four",
+    "petite casserole"
+   ],
+   "vege": true,
+   "veille": null
+  },
+  "w50-19": {
+   "accroche": "Un velouté soyeux et légèrement sucré, avec des œufs mollets à tremper et des tartines gratinées au comté.",
+   "ajoute": "2026-12-07",
+   "batch": [
+    "Doubler le velouté et en congeler des portions."
+   ],
+   "conservation": {
+    "congel": true,
+    "frigo": 4,
+    "rechauffage": "Micro-ondes 2 min en remuant à mi-chemin."
+   },
+   "cuisine": "France",
+   "cuisson": 20,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "courge"
+     ],
+     "i": [
+      "Potimarron"
+     ],
+     "n": "Couper le potimarron",
+     "r": "commis",
+     "t": "Lavez le potimarron, coupez-le en deux et retirez les graines. Coupez-le en cubes de 2 cm sans l'éplucher."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Oignon"
+     ],
+     "n": "Couper l'oignon",
+     "r": "commis",
+     "t": "Pelez l'oignon et coupez-le en lamelles de 3 mm."
+    },
+    {
+     "g": [
+      "bouillon"
+     ],
+     "i": [
+      "Bouillon de légumes (cube)"
+     ],
+     "n": "Préparer le bouillon",
+     "r": "commis",
+     "t": "Faites chauffer l'eau, émiettez le cube dedans et remuez jusqu'à ce qu'il soit fondu."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Beurre"
+     ],
+     "m": 4,
+     "n": "Cuire l'oignon",
+     "p": "L'oignon est translucide.",
+     "r": "chef",
+     "t": "Faites fondre le beurre dans la grande casserole à feu moyen. Ajoutez l'oignon et remuez 4 minutes."
+    },
+    {
+     "g": [
+      "courge"
+     ],
+     "i": [
+      "Châtaignes cuites"
+     ],
+     "m": 18,
+     "n": "Cuire le potimarron",
+     "p": "Le potimarron est très tendre : un couteau s'y enfonce sans effort.",
+     "r": "chef",
+     "t": "Ajoutez le potimarron, les châtaignes et le bouillon. Quand ça bout, passez à feu doux et couvrez : de petites bulles doivent monter doucement."
+    },
+    {
+     "a": "Utilisez une cuillère pour les plonger : l'eau bouillante éclabousse.",
+     "g": [
+      "oeufs"
+     ],
+     "i": [
+      "Œufs"
+     ],
+     "m": 6,
+     "n": "Cuire les œufs",
+     "p": "Les œufs sont cuits 6 minutes.",
+     "r": "commis",
+     "t": "Faites bouillir de l'eau dans une casserole. Plongez doucement les œufs dedans."
+    },
+    {
+     "g": [
+      "oeufs"
+     ],
+     "n": "Écaler les œufs",
+     "p": "Les œufs sont écalés.",
+     "r": "commis",
+     "t": "Passez les œufs sous l'eau froide, puis écalez-les en tapotant la coquille."
+    },
+    {
+     "a": "Le liquide est brûlant : tenez le mixeur bien au fond, sans le lever, pour éviter les éclaboussures.",
+     "i": [
+      "Lait demi-écrémé",
+      "Muscade"
+     ],
+     "n": "Mixer le velouté",
+     "p": "Le velouté est très lisse, sans morceaux.",
+     "r": "chef",
+     "t": "Ajoutez le lait et la muscade. Mixez avec le mixeur plongeant jusqu'à ce que le velouté soit très lisse."
+    },
+    {
+     "g": [
+      "sel"
+     ],
+     "n": "Goûter et ajuster",
+     "r": "chef",
+     "t": "Goûtez et ajoutez du sel et du poivre si besoin."
+    },
+    {
+     "i": [
+      "Pain complet",
+      "Comté râpé"
+     ],
+     "n": "Préparer les tartines",
+     "r": "commis",
+     "t": "Posez les tranches de pain sur la plaque du four et parsemez de comté."
+    },
+    {
+     "a": "Ne vous éloignez pas : le gril brûle très vite.",
+     "g": [
+      "four"
+     ],
+     "m": 4,
+     "n": "Gratiner les tartines",
+     "p": "Le fromage est fondu et bien doré.",
+     "r": "ensemble",
+     "t": "Passez la plaque sous le gril du four."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "bol",
+   "fraicheur": 3,
+   "id": "w50-19",
+   "ingredients": [
+    {
+     "c": "leg",
+     "k": 38,
+     "n": "Potimarron",
+     "p": 1.1,
+     "q": 280,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "fec",
+     "k": 180,
+     "n": "Châtaignes cuites",
+     "p": 2.5,
+     "q": 25,
+     "r": "Conserves & bocaux",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 40,
+     "n": "Oignon",
+     "p": 1.2,
+     "q": 50,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 5,
+     "n": "Bouillon de légumes (cube)",
+     "p": 0.3,
+     "q": 250,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "ml"
+    },
+    {
+     "c": "lait",
+     "k": 46,
+     "n": "Lait demi-écrémé",
+     "p": 3.3,
+     "q": 80,
+     "r": "Crèmerie & fromages",
+     "u": "ml"
+    },
+    {
+     "c": "prot",
+     "e": 1,
+     "k": 140,
+     "n": "Œufs",
+     "p": 12.5,
+     "q": 2,
+     "r": "Crèmerie & fromages",
+     "u": "pc",
+     "w": 55
+    },
+    {
+     "c": "fec",
+     "k": 240,
+     "n": "Pain complet",
+     "p": 9,
+     "q": 50,
+     "r": "Boulangerie",
+     "u": "g"
+    },
+    {
+     "c": "lait",
+     "k": 410,
+     "n": "Comté râpé",
+     "p": 27,
+     "q": 25,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Muscade",
+     "p": 0,
+     "q": 1,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "pincée"
+    },
+    {
+     "c": "mg",
+     "k": 745,
+     "n": "Beurre",
+     "p": 0.7,
+     "q": 4,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Le velouté en thermos ou réchauffé, l'œuf dur et la tartine à part.",
+    "titre": "Velouté en thermos"
+   },
+   "nom": "Velouté de potimarron aux châtaignes, œufs mollets et tartines au comté",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#F77F00",
+    "#8C5E34",
+    "#F4D35E",
+    "#F1E3C8"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 10,
+   "rechauffe": "excellent",
+   "secret": "Garder la peau du potimarron : elle donne la couleur orange vif et un goût de noisette.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [
+    "Express"
+   ],
+   "type": "plat",
+   "ustensiles": [
+    "Grande casserole avec couvercle",
+    "mixeur plongeant",
+    "planche et couteau",
+    "casserole",
+    "plaque de four",
+    "petite casserole"
+   ],
+   "vege": true,
+   "veille": null
+  },
+  "w50-20": {
+   "accroche": "Des œufs cuits au four sur des champignons à l'échalote, à tremper avec des mouillettes, et une salade d'endives croquante.",
+   "ajoute": "2026-12-07",
+   "batch": [],
+   "conservation": {
+    "congel": false,
+    "frigo": 2,
+    "rechauffage": "Ne se réchauffe pas : voir la version du midi."
+   },
+   "cuisine": "France",
+   "cuisson": 15,
+   "cumul": 0,
+   "difficulte": 1,
+   "etapes": [
+    {
+     "g": [
+      "four"
+     ],
+     "n": "Préchauffer le four",
+     "r": "commis",
+     "t": "Allumez le four à 200 °C."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "i": [
+      "Échalote"
+     ],
+     "n": "Couper l'échalote",
+     "r": "commis",
+     "t": "Pelez l'échalote et coupez-la en petits dés de 3 mm."
+    },
+    {
+     "g": [
+      "champignons"
+     ],
+     "i": [
+      "Champignons de Paris"
+     ],
+     "n": "Couper les champignons",
+     "r": "commis",
+     "t": "Essuyez les champignons et coupez-les en lamelles de 5 mm."
+    },
+    {
+     "i": [
+      "Endives",
+      "Pomme"
+     ],
+     "n": "Couper endives et pomme",
+     "r": "commis",
+     "t": "Coupez la base des endives et coupez-les en rondelles de 1 cm. Coupez la pomme en dés de 1 cm."
+    },
+    {
+     "a": "Ne salez pas avant : ils rendraient leur eau et bouilliraient.",
+     "g": [
+      "champignons"
+     ],
+     "i": [
+      "Huile d'olive|0.5"
+     ],
+     "m": 6,
+     "n": "Dorer les champignons",
+     "p": "Les champignons sont dorés.",
+     "r": "chef",
+     "t": "Faites chauffer la moitié de l'huile dans la poêle à feu vif. Ajoutez les champignons et laissez-les dorer 6 minutes en remuant de temps en temps. Salez à la fin."
+    },
+    {
+     "g": [
+      "oignon"
+     ],
+     "m": 1,
+     "n": "Ajouter l'échalote",
+     "p": "L'échalote est translucide.",
+     "r": "chef",
+     "t": "Ajoutez l'échalote et remuez 1 minute à feu moyen."
+    },
+    {
+     "n": "Remplir les ramequins",
+     "r": "chef",
+     "t": "Répartissez les champignons dans les ramequins."
+    },
+    {
+     "g": [
+      "oeufs"
+     ],
+     "i": [
+      "Œufs",
+      "Crème fraîche légère 15 %",
+      "Comté râpé"
+     ],
+     "n": "Ajouter œufs, crème et comté",
+     "r": "chef",
+     "t": "Cassez les œufs sur les champignons. Ajoutez la crème et parsemez de comté."
+    },
+    {
+     "a": "Le plat est brûlant : utilisez des maniques.",
+     "g": [
+      "four"
+     ],
+     "m": 10,
+     "n": "Cuire au bain-marie",
+     "p": "Le blanc est pris et le jaune est encore coulant.",
+     "r": "chef",
+     "t": "Posez les ramequins dans le plat creux et versez de l'eau chaude jusqu'à mi-hauteur des ramequins. Enfournez à 200 °C."
+    },
+    {
+     "i": [
+      "Pain complet"
+     ],
+     "n": "Griller le pain",
+     "p": "Les mouillettes sont dorées.",
+     "r": "commis",
+     "t": "Coupez le pain en bandes de 1 cm et faites-les griller dans le grille-pain."
+    },
+    {
+     "i": [
+      "Vinaigre de cidre",
+      "Huile d'olive|0.5",
+      "Noix"
+     ],
+     "n": "Assaisonner la salade",
+     "r": "commis",
+     "t": "Dans un saladier, mélangez le vinaigre, le reste de l'huile, les noix écrasées, les endives et la pomme."
+    },
+    {
+     "g": [
+      "herbes"
+     ],
+     "i": [
+      "Ciboulette"
+     ],
+     "n": "Servir",
+     "r": "ensemble",
+     "t": "Coupez la ciboulette en petits morceaux avec des ciseaux. Parsemez-en les ramequins et servez aussitôt."
+    }
+   ],
+   "etapesVersion": 1,
+   "fois": 0,
+   "forme": "assiette",
+   "fraicheur": 2,
+   "id": "w50-20",
+   "ingredients": [
+    {
+     "c": "prot",
+     "e": 1,
+     "k": 140,
+     "n": "Œufs",
+     "p": 12.5,
+     "q": 3,
+     "r": "Crèmerie & fromages",
+     "u": "pc",
+     "w": 55
+    },
+    {
+     "c": "leg",
+     "k": 22,
+     "n": "Champignons de Paris",
+     "p": 3,
+     "q": 120,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 72,
+     "n": "Échalote",
+     "p": 2.5,
+     "q": 15,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "lait",
+     "k": 160,
+     "n": "Crème fraîche légère 15 %",
+     "p": 2.8,
+     "q": 20,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "lait",
+     "k": 410,
+     "n": "Comté râpé",
+     "p": 27,
+     "q": 20,
+     "r": "Crèmerie & fromages",
+     "u": "g"
+    },
+    {
+     "c": "fec",
+     "k": 240,
+     "n": "Pain complet",
+     "p": 9,
+     "q": 60,
+     "r": "Boulangerie",
+     "u": "g"
+    },
+    {
+     "c": "leg",
+     "k": 17,
+     "n": "Endives",
+     "p": 1,
+     "q": 100,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "leg",
+     "k": 55,
+     "n": "Pomme",
+     "p": 0.3,
+     "q": 60,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "mg",
+     "k": 690,
+     "n": "Noix",
+     "p": 15,
+     "q": 6,
+     "r": "Épicerie sucrée",
+     "u": "g",
+     "v": 1
+    },
+    {
+     "c": "aro",
+     "k": 0,
+     "n": "Vinaigre de cidre",
+     "p": 0,
+     "q": 0.5,
+     "r": "Épices & condiments",
+     "s": 1,
+     "u": "cs"
+    },
+    {
+     "c": "mg",
+     "k": 900,
+     "n": "Huile d'olive",
+     "p": 0,
+     "q": 4,
+     "r": "Épicerie salée",
+     "s": 1,
+     "u": "g"
+    },
+    {
+     "c": "aro",
+     "k": 30,
+     "n": "Ciboulette",
+     "p": 3,
+     "q": 3,
+     "r": "Fruits & légumes",
+     "u": "g",
+     "v": 1
+    }
+   ],
+   "midi": {
+    "extras": [],
+    "texte": "Pour la boîte, cuire les œufs en omelette avec les champignons et la garder froide avec la salade.",
+    "titre": "Omelette aux champignons froide"
+   },
+   "nom": "Œufs cocotte aux champignons et à la crème, mouillettes et salade d'endives aux pommes",
+   "notes": {
+    "b": 0,
+    "c": 0
+   },
+   "palette": [
+    "#F4D35E",
+    "#8C5E34",
+    "#FFFFFF",
+    "#6A994E"
+   ],
+   "photos": [],
+   "plaisir": false,
+   "prep": 10,
+   "rechauffe": "transforme",
+   "secret": "Saler les champignons seulement quand ils ont doré : sinon ils rendent leur eau et bouillent.",
+   "semaine": "2026-W50",
+   "source": "hebdo",
+   "statut": "propose",
+   "tags": [
+    "Express"
+   ],
+   "type": "plat",
+   "ustensiles": [
+    "Ramequins",
+    "grande poêle",
+    "grand plat creux pour le four",
+    "planche et couteau",
+    "saladier",
+    "grille-pain"
+   ],
+   "vege": true,
+   "veille": null
   }
  }
 }
