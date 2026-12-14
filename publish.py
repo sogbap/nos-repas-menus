@@ -28,6 +28,15 @@ JARGON = re.compile(
     r"|julienne\w*|rectifi\w*|délay\w*|faites revenir|faire revenir|mijot\w*|blanchi\w*|concass\w*|effeuill\w*|effiloch\w*|abaiss\w*|napp\w*)\b", re.I)
 # Les grammes d'eau par gramme de féculent (voir GUIDE-ETAPES.md).
 WATER = {"Riz basmati": 2, "Riz rond": 1.5, "Semoule complète": 1.4, "Boulgour": 2, "Farine de sarrasin": 2}
+# Le sel et le poivre dosés dans « i » (voir GUIDE-ETAPES.md) : « Sel=0.009*Cuisses de poulet », « Sel=0.007*Carotte+Chou blanc »,
+# « Sel=eau », « Poivre=0.0006*Cuisses de poulet ». Les bornes repèrent une virgule mal placée, pas un goût.
+SEASONING = re.compile(r"(Sel|Poivre)=(.+)")
+DOSE = re.compile(r"([\d.]+)\*(.+)")
+DOSE_RANGE = {"Sel": (0.001, 0.03), "Poivre": (0.0001, 0.002)}
+NOT_SALTED = re.compile(r"ne (?:sale|poivre)z pas[^.]*|sans (?:saler|poivrer|sel)[^,.]*|non salée?s?|demi-?\s?sel", re.I)
+SALTS = re.compile(r"\b(sel|salez|saler|salée|salées)\b", re.I)
+PEPPERS = re.compile(r"\b(poivre|poivrez|poivrer|poivrée|poivrées)\b", re.I)
+PINCH = re.compile(r"\b(une|1|deux|2|trois|3) pincées? de sel\b", re.I)
 TECHNIQUES = {"mesures", "sel", "feu", "four", "coupes", "oignon", "ail", "gingembre", "citron", "herbes", "courge", "poireau", "chou", "champignons",
               "pommes-de-terre", "frites", "riz", "pates", "semoule", "oeufs", "volaille", "dorer", "sucs", "reduire", "poisson", "moules", "epinards",
               "bouillon", "boites"}
@@ -153,7 +162,27 @@ def check_steps(root):
                 say(f"{where} : rôle inconnu ({e.get('r')})")
             if e.get("m") and not e.get("p"):
                 say(f"{where} : minuteur sans repère (p)")
+            seasoned = set()
             for use in e.get("i") or []:
+                season = SEASONING.fullmatch(use)
+                if season:
+                    kind, rest = season[1], season[2].strip()
+                    seasoned.add(kind)
+                    if rest == "eau":
+                        if kind != "Sel":
+                            say(f"{where} : « {use} » : seule l'eau de cuisson se sale au litre, elle ne se poivre pas")
+                        continue
+                    dose = DOSE.fullmatch(rest)
+                    if not dose:
+                        say(f"{where} : dose illisible dans « {use} »")
+                        continue
+                    low, high = DOSE_RANGE[kind]
+                    if not low <= float(dose[1]) <= high:
+                        say(f"{where} : « {use} » : dose de {kind.lower()} inhabituelle (entre {low} et {high} du poids)")
+                    for ref in dose[2].split("+"):
+                        if ref.strip() not in names:
+                            say(f"{where} : « {ref.strip()} » n'est pas un ingrédient de la recette")
+                    continue
                 water = re.fullmatch(r"(.+?)=([\d.]+)\*(.+)", use)
                 if water:
                     if water[3] not in names:
@@ -169,6 +198,13 @@ def check_steps(root):
                     parts[name] = parts.get(name, 0) + (float(share) if share else 1)
                 except ValueError:
                     say(f"{where} : part illisible dans « {use} »")
+            text = NOT_SALTED.sub(" ", e.get("t") or "")
+            if SALTS.search(text) and "Sel" not in seasoned:
+                say(f"{where} : le texte sale sans dose dans i (« Sel=… »)")
+            if PEPPERS.search(text) and "Poivre" not in seasoned:
+                say(f"{where} : le texte poivre sans dose dans i (« Poivre=… »)")
+            if PINCH.search(e.get("t") or ""):
+                say(f"{where} : « {PINCH.search(e.get('t'))[0]} » : écrivez « le sel », la dose va dans i")
             for g in e.get("g") or []:
                 if g not in TECHNIQUES:
                     say(f"{where} : geste inconnu ({g})")

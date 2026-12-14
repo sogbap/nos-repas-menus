@@ -173,5 +173,40 @@ class CheckSteps(unittest.TestCase):
         self.assertTrue(any("etapesVersion" in p for p in problems) and any("ustensiles" in p for p in problems))
 
 
+    def test_le_sel_dose_passe(self):
+        r = self.good()
+        r["etapes"][3]["t"] = "Lancez le riz avec l'eau et le sel."
+        r["etapes"][3]["i"].append("Sel=0.02*Riz basmati")
+        r["etapes"][4]["t"] = "Ajoutez le reste de l'huile, salez et poivrez."
+        r["etapes"][4]["i"] += ["Sel=0.007*Riz basmati+Huile d'olive", "Poivre=0.0006*Riz basmati"]
+        r["etapes"][0]["t"] = "Quand l'eau bout, salez-la."
+        r["etapes"][0]["i"] = ["Sel=eau"]
+        self.assertEqual(self.check(r), [])
+
+    def test_un_sel_sans_dose_est_signale(self):
+        r = self.good()
+        r["etapes"][4]["t"] = "Ajoutez le reste de l'huile, salez et poivrez."
+        problems = self.check(r)
+        self.assertTrue(any("sale sans dose" in p for p in problems) and any("poivre sans dose" in p for p in problems))
+
+    def test_pas_de_sel_qui_n_en_soit_pas(self):
+        r = self.good()
+        r["etapes"][0]["t"] = "Coupez le poivron. Ne salez pas : le sel durcit les lentilles. Faites fondre le beurre demi-sel."
+        self.assertEqual(self.check(r), [])
+
+    def test_une_pincee_dans_le_texte_est_signalee(self):
+        r = self.good()
+        r["etapes"][0]["t"] = "Ajoutez une pincée de sel."
+        r["etapes"][0]["i"] = ["Sel=0.007*Riz basmati"]
+        self.assertTrue(any("une pincée de sel" in p for p in self.check(r)))
+
+    def test_une_dose_deraisonnable_ou_inconnue_est_signalee(self):
+        r = self.good()
+        r["etapes"][0]["t"] = "Salez."
+        r["etapes"][0]["i"] = ["Sel=0.9*Riz basmati+Poulet"]
+        problems = self.check(r)
+        self.assertTrue(any("inhabituelle" in p for p in problems) and any("Poulet" in p and "pas un ingrédient" in p for p in problems))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=0)
