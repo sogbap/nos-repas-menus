@@ -416,10 +416,10 @@
 },
 "000000000000010041": {
 "format": "la boîte de 400 g",
-"kilo": 16.0,
+"kilo": 14.97,
 "nom": "Poulet à l'indienne dahl de lentilles corail, riz",
 "par": "kg",
-"prix": 6.4,
+"prix": 5.99,
 "rayon": "Plats cuisinés › Types de plats cuisinés › Viandes, volailles cuisinées",
 "url": "https://www.picard.fr/produits/plat-hyperproteine-poulet-a-l-indienne-000000000000010041.html"
 },
@@ -515,10 +515,10 @@
 },
 "000000000000010074": {
 "format": "le sachet de 100 g",
-"kilo": 18.9,
+"kilo": 19.9,
 "nom": "2 pancakes hyperprotéiné aux pépites de chocolat",
 "par": "kg",
-"prix": 1.89,
+"prix": 1.99,
 "rayon": "Pains et viennoiseries › Viennoiseries › Crêpes, pancakes, gaufres",
 "url": "https://www.picard.fr/produits/2-pancakes-hyperproteines-000000000000010074.html"
 },
@@ -537,7 +537,7 @@
 "nom": "En-cas salé cake poulet, tomate, emmental",
 "par": "kg",
 "prix": 2.89,
-"rayon": "",
+"rayon": "Apéritifs et entrées › Apéritifs › Cakes, feuilletés",
 "url": "https://www.picard.fr/produits/cake-hyperproteine-en-cas-sale-000000000000010078.html"
 },
 "000000000000010079": {
@@ -1299,15 +1299,6 @@
 "rayon": "Desserts › Desserts glacés › Desserts glacés à partager",
 "url": "https://www.picard.fr/produits/gateau-cookie-cream-500g-000000000000010202.html"
 },
-"000000000000010204": {
-"format": "la pièce de 440 g",
-"kilo": 10.22,
-"nom": "Pizza Regina Italia",
-"par": "kg",
-"prix": 4.5,
-"rayon": "Pizzas et tartes › Pizzas",
-"url": "https://www.picard.fr/produits/new-pizza-regina-440g-000000000000010204.html"
-},
 "000000000000010205": {
 "format": "la boîte de 35 g",
 "kilo": 114.0,
@@ -1329,7 +1320,7 @@
 "000000000000010207": {
 "format": "la pièce",
 "nom": "Baguette Harry Potter™",
-"prix": 13.99,
+"prix": 14.99,
 "rayon": "Épicerie › Accessoires",
 "url": "https://www.picard.fr/produits/baguette-harry-potter-000000000000010207.html"
 },
@@ -1817,10 +1808,10 @@
 },
 "000000000000010296": {
 "format": "la boîte de 570 g",
-"kilo": 35.07,
+"kilo": 36.82,
 "nom": "Dessert pâtissier Hedwige™ 6 parts",
 "par": "kg",
-"prix": 19.99,
+"prix": 20.99,
 "rayon": "Desserts › Pâtisseries › Bûches et bûchettes",
 "url": "https://www.picard.fr/produits/dessert-hedwige-000000000000010296.html"
 },
@@ -2681,10 +2672,10 @@
 },
 "000000000000015235": {
 "format": "la boîte de 500 g",
-"kilo": 35.2,
+"kilo": 32.9,
 "nom": "4 pavés de cerf, tranchés main, Nouvelle-Zélande",
 "par": "kg",
-"prix": 17.6,
+"prix": 16.45,
 "rayon": "Viandes et poissons › Viandes › Gibier",
 "url": "https://www.picard.fr/produits/4-paves-cerf-000000000000015235.html"
 },
@@ -2957,6 +2948,15 @@
 "prix": 23.99,
 "rayon": "Viandes et poissons › Fruits de mer › Saint-Jacques",
 "url": "https://www.picard.fr/produits/noix-st-jacques-pecten-avec-corail-000000000000018513.html"
+},
+"000000000000018521": {
+"format": "barquette de 500 g",
+"kilo": 39.98,
+"nom": "Langoustines entières crues (8 à 10 pièces) Ecosse",
+"par": "kg",
+"prix": 19.99,
+"rayon": "Viandes et poissons › Fruits de mer › Crevettes, langoustes, autres crustacés",
+"url": "https://www.picard.fr/produits/langoustine-entiere-crue-irlande-000000000000018521.html"
 },
 "000000000000018737": {
 "format": "le sachet de 500 g",
@@ -3275,10 +3275,10 @@
 },
 "000000000000020882": {
 "format": "la boîte de 250 g",
-"kilo": 26.76,
+"kilo": 27.96,
 "nom": "2 ballotins de dinde farcis à la forestière",
 "par": "kg",
-"prix": 6.69,
+"prix": 6.99,
 "rayon": "Viandes et poissons › Viandes › Viandes cuisinées",
 "url": "https://www.picard.fr/produits/2-ballotins-dinde-farcis-a-la-forestiere-000000000000020882.html"
 },
@@ -4455,10 +4455,10 @@
 },
 "000000000000050032": {
 "format": "le sachet de 450 g",
-"kilo": 14.0,
+"kilo": 13.31,
 "nom": "Pommes Duchesse à la truffe blanche d'été 1%",
 "par": "kg",
-"prix": 6.3,
+"prix": 5.99,
 "rayon": "Légumes et fruits › Féculents › Pommes de terre, frites",
 "url": "https://www.picard.fr/produits/pommes-duchesse-truffe-blanche-ete-1-000000000000050032.html"
 },
@@ -5211,10 +5211,10 @@
 },
 "000000000000060470": {
 "format": "la boîte de 250 g",
-"kilo": 74.8,
+"kilo": 69.96,
 "nom": "Ris de veau, dégraissé, dénervé et piécé",
 "par": "kg",
-"prix": 18.7,
+"prix": 17.49,
 "rayon": "Viandes et poissons › Viandes › Veau",
 "url": "https://www.picard.fr/produits/ris-veau-degraisse-denerve-piece-000000000000060470.html"
 },
@@ -5409,10 +5409,10 @@
 },
 "000000000000064236": {
 "format": "la boîte de 245 g",
-"kilo": 15.46,
+"kilo": 16.28,
 "nom": "Mini-cake chèvre tomate courgette (à trancher)",
 "par": "kg",
-"prix": 3.79,
+"prix": 3.99,
 "rayon": "Apéritifs et entrées › Apéritifs › Cakes, feuilletés",
 "url": "https://www.picard.fr/produits/mini-cake-chevre-tomate-courgette-000000000000064236.html"
 },
@@ -6765,6 +6765,15 @@
 "prix": 27.99,
 "rayon": "Viandes et poissons › Fruits de mer",
 "url": "https://www.picard.fr/produits/2-queues-de-langouste-blanche-caraibes-crues-msc-000000000000074104.html"
+},
+"000000000000074105": {
+"format": "Poids max : 300 g",
+"kilo": 138.5,
+"nom": "2 queues langouste australe crues MSC Pêche France",
+"par": "kg",
+"prix": 41.55,
+"rayon": "Viandes et poissons › Fruits de mer › Crevettes, langoustes, autres crustacés",
+"url": "https://www.picard.fr/produits/2-queues-de-langouste-australe-crues-msc-peche-francaise-000000000000074105.html"
 },
 "000000000000074121": {
 "format": "le sachet de 400 g",
@@ -11805,10 +11814,10 @@
 },
 "000000000000086409": {
 "format": "le sachet de 800 g",
-"kilo": 26.23,
+"kilo": 24.98,
 "nom": "Pintade sauce au crémant d'Alsace et figues noires",
 "par": "kg",
-"prix": 20.99,
+"prix": 19.99,
 "rayon": "Plats cuisinés › Types de plats cuisinés › Viandes, volailles cuisinées",
 "url": "https://www.picard.fr/produits/pintade-figues-000000000000086409.html"
 },
@@ -14262,10 +14271,10 @@
 },
 "000000000000089131": {
 "format": "la boîte de 950 g",
-"kilo": 23.47,
+"kilo": 21.04,
 "nom": "Pain surprise au pain spécial campagne",
 "par": "kg",
-"prix": 22.3,
+"prix": 19.99,
 "rayon": "Apéritifs et entrées › Apéritifs › Pains surprises",
 "url": "https://www.picard.fr/produits/pain-surprise-pain-special-campagne-000000000000089131.html"
 },
@@ -14730,10 +14739,10 @@
 },
 "000000000000089457": {
 "format": "la boîte de 78 g",
-"kilo": 115.25,
+"kilo": 121.66,
 "nom": "8 montgolfières apéritives bloc de foie gras",
 "par": "kg",
-"prix": 8.99,
+"prix": 9.49,
 "rayon": "Apéritifs et entrées › Apéritifs › Apéritifs froids",
 "url": "https://www.picard.fr/produits/8-montgolfieres-foie-gras-000000000000089457.html"
 },
@@ -14757,10 +14766,10 @@
 },
 "000000000000089463": {
 "format": "la boîte de 80 g",
-"kilo": 106.12,
+"kilo": 99.87,
 "nom": "8 montgolfières apéritives noix de cajou,cèpes",
 "par": "kg",
-"prix": 8.49,
+"prix": 7.99,
 "rayon": "Apéritifs et entrées › Apéritifs › Apéritifs froids",
 "url": "https://www.picard.fr/produits/8-montgolfieres-cajou-000000000000089463.html"
 },
@@ -15206,6 +15215,6 @@
 "url": "https://www.picard.fr/produits/douceurs-de-france-000000000000400041.html"
 }
 },
-"releve": "2026-12-07",
+"releve": "2026-12-14",
 "source": "picard.fr"
 }
